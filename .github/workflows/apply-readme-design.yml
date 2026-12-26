@@ -1,0 +1,66 @@
+name: Apply README target design
+
+on:
+  push:
+    branches:
+      - readme-target-design
+    paths:
+      - .github/workflows/apply-readme-design.yml
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: readme-target-design
+      - name: Apply target design and regenerate
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          hero = '''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="selfhosted-bounty. Paid programs companies run themselves.">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fdf6e3"/><stop offset=".55" stop-color="#d9f2e4"/><stop offset="1" stop-color="#bfe8dd"/>
+              </linearGradient>
+              <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#0f766e"/><stop offset=".55" stop-color="#14b8a6"/><stop offset="1" stop-color="#2f9e44"/>
+              </linearGradient>
+            </defs>
+            <rect width="1200" height="320" rx="28" fill="url(#sky)"/>
+            <circle cx="1050" cy="58" r="90" fill="#ffffff" opacity=".35"/>
+            <circle cx="140" cy="40" r="54" fill="#ffffff" opacity=".4"/>
+            <path d="M0 218 C180 160 300 268 500 214 C700 160 820 262 1020 208 C1110 184 1160 196 1200 184 L1200 320 L0 320 Z" fill="url(#wave)" opacity=".92"/>
+            <path d="M0 258 C200 208 360 300 560 252 C760 204 900 292 1200 232 L1200 320 L0 320 Z" fill="#0b3b39" opacity=".9"/>
+            <text x="600" y="118" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="72" font-weight="700" fill="#0b3b39">selfhosted-bounty</text>
+            <text x="600" y="166" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="27" fill="#14532d">Paid programs companies run themselves.</text>
+          </svg>
+          '''
+          Path('docs/assets/hero.svg').write_text(hero)
+          p = Path('.github/scripts/truth.py')
+          s = p.read_text()
+          s = s.replace('alt="Find paid self-hosted programs. A simple list that helps hunters find bug bounty programs companies run themselves."', 'alt="selfhosted-bounty. Paid programs companies run themselves."')
+          s = s.replace('<td width="92" valign="middle">', '<td width="190" valign="middle">')
+          s = s.replace('width="72" height="72"', 'width="170" height="170"')
+          s = s.replace('<td valign="middle">\n<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=2F9E44&amp;vCenter=true&amp;width=760', '<td valign="middle">\n<h1>Find a paid program</h1>\n<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=2F9E44&amp;vCenter=true&amp;width=640')
+          nav = '<p align="center">\n  <a href="#snapshot">Snapshot</a> · <a href="#rewards">Rewards</a> · <a href="#fresh-5">Fresh 5</a> · <a href="#how-we-check">How we check</a> · <a href="#program-score">Program Score</a> · <a href="#quick-start">Quick start</a> · <a href="#data-files">Data files</a> · <a href="#record-fields">Record fields</a> · <a href="#host">Host</a> · <a href="#corrections">Corrections</a> · <a href="#support">Support</a> · <a href="#licence">Licence</a>\n</p>\n\n'
+          marker = '> [!IMPORTANT]'
+          if '#snapshot">Snapshot</a>' not in s:
+              s = s.replace(marker, nav + marker, 1)
+          p.write_text(s)
+          print('design applied', 'Find a paid program' in s, 'width="170"' in s, '#snapshot' in s)
+          PY
+          python3 .github/scripts/truth.py
+          python3 .github/scripts/truth.py validate
+          grep -n "Find a paid program\|full safe harbour 80\|Snapshot.*Rewards.*Fresh" README.md | head
+      - name: Commit design
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!.github/workflows/apply-readme-design.yml'
+          git diff --cached --stat
+          git commit -m "docs: match README header to target design"
+          git push origin HEAD:readme-target-design
