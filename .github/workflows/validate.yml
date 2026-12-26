@@ -35,6 +35,9 @@ jobs:
           if sorted(x for x in os.listdir('.') if x!='.git')!=sorted(['.githooks','.github','data','docs','LICENSE','README.md']): errors.append('root is not compact')
           print('errors',errors); sys.exit(1 if errors else 0)
           PY
+      # Runs before any step that regenerates files, so it checks what was committed.
+      - name: Committed records validator
+        run: python3 .github/scripts/truth.py --self-test validate
       - name: Website data lock
         run: |
           python3 .github/scripts/website_data.py --self-test
@@ -50,6 +53,8 @@ jobs:
       # data cannot match the live site before deploy, so it only warns there.
       - name: Live website sync
         run: |
+          # The scam audit regenerates data in the runner; compare the committed files.
+          git checkout --quiet HEAD -- data README.md
           check() { python3 .github/scripts/website_data.py --check-url https://itskeiko.vercel.app/api/data --retries "$1"; }
           if [ "$GITHUB_REF" = "refs/heads/main" ]; then check 12; exit; fi
           git fetch --quiet --depth=1 origin main
