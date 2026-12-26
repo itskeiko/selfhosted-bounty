@@ -1,11 +1,36 @@
 {
-  "generated_at_utc": "2026-12-26T19:03:24Z",
-  "programs_sha256": "8a43aea054d668f69c3893e4699fe3ad34fe9e8d12da018043af56fc68e04ba9",
+  "generated_at_utc": "2026-12-26T20:36:53Z",
+  "programs_sha256": "7562b0745f1b3b1492eba9474f152d076f81087880a9dae8193ac9bc74fbe357",
+  "paused_sha256": "4445990d67a99859b50dcf46f68875e73b5b95aa034cce26b5a654aac5fa7b4f",
+  "counts": {
+    "active": 181,
+    "visible_active": 177,
+    "hidden_flagged": 4,
+    "paused": 152,
+    "total": 333
+  },
+  "safe_harbour": {
+    "full": 100,
+    "partial": 19,
+    "unknown": 62
+  },
+  "rewards": {
+    "with_table": 169,
+    "unknown": 12,
+    "with_range": 169,
+    "max_payout": 1000000,
+    "by_currency": {
+      "USD": 159,
+      "EUR": 9,
+      "GBP": 1
+    }
+  },
+  "average_score": 84.04,
   "active": 181,
-  "full_safe_harbor": 80,
-  "paused": 152,
-  "paused_file": "data/paused.json",
   "visible_active": 177,
   "hidden_flagged": 4,
-  "total": 333
+  "paused": 152,
+  "total": 333,
+  "full_safe_harbor": 100,
+  "paused_file": "data/paused.json"
 }

@@ -13,25 +13,11 @@ def has_table(p):
     table = p.get('payout_table') or p.get('rewards') or {}
     return any(isinstance(v, (int, float)) and v > 0 for v in table.values()) if isinstance(table, dict) else bool(table)
 def build():
-    active, paused, manifest = load('programs.json'), load('paused.json'), load('manifest.json')
-    checksum = hashlib.sha256((DATA / 'programs.json').read_bytes()).hexdigest()
-    if checksum != manifest.get('programs_sha256'):
-        raise SystemExit(f"manifest checksum mismatch: {checksum} != {manifest.get('programs_sha256')}")
-    def prep(rows, status):
-        out = []
-        for row in rows:
-            p = dict(row); p['status'] = status
-            p['visibility'] = 'paused' if status == 'paused' else ('hidden' if (p.get('flag') or {}).get('visibility') == 'hidden' else 'visible')
-            out.append(p)
-        return sorted(out, key=lambda p: (fresh_key(p), str(p.get('company', '')).lower()), reverse=True)
-    act, pau = prep(active, 'active'), prep(paused, 'paused')
-    counts = {'active': len(act), 'visible_active': sum(p['visibility'] == 'visible' for p in act), 'hidden_flagged': sum(p['visibility'] == 'hidden' for p in act), 'paused': len(pau), 'total': len(act) + len(pau)}
-    for key, value in counts.items():
-        if manifest.get(key) != value:
-            raise SystemExit(f'manifest {key} mismatch: {manifest.get(key)} != {value}')
-    safe = Counter(str(p.get('safe_harbour') or 'unknown') for p in act)
-    reward = {'with_table': sum(has_table(p) for p in act), 'empty_table': sum(not has_table(p) for p in act), 'with_range': sum(bool(p.get('max_payout') or p.get('reward_range')) for p in act), 'max_payout': max((p.get('max_payout') or 0) for p in act)}
-    return {'schema': 'itskeiko-website-data/1', 'generated_at_utc': manifest.get('generated_at_utc'), 'programs_sha256': checksum, 'counts': counts, 'full_safe_harbor': safe.get('full', 0), 'safe_harbour': dict(sorted(safe.items())), 'reward': reward, 'programs': act + pau}
+    import truth
+    programs, paused = load('programs.json'), load('paused.json')
+    facts = truth.build_facts(programs, paused)
+    facts = truth.attach_hashes(ROOT, facts)
+    return truth.website_document(facts, programs, paused)
 def validate(payload, expected):
     errors = []
     if not isinstance(payload, dict):
