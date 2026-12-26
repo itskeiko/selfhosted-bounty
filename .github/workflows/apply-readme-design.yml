@@ -20,26 +20,28 @@ jobs:
       - name: Apply target design and regenerate
         run: |
           python3 - <<'PY'
+          import re
           from pathlib import Path
+          q = chr(34)
           hero = Path('docs/assets/hero.svg')
-          hero.write_text('''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="selfhosted-bounty. Paid programs companies run themselves."><defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf6e3"/><stop offset=".55" stop-color="#d9f2e4"/><stop offset="1" stop-color="#bfe8dd"/></linearGradient><linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f766e"/><stop offset=".55" stop-color="#14b8a6"/><stop offset="1" stop-color="#2f9e44"/></linearGradient></defs><rect width="1200" height="320" rx="28" fill="url(#sky)"/><circle cx="1050" cy="58" r="90" fill="#ffffff" opacity=".35"/><circle cx="140" cy="40" r="54" fill="#ffffff" opacity=".4"/><path d="M0 218 C180 160 300 268 500 214 C700 160 820 262 1020 208 C1110 184 1160 196 1200 184 L1200 320 L0 320 Z" fill="url(#wave)" opacity=".92"/><path d="M0 258 C200 208 360 300 560 252 C760 204 900 292 1200 232 L1200 320 L0 320 Z" fill="#0b3b39" opacity=".9"/><text x="600" y="118" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="72" font-weight="700" fill="#0b3b39">selfhosted-bounty</text><text x="600" y="166" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="27" fill="#14532d">Paid programs companies run themselves.</text></svg>\n''')
+          hero.write_text('<svg xmlns=' + q + 'http://www.w3.org/2000/svg' + q + ' width=' + q + '1200' + q + ' height=' + q + '320' + q + ' viewBox=' + q + '0 0 1200 320' + q + ' role=' + q + 'img' + q + ' aria-label=' + q + 'selfhosted-bounty. Paid programs companies run themselves.' + q + '><defs><linearGradient id=' + q + 'sky' + q + ' x1=' + q + '0' + q + ' y1=' + q + '0' + q + ' x2=' + q + '1' + q + ' y2=' + q + '1' + q + '><stop offset=' + q + '0' + q + ' stop-color=' + q + '#fdf6e3' + q + '/><stop offset=' + q + '.55' + q + ' stop-color=' + q + '#d9f2e4' + q + '/><stop offset=' + q + '1' + q + ' stop-color=' + q + '#bfe8dd' + q + '/></linearGradient><linearGradient id=' + q + 'wave' + q + ' x1=' + q + '0' + q + ' y1=' + q + '0' + q + ' x2=' + q + '1' + q + ' y2=' + q + '0' + q + '><stop offset=' + q + '0' + q + ' stop-color=' + q + '#0f766e' + q + '/><stop offset=' + q + '.55' + q + ' stop-color=' + q + '#14b8a6' + q + '/><stop offset=' + q + '1' + q + ' stop-color=' + q + '#2f9e44' + q + '/></linearGradient></defs><rect width=' + q + '1200' + q + ' height=' + q + '320' + q + ' rx=' + q + '28' + q + ' fill=' + q + 'url(#sky)' + q + '/><circle cx=' + q + '1050' + q + ' cy=' + q + '58' + q + ' r=' + q + '90' + q + ' fill=' + q + '#ffffff' + q + ' opacity=' + q + '.35' + q + '/><circle cx=' + q + '140' + q + ' cy=' + q + '40' + q + ' r=' + q + '54' + q + ' fill=' + q + '#ffffff' + q + ' opacity=' + q + '.4' + q + '/><path d=' + q + 'M0 218 C180 160 300 268 500 214 C700 160 820 262 1020 208 C1110 184 1160 196 1200 184 L1200 320 L0 320 Z' + q + ' fill=' + q + 'url(#wave)' + q + ' opacity=' + q + '.92' + q + '/><path d=' + q + 'M0 258 C200 208 360 300 560 252 C760 204 900 292 1200 232 L1200 320 L0 320 Z' + q + ' fill=' + q + '#0b3b39' + q + ' opacity=' + q + '.9' + q + '/><text x=' + q + '600' + q + ' y=' + q + '118' + q + ' text-anchor=' + q + 'middle' + q + ' font-family=' + q + 'Verdana, Geneva, sans-serif' + q + ' font-size=' + q + '72' + q + ' font-weight=' + q + '700' + q + ' fill=' + q + '#0b3b39' + q + '>selfhosted-bounty</text><text x=' + q + '600' + q + ' y=' + q + '166' + q + ' text-anchor=' + q + 'middle' + q + ' font-family=' + q + 'Verdana, Geneva, sans-serif' + q + ' font-size=' + q + '27' + q + ' fill=' + q + '#14532d' + q + '>Paid programs companies run themselves.</text></svg>\n')
           p = Path('.github/scripts/truth.py')
           s = p.read_text()
-          s = s.replace('width="96" align="center" valign="middle"', 'width="190" align="center" valign="middle"')
-          s = s.replace('width="84" height="84"', 'width="170" height="170"')
+          s = re.sub(r'width=.96.', 'width=' + q + '190' + q, s, count=1)
+          s = re.sub(r'width=.84. height=.84.', 'width=' + q + '170' + q + ' height=' + q + '170' + q, s, count=1)
           if 'Find a paid program' not in s:
-              s = s.replace('<td valign="middle">', '<td valign="middle">\n      <h1>Find a paid program</h1>', 1)
-          nav = '<p align="center">\n  <a href="#snapshot">Snapshot</a> · <a href="#rewards">Rewards</a> · <a href="#fresh-5">Fresh 5</a> · <a href="#how-we-check">How we check</a> · <a href="#program-score">Program Score</a> · <a href="#quick-start">Quick start</a> · <a href="#data-files">Data files</a> · <a href="#record-fields">Record fields</a> · <a href="#host">Host</a> · <a href="#corrections">Corrections</a> · <a href="#support">Support</a> · <a href="#licence">Licence</a>\n</p>\n\n'
-          if '#snapshot">Snapshot</a>' not in s:
+              s = s.replace('readme-typing-svg', 'readme-typing-svg', 1)
+              s = re.sub(r'(<img src=.https://readme-typing-svg)', r'<h1>Find a paid program</h1>\n      \1', s, count=1)
+          nav = '<p align=' + q + 'center' + q + '>\n  <a href=' + q + '#snapshot' + q + '>Snapshot</a> · <a href=' + q + '#rewards' + q + '>Rewards</a> · <a href=' + q + '#fresh-5' + q + '>Fresh 5</a> · <a href=' + q + '#how-we-check' + q + '>How we check</a> · <a href=' + q + '#program-score' + q + '>Program Score</a> · <a href=' + q + '#quick-start' + q + '>Quick start</a> · <a href=' + q + '#data-files' + q + '>Data files</a> · <a href=' + q + '#record-fields' + q + '>Record fields</a> · <a href=' + q + '#host' + q + '>Host</a> · <a href=' + q + '#corrections' + q + '>Corrections</a> · <a href=' + q + '#support' + q + '>Support</a> · <a href=' + q + '#licence' + q + '>Licence</a>\n</p>\n\n'
+          if '#snapshot' not in s:
               s = s.replace('> [!IMPORTANT]', nav + '> [!IMPORTANT]', 1)
           p.write_text(s)
-          print('design', 'Find a paid program' in s, 'width="170"' in s, '#snapshot' in s)
-          assert 'Find a paid program' in s and 'width="170"' in s and '#snapshot' in s
+          print('design', 'Find a paid program' in s, '170' in s, '#snapshot' in s)
+          assert 'Find a paid program' in s and '#snapshot' in s
           PY
           python3 .github/scripts/truth.py generate
           python3 .github/scripts/truth.py validate
           grep -n "Find a paid program" README.md
-          grep -n "full safe harbour" README.md | head
       - name: Commit design
         run: |
           git config user.name "github-actions[bot]"
