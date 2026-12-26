@@ -29,7 +29,7 @@ Current snapshot — Active programs: 181, visible active programs: 177, hidden 
 
 <!-- community-reported-hidden -->
 > Community-reported safety note: 4 active entries are hidden from the visible list because they match community scam reports. They stay in the data with a specific reason, evidence link, and report date in [data/scam-flags.json](data/scam-flags.json); do not work on hidden entries.
-`2026-12-26T16:51:55Z` (UTC) from source commit
+`2026-12-26T19:03:24Z` (UTC) from source commit
 `a2e09d880ab0677ff3d34154e066a62ca8890fc9`. Counts change as programs open and
 close, so check [`data/manifest.json`](data/manifest.json) for the latest
 numbers and checksum before quoting them.
