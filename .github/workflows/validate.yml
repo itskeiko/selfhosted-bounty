@@ -46,3 +46,4 @@ jobs:
           python3 .github/scripts/scam_filter.py --offline
           python3 .github/scripts/machine.py validate-audit
           python3 .github/scripts/backend.py top --limit 1
+python3 .github/scripts/truth.py --self-test validate
