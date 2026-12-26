@@ -1,4 +1,4 @@
-name: Apply README target design
+name: Generate README target design
 
 on:
   push:
@@ -11,42 +11,25 @@ permissions:
   contents: write
 
 jobs:
-  apply:
+  generate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           ref: readme-target-design
-      - name: Apply target design and regenerate
+      - name: Regenerate and validate
         run: |
-          python3 - <<'PY'
-          import re
-          from pathlib import Path
-          q = chr(34)
-          hero = Path('docs/assets/hero.svg')
-          hero.write_text('<svg xmlns=' + q + 'http://www.w3.org/2000/svg' + q + ' width=' + q + '1200' + q + ' height=' + q + '320' + q + ' viewBox=' + q + '0 0 1200 320' + q + ' role=' + q + 'img' + q + ' aria-label=' + q + 'selfhosted-bounty. Paid programs companies run themselves.' + q + '><defs><linearGradient id=' + q + 'sky' + q + ' x1=' + q + '0' + q + ' y1=' + q + '0' + q + ' x2=' + q + '1' + q + ' y2=' + q + '1' + q + '><stop offset=' + q + '0' + q + ' stop-color=' + q + '#fdf6e3' + q + '/><stop offset=' + q + '.55' + q + ' stop-color=' + q + '#d9f2e4' + q + '/><stop offset=' + q + '1' + q + ' stop-color=' + q + '#bfe8dd' + q + '/></linearGradient><linearGradient id=' + q + 'wave' + q + ' x1=' + q + '0' + q + ' y1=' + q + '0' + q + ' x2=' + q + '1' + q + ' y2=' + q + '0' + q + '><stop offset=' + q + '0' + q + ' stop-color=' + q + '#0f766e' + q + '/><stop offset=' + q + '.55' + q + ' stop-color=' + q + '#14b8a6' + q + '/><stop offset=' + q + '1' + q + ' stop-color=' + q + '#2f9e44' + q + '/></linearGradient></defs><rect width=' + q + '1200' + q + ' height=' + q + '320' + q + ' rx=' + q + '28' + q + ' fill=' + q + 'url(#sky)' + q + '/><circle cx=' + q + '1050' + q + ' cy=' + q + '58' + q + ' r=' + q + '90' + q + ' fill=' + q + '#ffffff' + q + ' opacity=' + q + '.35' + q + '/><circle cx=' + q + '140' + q + ' cy=' + q + '40' + q + ' r=' + q + '54' + q + ' fill=' + q + '#ffffff' + q + ' opacity=' + q + '.4' + q + '/><path d=' + q + 'M0 218 C180 160 300 268 500 214 C700 160 820 262 1020 208 C1110 184 1160 196 1200 184 L1200 320 L0 320 Z' + q + ' fill=' + q + 'url(#wave)' + q + ' opacity=' + q + '.92' + q + '/><path d=' + q + 'M0 258 C200 208 360 300 560 252 C760 204 900 292 1200 232 L1200 320 L0 320 Z' + q + ' fill=' + q + '#0b3b39' + q + ' opacity=' + q + '.9' + q + '/><text x=' + q + '600' + q + ' y=' + q + '118' + q + ' text-anchor=' + q + 'middle' + q + ' font-family=' + q + 'Verdana, Geneva, sans-serif' + q + ' font-size=' + q + '72' + q + ' font-weight=' + q + '700' + q + ' fill=' + q + '#0b3b39' + q + '>selfhosted-bounty</text><text x=' + q + '600' + q + ' y=' + q + '166' + q + ' text-anchor=' + q + 'middle' + q + ' font-family=' + q + 'Verdana, Geneva, sans-serif' + q + ' font-size=' + q + '27' + q + ' fill=' + q + '#14532d' + q + '>Paid programs companies run themselves.</text></svg>\n')
-          p = Path('.github/scripts/truth.py')
-          s = p.read_text()
-          s = re.sub(r'width=.96.', 'width=' + q + '190' + q, s, count=1)
-          s = re.sub(r'width=.84. height=.84.', 'width=' + q + '170' + q + ' height=' + q + '170' + q, s, count=1)
-          if 'Find a paid program' not in s:
-              s = s.replace('readme-typing-svg', 'readme-typing-svg', 1)
-              s = re.sub(r'(<img src=.https://readme-typing-svg)', r'<h1>Find a paid program</h1>\n      \1', s, count=1)
-          nav = '<p align=' + q + 'center' + q + '>\n  <a href=' + q + '#snapshot' + q + '>Snapshot</a> · <a href=' + q + '#rewards' + q + '>Rewards</a> · <a href=' + q + '#fresh-5' + q + '>Fresh 5</a> · <a href=' + q + '#how-we-check' + q + '>How we check</a> · <a href=' + q + '#program-score' + q + '>Program Score</a> · <a href=' + q + '#quick-start' + q + '>Quick start</a> · <a href=' + q + '#data-files' + q + '>Data files</a> · <a href=' + q + '#record-fields' + q + '>Record fields</a> · <a href=' + q + '#host' + q + '>Host</a> · <a href=' + q + '#corrections' + q + '>Corrections</a> · <a href=' + q + '#support' + q + '>Support</a> · <a href=' + q + '#licence' + q + '>Licence</a>\n</p>\n\n'
-          if '#snapshot' not in s:
-              s = s.replace('> [!IMPORTANT]', nav + '> [!IMPORTANT]', 1)
-          p.write_text(s)
-          print('design', 'Find a paid program' in s, '170' in s, '#snapshot' in s)
-          assert 'Find a paid program' in s and '#snapshot' in s
-          PY
           python3 .github/scripts/truth.py generate
           python3 .github/scripts/truth.py validate
           grep -n "Find a paid program" README.md
-      - name: Commit design
+          grep -n 'width="170"' README.md
+          grep -n '#snapshot' README.md
+      - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- . ':!.github/workflows/apply-readme-design.yml'
+          git add -A -- ':!.github/workflows/apply-readme-design.yml'
           git diff --cached --stat
-          git commit -m "docs: match README header to target design"
+          if git diff --cached --quiet; then echo "No generated changes"; exit 0; fi
+          git commit -m "docs: regenerate README with target header"
           git push origin HEAD:readme-target-design
