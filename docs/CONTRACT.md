@@ -22,7 +22,7 @@ Maintained by its-keiko. The README stays simple; backend data lives in `data/`.
 - `first_seen_at` is never overwritten.
 - New entries are newest first.
 - `safe_harbour` is the only stored safe-harbour field: `full`, `partial`, or `unknown`. Do not store `safe_harbor`.
-- `rewards` is published tier text, or null when that text was not captured. `payout_table`, `min_payout`, `max_payout` and `currency` are the numeric projection when the text parses to one amount and one currency. Unknown stays null, never 0. A non-zero `payout_table` with null `rewards` is numeric-only evidence, not a second editable reward.
+- `rewards` is published tier text, or null. `payout_table` holds the highest published figure per tier and wins when present; `rewards` fills it only when no number is stored. `min_payout`, `max_payout` derive from the table. `reward_type: discretionary` marks pages that pay without published amounts. Unknown stays null, never 0.
 - Counts in the manifest, stats, audit, website bundle, scores and README are projections of `programs.json` and `paused.json`. Active is the number of records with `status: active`, not a hand-written total.
 - Hidden entries require a community-reported reason, evidence URL and report date.
 - Shared hosts such as GitHub, Google Docs and bounty platforms are excluded from domain matching.

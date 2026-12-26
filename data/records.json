@@ -112,7 +112,7 @@
     "url": "https://www.microsoft.com/en-us/msrc/bounty-online-services?rtc=1",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -157,7 +157,7 @@
     "url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -211,7 +211,7 @@
     "url": "https://oen.tw/security?lng=en-US",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -229,7 +229,7 @@
     "url": "https://7tx.ae/en/bug-bounty-program",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -238,7 +238,7 @@
     "url": "https://bugbounty.iso.vt.edu",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -247,7 +247,7 @@
     "url": "https://www.distributed.systems/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -265,7 +265,7 @@
     "url": "https://z-text.com/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -292,7 +292,7 @@
     "url": "https://www.createsolana.com/legal/safe-harbor",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -310,7 +310,7 @@
     "url": "https://www.supermoney.com/bug-bounty-program",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -337,7 +337,7 @@
     "url": "https://veritylabs.dev/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -355,7 +355,7 @@
     "url": "https://whitepaper.ethos.network/security/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -391,7 +391,7 @@
     "url": "https://orbchain.io/security",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -400,7 +400,7 @@
     "url": "https://security.panoptiq.ai",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -517,7 +517,7 @@
     "url": "https://www.aimpact.com/en/security",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -526,7 +526,7 @@
     "url": "https://trust.vulcangov.app/security.html",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -562,7 +562,7 @@
     "url": "https://docs.dcorps.com/security/BUG-BOUNTY",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -589,7 +589,7 @@
     "url": "https://ivycyber.com/security-policy",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -625,7 +625,7 @@
     "url": "https://www.mozilla.org/en-US/security/client-bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -688,7 +688,7 @@
     "url": "https://spectrocoin.com/bug-bounty.html",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -886,7 +886,7 @@
     "url": "https://www.cryptoshield.live/security.html",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -931,7 +931,7 @@
     "url": "https://security.chesscast.tv",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -958,7 +958,7 @@
     "url": "https://help.socrative.com/en/articles/4932454-reporting-security-vulnerabilities",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1030,7 +1030,7 @@
     "url": "https://www.haulvana.com/security",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1039,7 +1039,7 @@
     "url": "https://kb.euronodes.com/bounties/security-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1066,7 +1066,7 @@
     "url": "https://payvera.net/en/security-policy",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "not-defined",
     "scope_status": "not-defined"
   },
@@ -1084,7 +1084,7 @@
     "url": "https://docs.saabfi.com/bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1102,7 +1102,7 @@
     "url": "https://www.fyxer.com/vulnerability-disclosure-policy",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1147,7 +1147,7 @@
     "url": "https://arionpay.com/security/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1264,7 +1264,7 @@
     "url": "https://bankera.com/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "not-defined",
     "scope_status": "not-defined"
   },
@@ -1282,7 +1282,7 @@
     "url": "https://bugbounty.keboola.com",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1300,7 +1300,7 @@
     "url": "https://midas.exchange/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1309,7 +1309,7 @@
     "url": "https://payfar.org/en/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1327,7 +1327,7 @@
     "url": "https://docs.safefoundation.org/security/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1363,7 +1363,7 @@
     "url": "https://www.bitfinex.com/bug-bounty",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1408,7 +1408,7 @@
     "url": "https://bounty.wormhole.com",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "not-defined",
     "scope_status": "not-defined"
   },
@@ -1471,7 +1471,7 @@
     "url": "https://www.zkb.ch/reporting-security-vulnerabilities",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1507,7 +1507,7 @@
     "url": "https://www.kraken.com/security/bug-bounty",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },
@@ -1579,7 +1579,7 @@
     "url": "https://docs.ticko.xyz/resources/ticko-bug-bounty",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-26",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "scope": "defined",
     "scope_status": "defined"
   },

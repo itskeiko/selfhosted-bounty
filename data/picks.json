@@ -13,8 +13,8 @@
     }
   },
   "program_of_the_week": {
-    "company": "LFG Labs",
-    "url": "https://veritylabs.dev/bug-bounty",
+    "company": "Haulvana",
+    "url": "https://www.haulvana.com/security",
     "score": 98,
     "parts": {
       "reward": 40,
@@ -26,42 +26,6 @@
   },
   "hall_of_fame": [
     {
-      "company": "Aspora",
-      "url": "https://www.aspora.com/report-vulnerability",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
-    {
-      "company": "Bitfinex",
-      "url": "https://www.bitfinex.com/bug-bounty",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
-    {
-      "company": "Distributed Systems",
-      "url": "https://www.distributed.systems/bug-bounty",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
-    {
       "company": "Onidel",
       "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
       "score": 100,
@@ -110,8 +74,8 @@
       }
     },
     {
-      "company": "AIMPACT",
-      "url": "https://www.aimpact.com/en/security",
+      "company": "AlgoNexus",
+      "url": "https://www.algonexus.trade/security",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -144,120 +108,10 @@
         "active": 10,
         "table_depth": 8
       }
-    }
-  ],
-  "top_programs": [
+    },
     {
       "company": "Aspora",
       "url": "https://www.aspora.com/report-vulnerability",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
-    {
-      "company": "Bitfinex",
-      "url": "https://www.bitfinex.com/bug-bounty",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
-    {
-      "company": "Distributed Systems",
-      "url": "https://www.distributed.systems/bug-bounty",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
-    {
-      "company": "Onidel",
-      "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
-    {
-      "company": "1099Policy",
-      "url": "https://www.1099policy.com/security",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "Abusix",
-      "url": "https://abusix.com/security/disclosure",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "Aghanim",
-      "url": "https://support.aghanim.com/bounty-program",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "AIMPACT",
-      "url": "https://www.aimpact.com/en/security",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "American Space & Intelligence Corporation (ASIC)",
-      "url": "https://spaceintel.us/legal/bug-bounty",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "ArkanSoar",
-      "url": "https://www.arkansoar.com/bug-bounty",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -282,6 +136,152 @@
     {
       "company": "atmail",
       "url": "https://www.atmail.com/bug-bounty-terms",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    }
+  ],
+  "top_programs": [
+    {
+      "company": "Onidel",
+      "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
+      "score": 100,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 10
+      }
+    },
+    {
+      "company": "1099Policy",
+      "url": "https://www.1099policy.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Abusix",
+      "url": "https://abusix.com/security/disclosure",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Aghanim",
+      "url": "https://support.aghanim.com/bounty-program",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "AlgoNexus",
+      "url": "https://www.algonexus.trade/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "American Space & Intelligence Corporation (ASIC)",
+      "url": "https://spaceintel.us/legal/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "ArkanSoar",
+      "url": "https://www.arkansoar.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Aspora",
+      "url": "https://www.aspora.com/report-vulnerability",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Asterix",
+      "url": "https://asterix-app.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "atmail",
+      "url": "https://www.atmail.com/bug-bounty-terms",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Beyond Memory",
+      "url": "https://beyondmemory.io/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Billie",
+      "url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -340,8 +340,8 @@
       }
     },
     {
-      "company": "CreateSolana",
-      "url": "https://www.createsolana.com/legal/safe-harbor",
+      "company": "Coinpayments",
+      "url": "https://www.coinpayments.net/vulnerability-disclosure-bug-bounty-program",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -376,8 +376,32 @@
       }
     },
     {
+      "company": "dCorps",
+      "url": "https://docs.dcorps.com/security/BUG-BOUNTY",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "DeFi Intel",
       "url": "https://defi-intel.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "DepiPay",
+      "url": "https://depipay.com/bug-bounty.html",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -412,32 +436,8 @@
       }
     },
     {
-      "company": "Entratus",
-      "url": "https://www.entratus.us/bugbounty",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "Eulen",
-      "url": "https://eulen.app/security",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "Foundation",
-      "url": "https://foundation.xyz/responsible-disclosure",
+      "company": "Engineparse",
+      "url": "https://eparser.cc/legal/security",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -483,7 +483,7 @@
       "first_seen_at": "2026-12-24",
       "safe_harbour": "unknown",
       "currency": "USD",
-      "max_payout": 500
+      "max_payout": 1000
     },
     {
       "company": "Mollie",
@@ -544,9 +544,9 @@
     "bounty": 177
   },
   "safe_harbour_categories": {
-    "full": 98,
+    "full": 80,
     "partial": 19,
-    "unknown": 60
+    "unknown": 78
   },
   "quality_dashboard": {
     "generated_at": "2026-12-26",
@@ -558,33 +558,39 @@
       "total": 333
     },
     "safe_harbour": {
-      "full": 100,
+      "full": 80,
       "partial": 19,
-      "unknown": 62
+      "unknown": 82
     },
     "safe_harbour_visible": {
-      "full": 98,
+      "full": 80,
       "partial": 19,
-      "unknown": 60
+      "unknown": 78
     },
     "rewards": {
-      "with_table": 169,
-      "unknown": 12,
-      "with_range": 169,
-      "max_payout": 1000000,
+      "total_max_payout": 6393521,
+      "total_by_currency": {
+        "EUR": 60124,
+        "GBP": 12777,
+        "USD": 6320620
+      },
+      "with_table": 168,
+      "unknown": 13,
+      "with_range": 167,
+      "max_payout": 1500000,
       "by_currency": {
-        "USD": 159,
+        "USD": 158,
         "EUR": 9,
         "GBP": 1
       }
     },
-    "average_score": 84.04,
+    "average_score": 81.66,
     "active_entries": 181,
     "visible_active": 177,
     "hidden_flagged": 4,
     "paused": 152,
-    "full_safe_harbour": 100,
-    "safe_harbour_unknown": 62,
-    "with_reward_table": 169
+    "full_safe_harbour": 80,
+    "safe_harbour_unknown": 82,
+    "with_reward_table": 168
   }
 }

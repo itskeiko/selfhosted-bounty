@@ -18,59 +18,29 @@
     "total": 333
   },
   "safe_harbour": {
-    "full": 100,
+    "full": 80,
     "partial": 19,
-    "unknown": 62
+    "unknown": 82
   },
   "rewards": {
-    "with_table": 169,
-    "unknown": 12,
-    "with_range": 169,
-    "max_payout": 1000000,
+    "total_max_payout": 6393521,
+    "total_by_currency": {
+      "EUR": 60124,
+      "GBP": 12777,
+      "USD": 6320620
+    },
+    "with_table": 168,
+    "unknown": 13,
+    "with_range": 167,
+    "max_payout": 1500000,
     "by_currency": {
-      "USD": 159,
+      "USD": 158,
       "EUR": 9,
       "GBP": 1
     }
   },
-  "average_score": 84.04,
+  "average_score": 81.66,
   "programs": [
-    {
-      "company": "Aspora",
-      "url": "https://www.aspora.com/report-vulnerability",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
-    {
-      "company": "Bitfinex",
-      "url": "https://www.bitfinex.com/bug-bounty",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
-    {
-      "company": "Distributed Systems",
-      "url": "https://www.distributed.systems/bug-bounty",
-      "score": 100,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 10
-      }
-    },
     {
       "company": "Onidel",
       "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
@@ -120,8 +90,8 @@
       }
     },
     {
-      "company": "AIMPACT",
-      "url": "https://www.aimpact.com/en/security",
+      "company": "AlgoNexus",
+      "url": "https://www.algonexus.trade/security",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -156,6 +126,18 @@
       }
     },
     {
+      "company": "Aspora",
+      "url": "https://www.aspora.com/report-vulnerability",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "Asterix",
       "url": "https://asterix-app.com/bug-bounty",
       "score": 98,
@@ -170,6 +152,30 @@
     {
       "company": "atmail",
       "url": "https://www.atmail.com/bug-bounty-terms",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Beyond Memory",
+      "url": "https://beyondmemory.io/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Billie",
+      "url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -228,8 +234,8 @@
       }
     },
     {
-      "company": "CreateSolana",
-      "url": "https://www.createsolana.com/legal/safe-harbor",
+      "company": "Coinpayments",
+      "url": "https://www.coinpayments.net/vulnerability-disclosure-bug-bounty-program",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -264,8 +270,32 @@
       }
     },
     {
+      "company": "dCorps",
+      "url": "https://docs.dcorps.com/security/BUG-BOUNTY",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "DeFi Intel",
       "url": "https://defi-intel.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "DepiPay",
+      "url": "https://depipay.com/bug-bounty.html",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -300,6 +330,18 @@
       }
     },
     {
+      "company": "Engineparse",
+      "url": "https://eparser.cc/legal/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "Entratus",
       "url": "https://www.entratus.us/bugbounty",
       "score": 98,
@@ -324,6 +366,18 @@
       }
     },
     {
+      "company": "Euronodes",
+      "url": "https://kb.euronodes.com/bounties/security-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "Foundation",
       "url": "https://foundation.xyz/responsible-disclosure",
       "score": 98,
@@ -338,6 +392,18 @@
     {
       "company": "Fusiora",
       "url": "https://fusiora.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Gaokey",
+      "url": "https://key.gao.global/security",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -408,6 +474,18 @@
       }
     },
     {
+      "company": "Haulvana",
+      "url": "https://www.haulvana.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "Helixbeat",
       "url": "https://docs.helixbeat.com/bounty.html",
       "score": 98,
@@ -444,42 +522,6 @@
       }
     },
     {
-      "company": "Keboola",
-      "url": "https://bugbounty.keboola.com",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "Kraken",
-      "url": "https://www.kraken.com/security/bug-bounty",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "LFG Labs",
-      "url": "https://veritylabs.dev/bug-bounty",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
       "company": "Loox",
       "url": "https://loox.app/legal/loox-bug-bounty-policy",
       "score": 98,
@@ -494,6 +536,18 @@
     {
       "company": "LunoVPN",
       "url": "https://www.lunovpn.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Midas",
+      "url": "https://midas.exchange/bug-bounty",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -576,30 +630,6 @@
       }
     },
     {
-      "company": "PayFar",
-      "url": "https://payfar.org/en/bug-bounty",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "PayVera",
-      "url": "https://payvera.net/en/security-policy",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
       "company": "Pintu",
       "url": "https://bugbounty.pintu.co.id/policy",
       "score": 98,
@@ -660,8 +690,8 @@
       }
     },
     {
-      "company": "SpectroCoin",
-      "url": "https://spectrocoin.com/bug-bounty.html",
+      "company": "Spark",
+      "url": "https://sparkmailapp.com/legal/responsible-disclosure",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -756,8 +786,32 @@
       }
     },
     {
+      "company": "Vulcan Technologies",
+      "url": "https://trust.vulcangov.app/security.html",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "Waitwhile",
       "url": "https://waitwhile.com/security/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Wallbox",
+      "url": "https://wallbox.com/.well-known/security-policy.html",
       "score": 98,
       "parts": {
         "reward": 40,
@@ -780,42 +834,6 @@
       }
     },
     {
-      "company": "Wormhole",
-      "url": "https://bounty.wormhole.com",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "Zürcher Kantonalbank",
-      "url": "https://www.zkb.ch/reporting-security-vulnerabilities",
-      "score": 98,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "AlgoNexus",
-      "url": "https://www.algonexus.trade/security",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
       "company": "AMILLIPAY",
       "url": "https://www.amillipay.com/security",
       "score": 96,
@@ -828,92 +846,8 @@
       }
     },
     {
-      "company": "ArionPay",
-      "url": "https://arionpay.com/security/bug-bounty",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Bankera",
-      "url": "https://bankera.com/bug-bounty",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Beyond Memory",
-      "url": "https://beyondmemory.io/security",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Chesscast",
-      "url": "https://security.chesscast.tv",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Coinpayments",
-      "url": "https://www.coinpayments.net/vulnerability-disclosure-bug-bounty-program",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "CryptoShield",
-      "url": "https://www.cryptoshield.live/security.html",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "DepiPay",
-      "url": "https://depipay.com/bug-bounty.html",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Engineparse",
-      "url": "https://eparser.cc/legal/security",
+      "company": "Ethos",
+      "url": "https://whitepaper.ethos.network/security/bug-bounty",
       "score": 96,
       "parts": {
         "reward": 40,
@@ -936,8 +870,8 @@
       }
     },
     {
-      "company": "Gaokey",
-      "url": "https://key.gao.global/security",
+      "company": "Fyxer",
+      "url": "https://www.fyxer.com/vulnerability-disclosure-policy",
       "score": 96,
       "parts": {
         "reward": 40,
@@ -972,42 +906,6 @@
       }
     },
     {
-      "company": "MNX",
-      "url": "https://docs.mnx.fi/security/bug-bounty",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Oen Tech",
-      "url": "https://oen.tw/security?lng=en-US",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "OrbChain",
-      "url": "https://orbchain.io/security",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
       "company": "PanLuma",
       "url": "https://www.panluma.ai/security/disclosure",
       "score": 96,
@@ -1020,80 +918,8 @@
       }
     },
     {
-      "company": "PANOPTIQ",
-      "url": "https://security.panoptiq.ai",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Safe Foundation",
-      "url": "https://docs.safefoundation.org/security/bug-bounty",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Socrative",
-      "url": "https://help.socrative.com/en/articles/4932454-reporting-security-vulnerabilities",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Spark",
-      "url": "https://sparkmailapp.com/legal/responsible-disclosure",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "SuperMoney",
-      "url": "https://www.supermoney.com/bug-bounty-program",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Ticko",
-      "url": "https://docs.ticko.xyz/resources/ticko-bug-bounty",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Virginia Tech",
-      "url": "https://bugbounty.iso.vt.edu",
+      "company": "SaabFi",
+      "url": "https://docs.saabfi.com/bounty",
       "score": 96,
       "parts": {
         "reward": 40,
@@ -1116,32 +942,8 @@
       }
     },
     {
-      "company": "Wallbox",
-      "url": "https://wallbox.com/.well-known/security-policy.html",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "Z-TEXT",
-      "url": "https://z-text.com/bug-bounty",
-      "score": 96,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 25,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "7TX",
-      "url": "https://7tx.ae/en/bug-bounty-program",
+      "company": "Ivy Cyber",
+      "url": "https://ivycyber.com/security-policy",
       "score": 94,
       "parts": {
         "reward": 40,
@@ -1152,8 +954,8 @@
       }
     },
     {
-      "company": "Mozilla",
-      "url": "https://www.mozilla.org/en-US/security/client-bug-bounty",
+      "company": "MNX",
+      "url": "https://docs.mnx.fi/security/bug-bounty",
       "score": 94,
       "parts": {
         "reward": 40,
@@ -1176,20 +978,20 @@
       }
     },
     {
-      "company": "Yammer",
-      "url": "https://www.microsoft.com/en-us/msrc/bounty-online-services?rtc=1",
-      "score": 94,
+      "company": "Aurasell",
+      "url": "https://www.aurasell.ai/bug-bounty",
+      "score": 83,
       "parts": {
         "reward": 40,
-        "safe_harbour": 25,
+        "safe_harbour": 10,
         "contact": 15,
         "active": 10,
-        "table_depth": 4
+        "table_depth": 8
       }
     },
     {
-      "company": "Aurasell",
-      "url": "https://www.aurasell.ai/bug-bounty",
+      "company": "BisectHosting",
+      "url": "https://www.bisecthosting.com/bug-bounty",
       "score": 83,
       "parts": {
         "reward": 40,
@@ -1320,18 +1122,6 @@
       }
     },
     {
-      "company": "BisectHosting",
-      "url": "https://www.bisecthosting.com/bug-bounty",
-      "score": 81,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 10,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
       "company": "Coda Payments",
       "url": "https://www.coda.co/policy/coda-payments-vulnerability-disclosure-policy",
       "score": 81,
@@ -1392,8 +1182,80 @@
       }
     },
     {
+      "company": "Bitfinex",
+      "url": "https://www.bitfinex.com/bug-bounty",
+      "score": 75,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 10
+      }
+    },
+    {
+      "company": "Distributed Systems",
+      "url": "https://www.distributed.systems/bug-bounty",
+      "score": 75,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 10
+      }
+    },
+    {
+      "company": "0DIN",
+      "url": "https://0din.ai/policy",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "7TX",
+      "url": "https://7tx.ae/en/bug-bounty-program",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "Advin Servers",
       "url": "https://advinservers.com/docs/information/bug-bounty",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "AfterQuery",
+      "url": "https://docs.afterquery.com/report-a-bug",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "AIMPACT",
+      "url": "https://www.aimpact.com/en/security",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1416,8 +1278,20 @@
       }
     },
     {
-      "company": "Billie",
-      "url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
+      "company": "Bankera",
+      "url": "https://bankera.com/bug-bounty",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Birdview",
+      "url": "https://birdviewpsa.com/company/vulnerability-reward-program",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1476,8 +1350,20 @@
       }
     },
     {
-      "company": "ClickTime",
-      "url": "https://s41153.pcdn.co/policy/security-reward-program",
+      "company": "CreateSolana",
+      "url": "https://www.createsolana.com/legal/safe-harbor",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "CryptoShield",
+      "url": "https://www.cryptoshield.live/security.html",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1490,18 +1376,6 @@
     {
       "company": "CryptoSwapPro",
       "url": "https://www.cryptoswappro.io/trust",
-      "score": 73,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 0,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "dCorps",
-      "url": "https://docs.dcorps.com/security/BUG-BOUNTY",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1536,30 +1410,6 @@
       }
     },
     {
-      "company": "Ethos",
-      "url": "https://whitepaper.ethos.network/security/bug-bounty",
-      "score": 73,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 0,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "Euronodes",
-      "url": "https://kb.euronodes.com/bounties/security-bounty",
-      "score": 73,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 0,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
       "company": "Exponent",
       "url": "https://docs.exponent.finance/user-documentation/audits-bug-bounty",
       "score": 73,
@@ -1574,18 +1424,6 @@
     {
       "company": "Flux",
       "url": "https://runonflux.com/bug-bounty",
-      "score": 73,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 0,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "Fyxer",
-      "url": "https://www.fyxer.com/vulnerability-disclosure-policy",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1632,8 +1470,8 @@
       }
     },
     {
-      "company": "Haulvana",
-      "url": "https://www.haulvana.com/security",
+      "company": "HTX",
+      "url": "https://www.htx.com/bug-bounty",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1644,8 +1482,20 @@
       }
     },
     {
-      "company": "HTX",
-      "url": "https://www.htx.com/bug-bounty",
+      "company": "Keboola",
+      "url": "https://bugbounty.keboola.com",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Kraken",
+      "url": "https://www.kraken.com/security/bug-bounty",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1668,8 +1518,8 @@
       }
     },
     {
-      "company": "Loopscale",
-      "url": "https://docs.loopscale.com/resources/audits",
+      "company": "LFG Labs",
+      "url": "https://veritylabs.dev/bug-bounty",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1680,8 +1530,20 @@
       }
     },
     {
-      "company": "Midas",
-      "url": "https://midas.exchange/bug-bounty",
+      "company": "Livesport",
+      "url": "https://bugbounty.livesport.eu",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Loopscale",
+      "url": "https://docs.loopscale.com/resources/audits",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1716,8 +1578,44 @@
       }
     },
     {
+      "company": "Oen Tech",
+      "url": "https://oen.tw/security?lng=en-US",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "Parabol",
       "url": "https://www.parabol.co/security-disclosure",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "PayFar",
+      "url": "https://payfar.org/en/bug-bounty",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "PayVera",
+      "url": "https://payvera.net/en/security-policy",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1776,8 +1674,32 @@
       }
     },
     {
+      "company": "SpectroCoin",
+      "url": "https://spectrocoin.com/bug-bounty.html",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "Strise",
       "url": "https://docs.strise.ai/technology/bug-bounty-program",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "SuperMoney",
+      "url": "https://www.supermoney.com/bug-bounty-program",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1800,6 +1722,18 @@
       }
     },
     {
+      "company": "Ticko",
+      "url": "https://docs.ticko.xyz/resources/ticko-bug-bounty",
+      "score": 73,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
       "company": "Totalcoin",
       "url": "https://totalcoin.io/bug-bounty",
       "score": 73,
@@ -1812,20 +1746,8 @@
       }
     },
     {
-      "company": "TryHackMe",
-      "url": "https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program",
-      "score": 73,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 0,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 8
-      }
-    },
-    {
-      "company": "Vulcan Technologies",
-      "url": "https://trust.vulcangov.app/security.html",
+      "company": "Wormhole",
+      "url": "https://bounty.wormhole.com",
       "score": 73,
       "parts": {
         "reward": 40,
@@ -1872,27 +1794,15 @@
       }
     },
     {
-      "company": "0DIN",
-      "url": "https://0din.ai/policy",
-      "score": 71,
+      "company": "Zürcher Kantonalbank",
+      "url": "https://www.zkb.ch/reporting-security-vulnerabilities",
+      "score": 73,
       "parts": {
         "reward": 40,
         "safe_harbour": 0,
         "contact": 15,
         "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
-      "company": "AfterQuery",
-      "url": "https://docs.afterquery.com/report-a-bug",
-      "score": 71,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 0,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
+        "table_depth": 8
       }
     },
     {
@@ -1908,8 +1818,32 @@
       }
     },
     {
-      "company": "Birdview",
-      "url": "https://birdviewpsa.com/company/vulnerability-reward-program",
+      "company": "ArionPay",
+      "url": "https://arionpay.com/security/bug-bounty",
+      "score": 71,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 6
+      }
+    },
+    {
+      "company": "Chesscast",
+      "url": "https://security.chesscast.tv",
+      "score": 71,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 6
+      }
+    },
+    {
+      "company": "ClickTime",
+      "url": "https://s41153.pcdn.co/policy/security-reward-program",
       "score": 71,
       "parts": {
         "reward": 40,
@@ -1944,18 +1878,6 @@
       }
     },
     {
-      "company": "Livesport",
-      "url": "https://bugbounty.livesport.eu",
-      "score": 71,
-      "parts": {
-        "reward": 40,
-        "safe_harbour": 0,
-        "contact": 15,
-        "active": 10,
-        "table_depth": 6
-      }
-    },
-    {
       "company": "Nervos",
       "url": "https://bounty.nervos.org/en",
       "score": 71,
@@ -1968,8 +1890,80 @@
       }
     },
     {
-      "company": "SaabFi",
-      "url": "https://docs.saabfi.com/bounty",
+      "company": "OrbChain",
+      "url": "https://orbchain.io/security",
+      "score": 71,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 6
+      }
+    },
+    {
+      "company": "PANOPTIQ",
+      "url": "https://security.panoptiq.ai",
+      "score": 71,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 6
+      }
+    },
+    {
+      "company": "Safe Foundation",
+      "url": "https://docs.safefoundation.org/security/bug-bounty",
+      "score": 71,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 6
+      }
+    },
+    {
+      "company": "Socrative",
+      "url": "https://help.socrative.com/en/articles/4932454-reporting-security-vulnerabilities",
+      "score": 71,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 6
+      }
+    },
+    {
+      "company": "TryHackMe",
+      "url": "https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program",
+      "score": 71,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 6
+      }
+    },
+    {
+      "company": "Virginia Tech",
+      "url": "https://bugbounty.iso.vt.edu",
+      "score": 71,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 6
+      }
+    },
+    {
+      "company": "Z-TEXT",
+      "url": "https://z-text.com/bug-bounty",
       "score": 71,
       "parts": {
         "reward": 40,
@@ -2004,8 +1998,20 @@
       }
     },
     {
-      "company": "Ivy Cyber",
-      "url": "https://ivycyber.com/security-policy",
+      "company": "Mozilla",
+      "url": "https://www.mozilla.org/en-US/security/client-bug-bounty",
+      "score": 69,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 0,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 4
+      }
+    },
+    {
+      "company": "Yammer",
+      "url": "https://www.microsoft.com/en-us/msrc/bounty-online-services?rtc=1",
       "score": 69,
       "parts": {
         "reward": 40,
