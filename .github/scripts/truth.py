@@ -567,7 +567,8 @@ def render_readme(root, facts):
 [![Visible active programs](https://img.shields.io/badge/visible%20active%20programs-{visible}-6f8a77?style=flat-square)](data/scam-flags.json)
 [![Full safe harbour](https://img.shields.io/badge/full%20safe%20harbour-{safe['full']}-475569)](data/manifest.json)
 
-<p align="center"><a href="#snapshot">Snapshot</a> · <a href="#rewards">Rewards</a> · <a href="#fresh-5">Fresh 5</a> · <a href="#how-we-check">How we check</a> · <a href="#program-score">Program Score</a> · <a href="#quick-start">Quick start</a> · <a href="#data-files">Data files</a> · <a href="#record-fields">Record fields</a> · <a href="#host">Host</a> · <a href="#corrections">Corrections</a> · <a href="#support">Support</a> · <a href="#licence">Licence</a></p>  > [!IMPORTANT]
+<p align="center"><a href="#snapshot">Snapshot</a> · <a href="#rewards">Rewards</a> · <a href="#fresh-5">Fresh 5</a> · <a href="#how-we-check">How we check</a> · <a href="#program-score">Program Score</a> · <a href="#quick-start">Quick start</a> · <a href="#data-files">Data files</a> · <a href="#record-fields">Record fields</a> · <a href="#host">Host</a> · <a href="#corrections">Corrections</a> · <a href="#support">Support</a> · <a href="#licence">Licence</a></p>
+
 
 > [!IMPORTANT]
 > This list only helps you find programs. It is not a bug bounty program, so please do not send reports here. Send each finding directly to the company through its official page, and stay within its scope and rules.
