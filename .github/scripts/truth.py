@@ -554,18 +554,20 @@ def render_readme(root, facts):
         for index, row in enumerate(facts["scores"][:5], 1)
     )
     licence = (root / "LICENSE").read_text(encoding="utf-8").strip() if (root / "LICENSE").exists() else "unknown"
-    return f"""<img src="docs/assets/hero.svg" alt="Find paid self-hosted programs. A simple list that helps hunters find bug bounty programs companies run themselves." width="880">
+    return f"""<img src="docs/assets/hero.svg" alt="selfhosted-bounty" width="880">
 
 <table>
 <tr>
-<td width="96" valign="top"><img src="docs/assets/logo.png" alt="its-keiko logo" width="84"></td>
-<td valign="center"><img alt="Paid, self-hosted bug bounty programs, checked against official company pages, read the scope before testing" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1100&color=7d8a99&center=false&vCenter=true&width=760&height=36&lines=Paid%2C+self-hosted+bug+bounty+programs;Checked+against+official+company+pages;Read+the+scope+before+testing"></td>
+<td width="190" valign="top"><img src="docs/assets/logo.png" alt="its-keiko logo" width="170" height="170"></td>
+<td valign="center"><h1>Find a paid program</h1><img alt="Paid, self-hosted bug bounty programs, checked against official company pages, read the scope before testing" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1100&color=7d8a99&center=false&vCenter=true&width=760&height=36&lines=Paid%2C+self-hosted+bug+bounty+programs;Checked+against+official+company+pages;Read+the+scope+before+testing"></td>
 </tr>
 </table>
 
 [![Active programs](https://img.shields.io/badge/active%20programs-{active}-3f5f5b)](data/manifest.json)
 [![Visible active programs](https://img.shields.io/badge/visible%20active%20programs-{visible}-6f8a77?style=flat-square)](data/scam-flags.json)
 [![Full safe harbour](https://img.shields.io/badge/full%20safe%20harbour-{safe['full']}-475569)](data/manifest.json)
+
+<p align="center"><a href="#snapshot">Snapshot</a> · <a href="#rewards">Rewards</a> · <a href="#fresh-5">Fresh 5</a> · <a href="#how-we-check">How we check</a> · <a href="#program-score">Program Score</a> · <a href="#quick-start">Quick start</a> · <a href="#data-files">Data files</a> · <a href="#record-fields">Record fields</a> · <a href="#host">Host</a> · <a href="#corrections">Corrections</a> · <a href="#support">Support</a> · <a href="#licence">Licence</a></p>  > [!IMPORTANT]
 
 > [!IMPORTANT]
 > This list only helps you find programs. It is not a bug bounty program, so please do not send reports here. Send each finding directly to the company through its official page, and stay within its scope and rules.
