@@ -1,7 +1,7 @@
 {
   "schema": "itskeiko-website-data/1",
-  "generated_at_utc": "2026-12-26T19:03:24Z",
-  "programs_sha256": "8a43aea054d668f69c3893e4699fe3ad34fe9e8d12da018043af56fc68e04ba9",
+  "generated_at_utc": "2026-12-26T20:36:53Z",
+  "programs_sha256": "7562b0745f1b3b1492eba9474f152d076f81087880a9dae8193ac9bc74fbe357",
   "counts": {
     "active": 181,
     "visible_active": 177,
@@ -9,16 +9,22 @@
     "paused": 152,
     "total": 333
   },
-  "full_safe_harbor": 80,
+  "full_safe_harbor": 100,
   "safe_harbour": {
-    "full": 80,
-    "unknown": 101
+    "full": 100,
+    "partial": 19,
+    "unknown": 62
   },
   "reward": {
-    "with_table": 168,
-    "empty_table": 13,
-    "with_range": 167,
-    "max_payout": 1500000
+    "with_table": 169,
+    "empty_table": 12,
+    "with_range": 169,
+    "max_payout": 1000000,
+    "by_currency": {
+      "USD": 159,
+      "EUR": 9,
+      "GBP": 1
+    }
   },
   "programs": [
     {
@@ -31,8 +37,7 @@
       "payout_table": {
         "critical": 3000,
         "high": 500,
-        "medium": 250,
-        "low": 0
+        "medium": 250
       },
       "min_payout": 250,
       "max_payout": 3000,
@@ -43,8 +48,9 @@
       "first_seen_at": "2026-12-25",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
-      "hidden": false,
       "notes": "Audited 2026-12-26: official bug bounty page is live; rewards $250 moderate, $500 high, $1000-$3000 critical.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -64,15 +70,13 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
-      "min_payout": 0,
-      "max_payout": 0,
-      "payout_table": {
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
+      "min_payout": null,
+      "max_payout": null,
+      "payout_table": null,
       "notes": "Audited 2026-12-26: rewards are discretionary in IDNA, amounts undisclosed; report to info@idena.io.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -91,15 +95,13 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
-      "min_payout": 0,
-      "max_payout": 0,
-      "payout_table": {
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
+      "min_payout": null,
+      "max_payout": null,
+      "payout_table": null,
       "notes": "Audited 2026-12-26: discretionary cash rewards, amounts undisclosed on the official policy page.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -126,15 +128,16 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
       "min_payout": 100,
-      "max_payout": 1000,
+      "max_payout": 500,
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
+        "critical": 500,
         "high": 250,
         "medium": 100,
-        "low": 0
+        "low": 100
       },
       "notes": "Audited 2026-12-26: official tiers are $100 medium, $250 high, $1000 critical.",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -154,6 +157,12 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -162,7 +171,6 @@
       "contact": "mailto:support@logmeonce.com",
       "program_type": "bounty",
       "status": "active",
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -174,6 +182,12 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "safe_harbour": "partial",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -193,6 +207,12 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -212,6 +232,12 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -220,7 +246,6 @@
       "contact": "mailto:info@careevolution.com",
       "program_type": "bounty",
       "status": "active",
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -232,6 +257,12 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "safe_harbour": "partial",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -240,7 +271,6 @@
       "contact": "mailto:disclosures@automox.com",
       "program_type": "bounty",
       "status": "active",
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -253,6 +283,11 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -261,7 +296,6 @@
       "contact": "mailto:security@ampcode.com",
       "program_type": "bounty",
       "status": "active",
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -274,6 +308,11 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -293,6 +332,12 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -301,7 +346,6 @@
       "contact": "https://msrc.microsoft.com/report/vulnerability/new",
       "program_type": "bounty",
       "status": "active",
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -317,6 +361,14 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "safe_harbour": "full",
+      "payout_table": {
+        "critical": 20000,
+        "low": 20000
+      },
+      "currency": "USD",
+      "min_payout": 20000,
+      "max_payout": 20000,
       "visibility": "visible"
     },
     {
@@ -336,6 +388,12 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -355,6 +413,12 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "visible"
     },
     {
@@ -367,12 +431,10 @@
       "payout_table": {
         "critical": 1000,
         "high": 500,
-        "medium": 250,
-        "low": 100
+        "medium": 250
       },
-      "min_payout": 100,
+      "min_payout": 250,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -407,7 +469,6 @@
       },
       "min_payout": 50,
       "max_payout": 1250,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -434,16 +495,15 @@
       "contact": "mailto:disclosure@billie.io",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 535,
-        "high": 214,
-        "medium": 107,
-        "low": 54
+        "critical": 500,
+        "high": 200,
+        "medium": 100,
+        "low": 50
       },
-      "min_payout": 54,
-      "max_payout": 535,
-      "safe_harbor": "partial",
+      "min_payout": 50,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -451,7 +511,7 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "rewards": {
         "critical": "€500",
         "high": "€200",
@@ -477,7 +537,6 @@
       },
       "min_payout": 300,
       "max_payout": 800,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -528,6 +587,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -536,15 +596,15 @@
       "contact": "mailto:development@gifty.nl",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 1071,
-        "high": 375,
-        "medium": 107,
-        "low": 54
+        "critical": 50,
+        "high": 50,
+        "medium": 50,
+        "low": 50
       },
-      "min_payout": 54,
-      "max_payout": 1071,
+      "min_payout": 50,
+      "max_payout": 50,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -562,6 +622,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -570,16 +631,14 @@
       "contact": "https://eparser.cc/legal/security",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 161,
-        "high": 80,
-        "medium": 32,
-        "low": 11
+        "high": 150,
+        "medium": 75,
+        "low": 30
       },
-      "min_payout": 11,
-      "max_payout": 161,
-      "safe_harbor": "full",
+      "min_payout": 30,
+      "max_payout": 150,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -607,14 +666,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 3500,
-        "high": 1500,
-        "medium": 500,
-        "low": 100
+        "critical": 1500,
+        "high": 500,
+        "medium": 100,
+        "low": 35
       },
-      "min_payout": 100,
-      "max_payout": 3500,
-      "safe_harbor": "partial",
+      "min_payout": 35,
+      "max_payout": 1500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -632,6 +690,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -642,14 +701,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 3020,
-        "high": 906,
-        "medium": 302,
-        "low": 91
+        "high": 30000,
+        "medium": 10000,
+        "low": 3000
       },
-      "min_payout": 91,
-      "max_payout": 3020,
-      "safe_harbor": "full",
+      "min_payout": 3000,
+      "max_payout": 30000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -666,6 +723,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -676,12 +734,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 300,
-        "high": 150,
-        "medium": 100
+        "critical": 150,
+        "high": 100,
+        "medium": 20
       },
-      "min_payout": 100,
-      "max_payout": 300,
+      "min_payout": 20,
+      "max_payout": 150,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -698,6 +756,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -714,7 +773,6 @@
       },
       "min_payout": 100,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -731,6 +789,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -741,14 +800,11 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 10000,
-        "high": 500,
-        "medium": 250,
-        "low": 75
+        "medium": 500,
+        "low": 250
       },
-      "min_payout": 75,
-      "max_payout": 10000,
-      "safe_harbor": "full",
+      "min_payout": 250,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -764,6 +820,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -782,7 +839,6 @@
       },
       "min_payout": 20,
       "max_payout": 750,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -794,6 +850,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -810,7 +868,6 @@
       },
       "min_payout": 250,
       "max_payout": 1500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -827,6 +884,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -861,6 +919,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -869,16 +928,15 @@
       "contact": "mailto:security@cybora.tech",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 803,
-        "high": 213,
-        "medium": 107,
-        "low": 54
+        "critical": 200,
+        "high": 50,
+        "medium": 10,
+        "low": 1000
       },
-      "min_payout": 54,
-      "max_payout": 803,
-      "safe_harbor": "full",
+      "min_payout": 10,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -914,7 +972,6 @@
       },
       "min_payout": 182,
       "max_payout": 2141,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -927,6 +984,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -944,7 +1002,6 @@
       },
       "min_payout": 50,
       "max_payout": 600,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -972,7 +1029,8 @@
       },
       "kyc": "required",
       "active_until": "2027-02-24",
-      "valid_until": "2027-12-20"
+      "valid_until": "2027-12-20",
+      "safe_harbour": "full"
     },
     {
       "company": "CreateSolana",
@@ -982,14 +1040,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 10000,
-        "high": 5000,
-        "medium": 1000,
-        "low": 500
+        "critical": 1000,
+        "high": 500,
+        "medium": 100,
+        "low": 50
       },
-      "min_payout": 500,
-      "max_payout": 10000,
-      "safe_harbor": "full",
+      "min_payout": 50,
+      "max_payout": 1000,
       "identity_verification": "not-required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1007,6 +1064,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -1018,13 +1076,11 @@
       "currency": "USD",
       "payout_table": {
         "critical": 150,
-        "high": 150,
-        "medium": 100,
-        "low": 50
+        "high": 100,
+        "medium": 50
       },
       "min_payout": 50,
       "max_payout": 150,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1041,6 +1097,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -1051,14 +1108,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 20000,
-        "high": 5000,
-        "medium": 1000,
-        "low": 250
+        "high": 1000,
+        "medium": 250,
+        "low": 50
       },
-      "min_payout": 250,
-      "max_payout": 20000,
-      "safe_harbor": "full",
+      "min_payout": 50,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1104,6 +1159,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -1114,14 +1171,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 10000,
-        "high": 2500,
-        "medium": 1000,
-        "low": 500
+        "critical": 2500,
+        "high": 1000,
+        "medium": 500,
+        "low": 100
       },
-      "min_payout": 500,
-      "max_payout": 10000,
-      "safe_harbor": "full",
+      "min_payout": 100,
+      "max_payout": 2500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1150,14 +1206,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 2500,
-        "medium": 1000,
-        "low": 250
+        "critical": 2500,
+        "high": 1000,
+        "medium": 250,
+        "low": 100
       },
-      "min_payout": 250,
-      "max_payout": 5000,
-      "safe_harbor": "full",
+      "min_payout": 100,
+      "max_payout": 2500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1175,6 +1230,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -1185,14 +1241,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
+        "critical": 50,
         "high": 250,
         "medium": 100,
-        "low": 50
+        "low": 10
       },
-      "min_payout": 50,
-      "max_payout": 1000,
-      "safe_harbor": "full",
+      "min_payout": 10,
+      "max_payout": 250,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1221,13 +1276,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 1000,
-        "medium": 250
+        "critical": 1000,
+        "high": 500,
+        "medium": 50,
+        "low": 50
       },
-      "min_payout": 250,
-      "max_payout": 5000,
-      "safe_harbor": "partial",
+      "min_payout": 50,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1236,7 +1291,7 @@
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
       "screened_at": "2026-12-26",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "rewards": {
         "critical": "$1,000 USD",
         "high": "$500 USD",
@@ -1256,13 +1311,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 10000,
-        "high": 2500,
-        "medium": 500,
-        "low": 100
+        "critical": 1000,
+        "high": 1000,
+        "medium": 1000,
+        "low": 1000
       },
-      "min_payout": 100,
-      "max_payout": 10000,
+      "min_payout": 1000,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -1280,6 +1335,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -1297,7 +1353,6 @@
       },
       "min_payout": 40,
       "max_payout": 300,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1310,6 +1365,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -1326,7 +1382,6 @@
       },
       "min_payout": 200,
       "max_payout": 1502,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1338,6 +1393,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -1355,7 +1412,6 @@
       },
       "min_payout": 500,
       "max_payout": 25000,
-      "safe_harbor": "partial",
       "identity_verification": "required",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -1367,6 +1423,8 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -1384,7 +1442,6 @@
       },
       "min_payout": 120,
       "max_payout": 1446,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1396,6 +1453,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -1406,14 +1465,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
         "high": 2000,
         "medium": 500,
-        "low": 0
+        "low": 150
       },
-      "min_payout": 0,
-      "max_payout": 5000,
-      "safe_harbor": "full",
+      "min_payout": 150,
+      "max_payout": 2000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1430,6 +1487,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -1440,14 +1498,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 250,
-        "high": 75,
-        "medium": 25,
-        "low": 10
+        "critical": 500,
+        "high": 150,
+        "medium": 50,
+        "low": 25
       },
-      "min_payout": 10,
-      "max_payout": 250,
-      "safe_harbor": "full",
+      "min_payout": 25,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1476,13 +1533,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
-        "high": 500,
-        "medium": 250,
+        "critical": 500,
+        "high": 250,
+        "medium": 100,
         "low": 100
       },
       "min_payout": 100,
-      "max_payout": 1000,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1500,6 +1557,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -1517,7 +1575,6 @@
       },
       "min_payout": 500,
       "max_payout": 50000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1539,7 +1596,9 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "active_until": "2027-02-24",
-      "valid_until": "2027-12-20"
+      "valid_until": "2027-12-20",
+      "safe_harbour": "full",
+      "rewards": null
     },
     {
       "company": "AMILLIPAY",
@@ -1551,12 +1610,10 @@
       "payout_table": {
         "critical": 500,
         "high": 250,
-        "medium": 100,
-        "low": 0
+        "medium": 100
       },
-      "min_payout": 0,
+      "min_payout": 100,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1584,13 +1641,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
         "high": 500,
         "medium": 250,
         "low": 100
       },
       "min_payout": 100,
-      "max_payout": 1000,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -1607,6 +1663,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -1615,16 +1672,15 @@
       "contact": "mailto:security@tiquo.co",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "GBP",
       "payout_table": {
-        "critical": 12777,
-        "high": 1278,
-        "medium": 192,
-        "low": 64
+        "critical": 1000,
+        "high": 150,
+        "medium": 50,
+        "low": 10
       },
-      "min_payout": 64,
-      "max_payout": 12777,
-      "safe_harbor": "full",
+      "min_payout": 10,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1670,6 +1726,8 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -1704,6 +1762,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -1715,13 +1774,12 @@
       "currency": "USD",
       "payout_table": {
         "critical": 1000,
-        "high": 300,
-        "medium": 80,
+        "high": 1000,
+        "medium": 300,
         "low": 30
       },
       "min_payout": 30,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1750,14 +1808,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 2500,
-        "medium": 1000,
-        "low": 250
+        "critical": 2500,
+        "high": 1000,
+        "medium": 250,
+        "low": 100
       },
-      "min_payout": 250,
-      "max_payout": 5000,
-      "safe_harbor": "full",
+      "min_payout": 100,
+      "max_payout": 2500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1786,14 +1843,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1292,
-        "high": 646,
-        "medium": 129,
-        "low": 65
+        "critical": 2000,
+        "high": 1000,
+        "medium": 200,
+        "low": 100
       },
-      "min_payout": 65,
-      "max_payout": 1292,
-      "safe_harbor": "full",
+      "min_payout": 100,
+      "max_payout": 2000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1846,6 +1902,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -1863,7 +1920,6 @@
       },
       "min_payout": 250,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1881,6 +1937,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -1898,7 +1955,6 @@
       },
       "min_payout": 50,
       "max_payout": 1000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1906,11 +1962,12 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -1921,13 +1978,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1500,
-        "high": 500,
-        "medium": 150
+        "high": 1500,
+        "medium": 500,
+        "low": 150
       },
       "min_payout": 150,
       "max_payout": 1500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1962,7 +2018,6 @@
       },
       "min_payout": 100,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -1994,11 +2049,10 @@
         "critical": 1500,
         "high": 600,
         "medium": 200,
-        "low": 50
+        "low": 200
       },
-      "min_payout": 50,
+      "min_payout": 200,
       "max_payout": 1500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2027,14 +2081,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 50000,
-        "high": 10000,
-        "medium": 5000,
-        "low": 1000
+        "critical": 10000,
+        "high": 5000,
+        "medium": 1000,
+        "low": 100
       },
-      "min_payout": 1000,
-      "max_payout": 50000,
-      "safe_harbor": "full",
+      "min_payout": 100,
+      "max_payout": 10000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2070,7 +2123,6 @@
       },
       "min_payout": 15,
       "max_payout": 100,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2106,7 +2158,6 @@
       },
       "min_payout": 1000,
       "max_payout": 150000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2114,11 +2165,12 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -2134,7 +2186,6 @@
       },
       "min_payout": 250,
       "max_payout": 500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2142,7 +2193,7 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "rewards": {
         "critical": "$500 USD",
         "high": "$250 USD"
@@ -2161,14 +2212,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 2500,
-        "high": 1000,
+        "critical": 0,
+        "high": 2500,
         "medium": 250,
         "low": 50
       },
-      "min_payout": 50,
+      "min_payout": 0,
       "max_payout": 2500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2204,7 +2254,6 @@
       },
       "min_payout": 54,
       "max_payout": 1086,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2217,6 +2266,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -2234,7 +2284,6 @@
       },
       "min_payout": 100,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2247,6 +2296,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -2258,11 +2308,10 @@
       "currency": "USD",
       "payout_table": {
         "critical": 20000,
-        "high": 3000
+        "high": 20000
       },
-      "min_payout": 3000,
+      "min_payout": 20000,
       "max_payout": 20000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2278,6 +2327,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -2286,16 +2336,13 @@
       "contact": "mailto:security@wservices.ch",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 533,
-        "high": 267,
-        "medium": 0,
-        "low": 0
+        "critical": 500,
+        "high": 250
       },
-      "min_payout": 0,
-      "max_payout": 533,
-      "safe_harbor": "partial",
+      "min_payout": 250,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2311,6 +2358,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -2321,14 +2369,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 15000,
-        "high": 4000,
-        "medium": 1000,
+        "critical": 4000,
+        "high": 1000,
+        "medium": 200,
         "low": 200
       },
       "min_payout": 200,
-      "max_payout": 15000,
-      "safe_harbor": "full",
+      "max_payout": 4000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2346,6 +2393,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -2363,7 +2411,6 @@
       },
       "min_payout": 50,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2399,7 +2446,6 @@
       },
       "min_payout": 50,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2430,12 +2476,10 @@
       "payout_table": {
         "critical": 2000,
         "high": 1000,
-        "medium": 200,
         "low": 100
       },
       "min_payout": 100,
       "max_payout": 2000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2452,6 +2496,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -2462,14 +2507,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 2000,
-        "medium": 749,
-        "low": 250
+        "high": 5000,
+        "medium": 2000,
+        "low": 750
       },
-      "min_payout": 250,
+      "min_payout": 750,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2504,7 +2547,6 @@
       },
       "min_payout": 5,
       "max_payout": 1000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2522,6 +2564,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -2539,7 +2582,6 @@
       },
       "min_payout": 50,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2568,13 +2610,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 15000,
-        "high": 4997,
+        "high": 5000,
         "medium": 2500,
         "low": 500
       },
       "min_payout": 500,
-      "max_payout": 15000,
+      "max_payout": 5000,
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2591,6 +2632,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -2603,12 +2645,10 @@
       "payout_table": {
         "critical": 500,
         "high": 250,
-        "medium": 100,
-        "low": 0
+        "medium": 100
       },
-      "min_payout": 0,
+      "min_payout": 100,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2621,6 +2661,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -2649,6 +2690,8 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -2666,7 +2709,6 @@
       },
       "min_payout": 150,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2679,6 +2721,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -2713,6 +2756,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -2723,13 +2767,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
-        "high": 500,
-        "medium": 250,
-        "low": 50
+        "critical": 501,
+        "high": 251,
+        "medium": 51,
+        "low": 5
       },
-      "min_payout": 50,
-      "max_payout": 1000,
+      "min_payout": 5,
+      "max_payout": 501,
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -2747,6 +2791,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -2757,14 +2802,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
         "high": 2000,
         "medium": 1000,
-        "low": 500
+        "low": 500,
+        "informational": 100
       },
       "min_payout": 500,
-      "max_payout": 5000,
-      "safe_harbor": "full",
+      "max_payout": 2000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2800,7 +2844,6 @@
       },
       "min_payout": 25,
       "max_payout": 500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2818,6 +2861,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -2828,13 +2872,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 2500,
-        "medium": 1000,
-        "low": 100
+        "critical": 2500,
+        "high": 1000,
+        "medium": 250,
+        "low": 120
       },
-      "min_payout": 100,
-      "max_payout": 5000,
+      "min_payout": 120,
+      "max_payout": 2500,
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -2852,6 +2896,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -2886,6 +2931,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -2896,14 +2942,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 2000,
-        "high": 1000,
-        "medium": 500,
-        "low": 200
+        "critical": 1000,
+        "high": 500,
+        "medium": 100,
+        "low": 100
       },
-      "min_payout": 200,
-      "max_payout": 2000,
-      "safe_harbor": "full",
+      "min_payout": 100,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -2932,12 +2977,11 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 2000,
-        "high": 1000,
-        "medium": 500,
-        "low": 200
+        "critical": 0,
+        "high": 2000,
+        "low": 500
       },
-      "min_payout": 200,
+      "min_payout": 0,
       "max_payout": 2000,
       "identity_verification": "unknown",
       "scope": "not-defined",
@@ -2955,6 +2999,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -2989,6 +3034,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -3000,7 +3046,7 @@
       "currency": "USD",
       "payout_table": {
         "critical": 1500,
-        "high": 750,
+        "high": 500,
         "medium": 250,
         "low": 100
       },
@@ -3033,7 +3079,8 @@
       },
       "kyc": "unknown",
       "active_until": "2027-02-24",
-      "valid_until": "2027-12-20"
+      "valid_until": "2027-12-20",
+      "safe_harbour": "unknown"
     },
     {
       "company": "Helixbeat",
@@ -3044,13 +3091,12 @@
       "currency": "USD",
       "payout_table": {
         "critical": 2500,
-        "high": 2500,
-        "medium": 1000,
+        "high": 1000,
+        "medium": 250,
         "low": 250
       },
       "min_payout": 250,
       "max_payout": 2500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3097,6 +3143,8 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -3131,6 +3179,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -3141,14 +3190,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
-        "high": 500,
-        "medium": 250,
-        "low": 100
+        "critical": 500,
+        "high": 250,
+        "medium": 100,
+        "low": 50
       },
-      "min_payout": 100,
-      "max_payout": 1000,
-      "safe_harbor": "full",
+      "min_payout": 50,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -3180,9 +3228,9 @@
         "critical": 5000,
         "high": 1000,
         "medium": 250,
-        "low": 100
+        "low": 50
       },
-      "min_payout": 100,
+      "min_payout": 50,
       "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "not-defined",
@@ -3201,6 +3249,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -3211,14 +3260,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 50000,
-        "high": 25000,
+        "high": 50000,
         "medium": 10000,
         "low": 2000
       },
       "min_payout": 2000,
       "max_payout": 50000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3235,6 +3282,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -3245,13 +3293,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 250000,
-        "high": 50000,
-        "medium": 10000,
-        "low": 1000
+        "critical": 50,
+        "high": 10,
+        "medium": 1,
+        "low": 100
       },
-      "min_payout": 1000,
-      "max_payout": 250000,
+      "min_payout": 1,
+      "max_payout": 100,
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -3269,6 +3317,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -3282,11 +3331,11 @@
         "critical": 1000,
         "high": 500,
         "medium": 150,
-        "low": 50
+        "low": 50,
+        "informational": 50
       },
       "min_payout": 50,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3316,14 +3365,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 2000,
-        "high": 750,
-        "medium": 250,
-        "low": 100
+        "critical": 750,
+        "high": 250,
+        "medium": 100,
+        "low": 50
       },
-      "min_payout": 100,
-      "max_payout": 2000,
-      "safe_harbor": "full",
+      "min_payout": 50,
+      "max_payout": 750,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3352,14 +3400,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
         "high": 2000,
         "medium": 750,
         "low": 200
       },
       "min_payout": 200,
-      "max_payout": 5000,
-      "safe_harbor": "full",
+      "max_payout": 2000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3404,6 +3450,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -3421,7 +3469,6 @@
       },
       "min_payout": 50,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3434,6 +3481,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -3468,6 +3516,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -3480,11 +3529,10 @@
       "payout_table": {
         "critical": 100,
         "high": 50,
-        "medium": 20
+        "medium": 0
       },
-      "min_payout": 20,
+      "min_payout": 0,
       "max_payout": 100,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3501,6 +3549,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -3528,6 +3577,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -3544,7 +3595,6 @@
       },
       "min_payout": 200,
       "max_payout": 1502,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3556,6 +3606,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -3584,6 +3636,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -3595,13 +3649,12 @@
       "currency": "USD",
       "payout_table": {
         "critical": 5000,
-        "high": 3000,
-        "medium": 1000,
-        "low": 250
+        "high": 1000,
+        "medium": 250,
+        "low": 50
       },
-      "min_payout": 250,
+      "min_payout": 50,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3630,13 +3683,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 2500,
-        "high": 900,
-        "medium": 300
+        "critical": 900,
+        "high": 300,
+        "medium": 100
       },
-      "min_payout": 300,
-      "max_payout": 2500,
-      "safe_harbor": "full",
+      "min_payout": 100,
+      "max_payout": 900,
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3664,12 +3716,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 100000,
-        "high": 25000
+        "critical": 5000,
+        "medium": 1000,
+        "low": 250
       },
-      "min_payout": 25000,
-      "max_payout": 100000,
-      "safe_harbor": "full",
+      "min_payout": 250,
+      "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3704,7 +3756,6 @@
       },
       "min_payout": 150,
       "max_payout": 2500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3717,6 +3768,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -3727,14 +3779,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 3000,
-        "high": 1000,
-        "medium": 500,
-        "low": 100
+        "high": 3000,
+        "medium": 1000,
+        "low": 500
       },
-      "min_payout": 100,
+      "min_payout": 500,
       "max_payout": 3000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3764,12 +3814,10 @@
       "payout_table": {
         "critical": 1000,
         "high": 400,
-        "medium": 200,
-        "low": 0
+        "medium": 200
       },
-      "min_payout": 0,
+      "min_payout": 200,
       "max_payout": 1000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3777,7 +3825,7 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "rewards": {
         "critical": "1,000 USD",
         "high": "400 USD",
@@ -3797,14 +3845,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
-        "high": 300,
-        "medium": 100,
-        "low": 50
+        "critical": 300,
+        "high": 100,
+        "medium": 50,
+        "low": 10
       },
-      "min_payout": 50,
-      "max_payout": 1000,
-      "safe_harbor": "partial",
+      "min_payout": 10,
+      "max_payout": 300,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3822,6 +3869,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -3832,14 +3880,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 10000,
-        "high": 2500,
-        "medium": 1000,
-        "low": 300
+        "critical": 2500,
+        "high": 1000,
+        "medium": 300,
+        "low": 100
       },
-      "min_payout": 300,
-      "max_payout": 10000,
-      "safe_harbor": "full",
+      "min_payout": 100,
+      "max_payout": 2500,
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -3857,6 +3904,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -3869,12 +3917,10 @@
       "payout_table": {
         "critical": 3000,
         "high": 1000,
-        "medium": 300,
-        "low": 0
+        "medium": 300
       },
-      "min_payout": 0,
+      "min_payout": 300,
       "max_payout": 3000,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3887,6 +3933,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -3897,14 +3944,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 2000,
-        "medium": 100,
-        "low": 25
+        "critical": 2000,
+        "high": 500,
+        "medium": 25,
+        "low": 10
       },
-      "min_payout": 25,
-      "max_payout": 5000,
-      "safe_harbor": "full",
+      "min_payout": 10,
+      "max_payout": 2000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3933,14 +3979,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 3500,
-        "high": 1500,
-        "medium": 500,
-        "low": 150
+        "high": 3500,
+        "medium": 1500,
+        "low": 50,
+        "informational": 150
       },
-      "min_payout": 150,
+      "min_payout": 50,
       "max_payout": 3500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -3948,7 +3993,7 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "rewards": {
         "high": "$3,500",
         "medium": "$1,500",
@@ -3976,7 +4021,6 @@
       },
       "min_payout": 50,
       "max_payout": 2000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4005,14 +4049,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 10000,
-        "high": 5000,
-        "medium": 1000,
-        "low": 0
+        "critical": 5000,
+        "high": 1000,
+        "medium": 100,
+        "low": 100
       },
-      "min_payout": 0,
-      "max_payout": 10000,
-      "safe_harbor": "partial",
+      "min_payout": 100,
+      "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4020,7 +4063,7 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "rewards": {
         "critical": "$5,000",
         "high": "$1,000",
@@ -4048,7 +4091,6 @@
       },
       "min_payout": 21,
       "max_payout": 428,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4056,11 +4098,12 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -4078,7 +4121,6 @@
       },
       "min_payout": 161,
       "max_payout": 5352,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4091,6 +4133,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -4101,13 +4144,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 3000,
-        "high": 1000,
-        "medium": 500,
+        "critical": 1000,
+        "high": 500,
+        "medium": 200,
         "low": 200
       },
       "min_payout": 200,
-      "max_payout": 3000,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4125,6 +4168,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -4159,6 +4203,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -4176,7 +4221,6 @@
       },
       "min_payout": 25,
       "max_payout": 250,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4205,14 +4249,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 50000,
-        "high": 5000,
-        "medium": 1500,
-        "low": 300
+        "critical": 5000,
+        "high": 1500,
+        "medium": 300,
+        "low": 50
       },
-      "min_payout": 300,
-      "max_payout": 50000,
-      "safe_harbor": "full",
+      "min_payout": 50,
+      "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4241,14 +4284,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 1000,
-        "medium": 500,
-        "low": 100
+        "critical": 1000,
+        "high": 500,
+        "medium": 100,
+        "low": 25
       },
-      "min_payout": 100,
-      "max_payout": 5000,
-      "safe_harbor": "full",
+      "min_payout": 25,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4295,6 +4337,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -4312,7 +4356,6 @@
       },
       "min_payout": 10,
       "max_payout": 200,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4330,6 +4373,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -4340,14 +4384,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 200,
-        "high": 70,
-        "medium": 30,
-        "low": 15
+        "critical": 0,
+        "high": 71,
+        "medium": 31,
+        "low": 16
       },
-      "min_payout": 15,
-      "max_payout": 200,
-      "safe_harbor": "full",
+      "min_payout": 0,
+      "max_payout": 71,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4376,14 +4419,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 100000,
-        "high": 10000,
-        "medium": 2500,
-        "low": 500
+        "critical": 10000,
+        "high": 2500,
+        "medium": 500,
+        "low": 100
       },
-      "min_payout": 500,
-      "max_payout": 100000,
-      "safe_harbor": "partial",
+      "min_payout": 100,
+      "max_payout": 10000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4391,7 +4433,7 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "rewards": {
         "critical": "$10,000",
         "high": "$2,500",
@@ -4412,14 +4454,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 300,
-        "high": 200,
-        "medium": 100,
-        "low": 50
+        "critical": 200,
+        "high": 100,
+        "medium": 50,
+        "low": 300
       },
       "min_payout": 50,
       "max_payout": 300,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4455,7 +4496,6 @@
       },
       "min_payout": 50,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4473,6 +4513,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -4483,14 +4524,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
-        "high": 500,
+        "high": 1000,
         "medium": 150,
-        "low": 0
+        "low": 150
       },
-      "min_payout": 0,
+      "min_payout": 150,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4518,14 +4557,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1500,
-        "high": 500,
-        "medium": 150,
-        "low": 50
+        "critical": 500,
+        "high": 150,
+        "medium": 50,
+        "low": 10
       },
-      "min_payout": 50,
-      "max_payout": 1500,
-      "safe_harbor": "full",
+      "min_payout": 10,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4552,16 +4590,15 @@
       "contact": "mailto:info@fusiora.com",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 1067,
-        "high": 747,
-        "medium": 533,
-        "low": 11
+        "critical": 400,
+        "high": 150,
+        "medium": 30,
+        "low": 5
       },
-      "min_payout": 11,
-      "max_payout": 1067,
-      "safe_harbor": "full",
+      "min_payout": 5,
+      "max_payout": 400,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4590,14 +4627,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 25000,
-        "high": 5000,
-        "medium": 1500,
-        "low": 300
+        "critical": 5000,
+        "high": 1500,
+        "medium": 300,
+        "low": 50
       },
-      "min_payout": 300,
-      "max_payout": 25000,
-      "safe_harbor": "partial",
+      "min_payout": 50,
+      "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4615,6 +4651,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -4626,11 +4663,11 @@
       "currency": "USD",
       "payout_table": {
         "critical": 2500,
-        "high": 1000,
-        "medium": 500,
-        "low": 100
+        "high": 2500,
+        "medium": 2500,
+        "low": 2500
       },
-      "min_payout": 100,
+      "min_payout": 2500,
       "max_payout": 2500,
       "identity_verification": "unknown",
       "scope": "defined",
@@ -4649,6 +4686,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -4687,7 +4725,9 @@
       "screened_at": "2026-12-26",
       "kyc": "required",
       "active_until": "2027-02-24",
-      "valid_until": "2027-12-20"
+      "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null
     },
     {
       "company": "Braavos",
@@ -4697,12 +4737,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 1000,
-        "medium": 500,
-        "low": 100
+        "critical": 1000,
+        "high": 5000,
+        "medium": 1000,
+        "low": 500
       },
-      "min_payout": 100,
+      "min_payout": 500,
       "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "not-defined",
@@ -4721,6 +4761,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -4731,14 +4772,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 50000,
-        "high": 15000,
-        "medium": 2000,
+        "critical": 15,
+        "high": 2,
+        "medium": 500,
         "low": 500
       },
-      "min_payout": 500,
-      "max_payout": 50000,
-      "safe_harbor": "full",
+      "min_payout": 2,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4767,13 +4807,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 500,
-        "high": 200,
-        "medium": 80,
-        "low": 30
+        "critical": 80,
+        "high": 30,
+        "medium": 10
       },
-      "min_payout": 30,
-      "max_payout": 500,
+      "min_payout": 10,
+      "max_payout": 80,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4790,6 +4829,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -4800,14 +4840,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 15000,
-        "high": 4000,
-        "medium": 1000,
-        "low": 200
+        "critical": 4000,
+        "high": 1000,
+        "medium": 200
       },
       "min_payout": 200,
-      "max_payout": 15000,
-      "safe_harbor": "full",
+      "max_payout": 4000,
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -4824,6 +4862,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -4832,16 +4871,15 @@
       "contact": "mailto:security@asterix-app.com",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 53500,
-        "high": 21400,
-        "medium": 5350,
-        "low": 1070
+        "critical": 20000,
+        "high": 5000,
+        "medium": 1000,
+        "low": 250
       },
-      "min_payout": 1070,
-      "max_payout": 53500,
-      "safe_harbor": "full",
+      "min_payout": 250,
+      "max_payout": 20000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4870,14 +4908,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
-        "high": 500,
-        "medium": 150,
-        "low": 0
+        "critical": 500,
+        "high": 150,
+        "medium": 50
       },
-      "min_payout": 0,
-      "max_payout": 1000,
-      "safe_harbor": "full",
+      "min_payout": 50,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4894,6 +4930,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -4904,13 +4941,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 500,
-        "medium": 150,
-        "low": 50
+        "critical": 500,
+        "high": 150,
+        "medium": 50,
+        "low": 10
       },
-      "min_payout": 50,
-      "max_payout": 5000,
+      "min_payout": 10,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4928,6 +4965,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -4938,14 +4976,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 2000,
+        "critical": 1000,
         "high": 800,
         "medium": 500,
         "low": 100
       },
       "min_payout": 100,
-      "max_payout": 2000,
-      "safe_harbor": "partial",
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4963,6 +5000,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -4979,7 +5017,6 @@
       },
       "min_payout": 10000,
       "max_payout": 1000000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -4996,6 +5033,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -5006,13 +5044,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 10000,
-        "high": 5000,
-        "medium": 1500,
-        "low": 500
+        "critical": 5000,
+        "high": 1500,
+        "medium": 100,
+        "low": 100
       },
-      "min_payout": 500,
-      "max_payout": 10000,
+      "min_payout": 100,
+      "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -5030,6 +5068,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -5040,14 +5079,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 20000,
-        "high": 5000,
-        "medium": 500,
+        "critical": 10000,
+        "high": 1500,
+        "medium": 350,
         "low": 150
       },
       "min_payout": 150,
-      "max_payout": 20000,
-      "safe_harbor": "full",
+      "max_payout": 10000,
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -5100,6 +5138,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -5128,6 +5167,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -5138,14 +5179,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
-        "high": 500,
+        "high": 1000,
         "medium": 250,
         "low": 100
       },
       "min_payout": 100,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -5173,14 +5212,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
+        "critical": 300,
         "high": 75,
         "medium": 50,
         "low": 25
       },
       "min_payout": 25,
-      "max_payout": 1000,
-      "safe_harbor": "full",
+      "max_payout": 300,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -5217,7 +5255,6 @@
       },
       "min_payout": 50,
       "max_payout": 10000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -5229,6 +5266,8 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -5237,13 +5276,13 @@
       "contact": "mailto:security@airvpn.org",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 321,
-        "very_high": 268
+        "critical": 300,
+        "high": 250
       },
-      "min_payout": 268,
-      "max_payout": 321,
+      "min_payout": 250,
+      "max_payout": 300,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -5259,6 +5298,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -5276,7 +5316,6 @@
       },
       "min_payout": 2000,
       "max_payout": 500000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-19",
@@ -5288,6 +5327,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -5298,14 +5339,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
-        "high": 500,
-        "medium": 300,
-        "low": 100
+        "critical": 500,
+        "high": 300,
+        "medium": 100,
+        "low": 50
       },
-      "min_payout": 100,
-      "max_payout": 1000,
-      "safe_harbor": "full",
+      "min_payout": 50,
+      "max_payout": 500,
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5334,13 +5374,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 2000,
-        "high": 1000,
-        "medium": 500,
-        "low": 100
+        "critical": 1000,
+        "high": 500,
+        "medium": 100,
+        "low": 20
       },
-      "min_payout": 100,
-      "max_payout": 2000,
+      "min_payout": 20,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5358,6 +5398,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "unknown",
       "visibility": "visible"
     },
     {
@@ -5368,14 +5409,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 1500,
-        "medium": 500,
-        "low": 150
+        "critical": 1500,
+        "high": 500,
+        "medium": 150,
+        "low": 50
       },
-      "min_payout": 150,
-      "max_payout": 5000,
-      "safe_harbor": "full",
+      "min_payout": 50,
+      "max_payout": 1500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5404,13 +5444,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 7000,
-        "high": 3000,
-        "medium": 500
+        "critical": 5000,
+        "high": 1000,
+        "medium": 250
       },
-      "min_payout": 500,
-      "max_payout": 7000,
-      "safe_harbor": "partial",
+      "min_payout": 250,
+      "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5427,6 +5466,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -5444,7 +5484,6 @@
       },
       "min_payout": 1000,
       "max_payout": 20000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5457,6 +5496,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -5474,7 +5514,6 @@
       },
       "min_payout": 115,
       "max_payout": 2304,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5486,6 +5525,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "visible"
     },
     {
@@ -5501,7 +5542,6 @@
       },
       "min_payout": 2500,
       "max_payout": 6000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5517,6 +5557,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -5532,7 +5573,6 @@
       },
       "min_payout": 500,
       "max_payout": 500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5548,6 +5588,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -5558,14 +5599,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 2000,
-        "high": 1000,
-        "medium": 500,
+        "critical": 1000,
+        "high": 500,
+        "medium": 250,
         "low": 250
       },
       "min_payout": 250,
-      "max_payout": 2000,
-      "safe_harbor": "partial",
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5583,6 +5623,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -5599,7 +5640,6 @@
       },
       "min_payout": 200,
       "max_payout": 2500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5616,6 +5656,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -5626,14 +5667,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 50000,
+        "critical": 25000,
         "high": 25000,
-        "medium": 5000,
-        "low": 1000
+        "medium": 25000,
+        "low": 25000
       },
-      "min_payout": 1000,
-      "max_payout": 50000,
-      "safe_harbor": "full",
+      "min_payout": 25000,
+      "max_payout": 25000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5663,14 +5703,13 @@
       "currency": "USD",
       "payout_table": {
         "critical": 500,
-        "high": 300,
-        "medium": 200,
-        "low": 50,
-        "informational": 25
+        "high": 200,
+        "medium": 100,
+        "low": 25,
+        "informational": 0
       },
       "min_payout": 25,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5700,14 +5739,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1200,
-        "high": 200,
-        "medium": 100,
-        "low": 50
+        "critical": 600,
+        "high": 600,
+        "medium": 600,
+        "low": 600
       },
-      "min_payout": 50,
-      "max_payout": 1200,
-      "safe_harbor": "partial",
+      "min_payout": 600,
+      "max_payout": 600,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5725,6 +5763,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -5735,14 +5774,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 1500000,
-        "high": 50000,
-        "medium": 5000,
-        "low": 1000
+        "critical": 100000,
+        "high": 20000,
+        "medium": 2500,
+        "low": 500
       },
-      "min_payout": 1000,
-      "max_payout": 1500000,
-      "safe_harbor": "full",
+      "min_payout": 500,
+      "max_payout": 100000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5760,6 +5798,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -5770,6 +5809,7 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
+        "critical": 100,
         "high": 100,
         "medium": 25,
         "low": 25
@@ -5792,6 +5832,8 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "unknown",
+      "max_payout": 100,
       "visibility": "visible"
     },
     {
@@ -5802,14 +5844,12 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 500,
-        "high": 300,
-        "medium": 100,
-        "low": 50
+        "high": 500,
+        "medium": 300,
+        "low": 100
       },
-      "min_payout": 50,
+      "min_payout": 100,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5839,12 +5879,10 @@
       "payout_table": {
         "critical": 200000,
         "high": 25000,
-        "medium": 3000,
-        "low": 50
+        "medium": 3000
       },
-      "min_payout": 50,
+      "min_payout": 3000,
       "max_payout": 200000,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5861,6 +5899,7 @@
       "kyc": "required",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "full",
       "visibility": "visible"
     },
     {
@@ -5871,14 +5910,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 3230,
-        "high": 1292,
-        "medium": 646,
-        "low": 194
+        "critical": 2000,
+        "high": 1000,
+        "medium": 300,
+        "low": 50
       },
-      "min_payout": 194,
-      "max_payout": 3230,
-      "safe_harbor": "full",
+      "min_payout": 50,
+      "max_payout": 2000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5905,16 +5943,15 @@
       "contact": "mailto:security@spendesk.com",
       "program_type": "bounty",
       "status": "active",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 2133,
-        "high": 533,
-        "medium": 213,
-        "low": 53
+        "critical": 2000,
+        "high": 500,
+        "medium": 200,
+        "low": 50
       },
-      "min_payout": 53,
-      "max_payout": 2133,
-      "safe_harbor": "partial",
+      "min_payout": 50,
+      "max_payout": 2000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5932,6 +5969,7 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
+      "safe_harbour": "partial",
       "visibility": "visible"
     },
     {
@@ -5942,14 +5980,13 @@
       "status": "active",
       "currency": "USD",
       "payout_table": {
-        "critical": 20000,
-        "high": 5000,
-        "medium": 1000,
-        "low": 500
+        "critical": 5000,
+        "high": 1000,
+        "medium": 500,
+        "low": 200
       },
-      "min_payout": 500,
-      "max_payout": 20000,
-      "safe_harbor": "full",
+      "min_payout": 200,
+      "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -5988,15 +6025,13 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
       "screen_reason": "platform_program",
-      "min_payout": 0,
-      "max_payout": 0,
-      "payout_table": {
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
+      "min_payout": null,
+      "max_payout": null,
+      "payout_table": null,
       "notes": "Audited 2026-12-26: official docs bug-bounty page returns 404 and the program was Immunefi-hosted, not self-hosted; moved to paused.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6016,15 +6051,13 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
-      "min_payout": 0,
-      "max_payout": 0,
-      "payout_table": {
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
+      "min_payout": null,
+      "max_payout": null,
+      "payout_table": null,
       "notes": "Audited 2026-12-26: official bug-bounty.txt returns 404; moved to paused.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6044,15 +6077,13 @@
       "kyc": "unknown",
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
-      "min_payout": 0,
-      "max_payout": 0,
-      "payout_table": {
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
+      "min_payout": null,
+      "max_payout": null,
+      "payout_table": null,
       "notes": "Audited 2026-12-26: official bug bounty page could not be verified (site-wide 403); moved to paused until verified.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6068,15 +6099,13 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
-      "min_payout": 0,
-      "max_payout": 0,
-      "payout_table": {
-        "critical": 0,
-        "high": 0,
-        "medium": 0,
-        "low": 0
-      },
+      "min_payout": null,
+      "max_payout": null,
+      "payout_table": null,
       "notes": "Audited 2026-12-26: official responsible-disclosure page returns 404; stays paused.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6092,6 +6121,12 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6100,7 +6135,6 @@
       "contact": "mailto:report-vulnerability@patchstack.com",
       "program_type": "bounty",
       "status": "paused",
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -6112,6 +6146,11 @@
       "safe_harbour": "full",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6130,6 +6169,12 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6138,7 +6183,6 @@
       "contact": "mailto:security@oviva.com",
       "program_type": "bounty",
       "status": "paused",
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-24",
@@ -6149,6 +6193,12 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "partial",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6157,7 +6207,6 @@
       "contact": "mailto:security@alscotoday.com",
       "program_type": "bounty",
       "status": "paused",
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -6171,6 +6220,11 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-24",
       "screen_reason": "platform_program",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6188,6 +6242,12 @@
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
       "screened_at": "2026-12-26",
       "screen_reason": "dead_http_403",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6196,7 +6256,6 @@
       "contact": "mailto:bugbounty@global.com",
       "program_type": "bounty",
       "status": "paused",
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -6208,6 +6267,11 @@
       "safe_harbour": "full",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6216,7 +6280,6 @@
       "contact": "mailto:security-vulnerability@rea-group.com",
       "program_type": "bounty",
       "status": "paused",
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -6224,6 +6287,12 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6232,7 +6301,6 @@
       "contact": "mailto:info@elmah.io",
       "program_type": "bounty",
       "status": "paused",
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -6240,6 +6308,12 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6255,6 +6329,12 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6263,7 +6343,6 @@
       "contact": "mailto:security@zoom.us",
       "program_type": "bounty",
       "status": "paused",
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -6271,6 +6350,12 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6279,7 +6364,6 @@
       "contact": "mailto:security@visma.com",
       "program_type": "bounty",
       "status": "paused",
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -6287,6 +6371,12 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6302,6 +6392,12 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6310,7 +6406,6 @@
       "contact": "https://www.thexyz.com/about/security-policy",
       "program_type": "bounty",
       "status": "paused",
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-24",
@@ -6318,6 +6413,12 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6333,6 +6434,12 @@
       "first_seen_at": "2026-12-24",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6351,6 +6458,12 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "unknown",
+      "rewards": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
+      "currency": null,
       "visibility": "paused"
     },
     {
@@ -6359,13 +6472,13 @@
       "contact": "mailto:hootsec@hootsuite.com",
       "program_type": "bounty",
       "status": "paused",
-      "currency": "USD",
+      "currency": "CAD",
       "payout_table": {
         "critical": 100,
-        "high": 100,
-        "medium": 75
+        "high": 75,
+        "medium": 50
       },
-      "min_payout": 75,
+      "min_payout": 50,
       "max_payout": 100,
       "identity_verification": "unknown",
       "scope": "defined",
@@ -6384,6 +6497,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-21",
       "screen_reason": "platform_program",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -6394,13 +6508,13 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
-        "high": 650,
-        "medium": 300,
-        "low": 150
+        "critical": 650,
+        "high": 300,
+        "medium": 150,
+        "low": 50
       },
-      "min_payout": 150,
-      "max_payout": 1000,
+      "min_payout": 50,
+      "max_payout": 650,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6419,6 +6533,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -6435,7 +6550,6 @@
       },
       "min_payout": 10,
       "max_payout": 50,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6443,6 +6557,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6466,6 +6582,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6490,6 +6608,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6500,12 +6620,11 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 3000,
-        "medium": 2000,
-        "low": 400
+        "high": 5000,
+        "medium": 3000,
+        "low": 2000
       },
-      "min_payout": 400,
+      "min_payout": 2000,
       "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
@@ -6524,6 +6643,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -6532,16 +6652,10 @@
       "contact": "https://docs.racinage.com/bug-bounty",
       "program_type": "bounty",
       "status": "paused",
-      "currency": "USD",
-      "payout_table": {
-        "critical": 500,
-        "high": 250,
-        "medium": 100,
-        "low": 20
-      },
-      "min_payout": 20,
-      "max_payout": 500,
-      "safe_harbor": "partial",
+      "currency": null,
+      "payout_table": null,
+      "min_payout": null,
+      "max_payout": null,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6550,11 +6664,8 @@
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
       "screened_at": "2026-12-26",
-      "safe_harbour": "full",
-      "rewards": {
-        "medium": ", USD",
-        "low": ", USD"
-      },
+      "safe_harbour": "unknown",
+      "rewards": null,
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
       "visibility": "paused"
@@ -6581,6 +6692,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6598,7 +6711,6 @@
       },
       "min_payout": 50,
       "max_payout": 200,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6606,6 +6718,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6622,7 +6736,6 @@
       },
       "min_payout": 268,
       "max_payout": 1606,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6630,6 +6743,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6647,7 +6762,6 @@
       },
       "min_payout": 200,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "unknown",
       "added_at": "2026-12-20",
@@ -6655,6 +6769,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6679,6 +6795,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6701,6 +6819,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6718,7 +6838,6 @@
       },
       "min_payout": 11,
       "max_payout": 161,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6730,6 +6849,7 @@
       "safe_harbour": "full",
       "kyc": "unknown",
       "screen_reason": "swag_or_gift_card_only",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6741,13 +6861,10 @@
       "currency": "USD",
       "payout_table": {
         "critical": 7500,
-        "high": 2500,
-        "medium": 0,
-        "low": 0
+        "high": 2500
       },
-      "min_payout": 0,
+      "min_payout": 2500,
       "max_payout": 7500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6758,6 +6875,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6769,11 +6888,9 @@
       "currency": "USD",
       "payout_table": {
         "critical": 10000,
-        "high": 500,
-        "medium": 0,
-        "low": 0
+        "high": 500
       },
-      "min_payout": 0,
+      "min_payout": 500,
       "max_payout": 10000,
       "identity_verification": "required",
       "scope": "defined",
@@ -6782,6 +6899,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6806,6 +6925,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6823,7 +6944,6 @@
       },
       "min_payout": 100,
       "max_payout": 2000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6831,6 +6951,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6847,7 +6969,7 @@
         "low": 2000,
         "informational": 500
       },
-      "min_payout": 500,
+      "min_payout": 2000,
       "max_payout": 100000,
       "identity_verification": "required",
       "scope": "defined",
@@ -6856,6 +6978,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6873,7 +6997,6 @@
       },
       "min_payout": 100,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6881,6 +7004,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6897,7 +7022,6 @@
       },
       "min_payout": 49,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6905,6 +7029,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6922,7 +7048,6 @@
       },
       "min_payout": 50,
       "max_payout": 375,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -6933,6 +7058,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -6943,14 +7070,13 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 1000,
         "high": 700,
         "medium": 350,
-        "low": 150
+        "low": 150,
+        "informational": 0
       },
       "min_payout": 150,
-      "max_payout": 1000,
-      "safe_harbor": "full",
+      "max_payout": 700,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -6996,7 +7122,6 @@
       },
       "min_payout": 10000,
       "max_payout": 150000,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7004,6 +7129,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7030,6 +7157,8 @@
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
       "screened_at": "2026-12-26",
       "screen_reason": "dead_http_403",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7038,16 +7167,14 @@
       "contact": "https://www.payop.com/cyber-bounty-program",
       "program_type": "bounty",
       "status": "paused",
-      "currency": "USD",
+      "currency": "EUR",
       "payout_table": {
-        "critical": 2667,
-        "high": 1067,
-        "medium": 533,
-        "low": 160
+        "critical": 1000,
+        "high": 500,
+        "medium": 150
       },
-      "min_payout": 160,
-      "max_payout": 2667,
-      "safe_harbor": "full",
+      "min_payout": 150,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7086,10 +7213,9 @@
       "payout_table": {
         "critical": 5000,
         "high": 1000,
-        "medium": 200,
-        "low": 0
+        "medium": 200
       },
-      "min_payout": 0,
+      "min_payout": 200,
       "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
@@ -7098,6 +7224,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7106,15 +7234,14 @@
       "contact": "mailto:security@kosli.com",
       "program_type": "bounty",
       "status": "paused",
-      "currency": "USD",
+      "currency": "GBP",
       "payout_table": {
-        "critical": 1278,
-        "high": 639,
-        "medium": 319,
-        "low": 0
+        "critical": 500,
+        "high": 250,
+        "low": 1000
       },
-      "min_payout": 0,
-      "max_payout": 1278,
+      "min_payout": 250,
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7132,6 +7259,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -7156,6 +7284,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7173,7 +7303,6 @@
       },
       "min_payout": 500,
       "max_payout": 10000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -7181,6 +7310,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7205,6 +7336,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7222,7 +7355,6 @@
       },
       "min_payout": 1000,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7233,6 +7365,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7249,7 +7383,6 @@
       },
       "min_payout": 50,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7257,6 +7390,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7274,7 +7409,6 @@
       },
       "min_payout": 50,
       "max_payout": 400,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7282,6 +7416,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7292,14 +7428,12 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 15000,
-        "high": 5000,
-        "medium": 2500,
+        "critical": 1000,
+        "high": 1000,
         "low": 1000
       },
       "min_payout": 1000,
-      "max_payout": 15000,
-      "safe_harbor": "full",
+      "max_payout": 1000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7340,6 +7474,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7357,7 +7493,6 @@
       },
       "min_payout": 150,
       "max_payout": 2500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7365,6 +7500,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7395,7 +7532,6 @@
       },
       "min_payout": 5000,
       "max_payout": 300000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7406,6 +7542,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7423,7 +7561,6 @@
       },
       "min_payout": 500,
       "max_payout": 4000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7433,6 +7570,8 @@
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
       "screened_at": "2026-12-26",
       "screen_reason": "dead_http_404",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7445,12 +7584,10 @@
       "payout_table": {
         "critical": 2000,
         "high": 1000,
-        "medium": 400,
-        "low": 0
+        "medium": 400
       },
-      "min_payout": 0,
+      "min_payout": 400,
       "max_payout": 2000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7458,6 +7595,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7474,7 +7613,6 @@
       },
       "min_payout": 100,
       "max_payout": 10000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7485,6 +7623,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7502,7 +7642,6 @@
       },
       "min_payout": 2000,
       "max_payout": 20000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -7510,6 +7649,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7527,7 +7668,6 @@
       },
       "min_payout": 100,
       "max_payout": 1500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7535,6 +7675,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7551,7 +7693,6 @@
       },
       "min_payout": 100,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7563,6 +7704,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7573,14 +7715,13 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 100000,
-        "high": 10000,
-        "medium": 2500,
-        "low": 499
+        "critical": 25000,
+        "high": 2500,
+        "medium": 500,
+        "low": 125
       },
-      "min_payout": 499,
-      "max_payout": 100000,
-      "safe_harbor": "full",
+      "min_payout": 125,
+      "max_payout": 25000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7597,6 +7738,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "full",
       "visibility": "paused"
     },
     {
@@ -7614,7 +7756,6 @@
       },
       "min_payout": 299,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7622,6 +7763,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7649,6 +7792,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7665,7 +7810,6 @@
       },
       "min_payout": 150,
       "max_payout": 1000,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7673,6 +7817,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7690,7 +7836,6 @@
       },
       "min_payout": 250,
       "max_payout": 10000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "unknown",
       "added_at": "2026-12-20",
@@ -7698,6 +7843,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7715,7 +7862,6 @@
       },
       "min_payout": 50,
       "max_payout": 500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7723,6 +7869,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7753,7 +7901,6 @@
       },
       "min_payout": 100,
       "max_payout": 1200,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7764,6 +7911,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7791,6 +7940,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7802,13 +7953,10 @@
       "currency": "USD",
       "payout_table": {
         "critical": 500,
-        "high": 200,
-        "medium": 100,
         "low": 50
       },
       "min_payout": 50,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7825,6 +7973,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "safe_harbour": "full",
       "visibility": "paused"
     },
     {
@@ -7836,13 +7985,12 @@
       "currency": "USD",
       "payout_table": {
         "critical": 1000000,
-        "high": 50000,
-        "medium": 10000,
+        "high": 10000,
+        "medium": 1000,
         "low": 1000
       },
       "min_payout": 1000,
       "max_payout": 1000000,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7861,6 +8009,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "safe_harbour": "full",
       "visibility": "paused"
     },
     {
@@ -7878,7 +8027,6 @@
       },
       "min_payout": 20,
       "max_payout": 200,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7886,6 +8034,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7921,6 +8071,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -7938,7 +8089,6 @@
       },
       "min_payout": 100,
       "max_payout": 1500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7951,6 +8101,8 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7962,13 +8114,10 @@
       "currency": "USD",
       "payout_table": {
         "critical": 2000,
-        "high": 500,
-        "medium": 0,
-        "low": 0
+        "high": 500
       },
-      "min_payout": 0,
+      "min_payout": 500,
       "max_payout": 2000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -7976,6 +8125,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -7993,7 +8144,6 @@
       },
       "min_payout": 5000,
       "max_payout": 250000,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8001,6 +8151,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8025,6 +8177,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8042,7 +8196,6 @@
       },
       "min_payout": 5,
       "max_payout": 50,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8050,6 +8203,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8074,6 +8229,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8109,6 +8266,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -8142,6 +8300,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -8159,7 +8318,6 @@
       },
       "min_payout": 25,
       "max_payout": 750,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8167,10 +8325,11 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8181,14 +8340,12 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 1500,
-        "medium": 300,
+        "high": 5000,
+        "medium": 1500,
         "low": 50
       },
       "min_payout": 50,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8206,6 +8363,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "safe_harbour": "full",
       "visibility": "paused"
     },
     {
@@ -8223,7 +8381,6 @@
       },
       "min_payout": 500,
       "max_payout": 50000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8231,6 +8388,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8248,7 +8407,6 @@
       },
       "min_payout": 400,
       "max_payout": 2000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8256,6 +8414,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8271,7 +8431,6 @@
       },
       "min_payout": 900,
       "max_payout": 1500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8285,6 +8444,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-20",
       "screen_reason": "platform_program",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8295,15 +8455,14 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 4500,
-        "high": 2500,
-        "medium": 750,
-        "low": 225,
+        "critical": 3500,
+        "high": 1500,
+        "medium": 500,
+        "low": 175,
         "informational": 30
       },
-      "min_payout": 30,
-      "max_payout": 4500,
-      "safe_harbor": "full",
+      "min_payout": 175,
+      "max_payout": 3500,
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8339,7 +8498,6 @@
       },
       "min_payout": 50,
       "max_payout": 500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8349,6 +8507,8 @@
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
       "screened_at": "2026-12-26",
       "screen_reason": "dead_http_403",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8366,7 +8526,6 @@
       },
       "min_payout": 100,
       "max_payout": 3500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8374,6 +8533,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8401,6 +8562,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8418,7 +8581,6 @@
       },
       "min_payout": 346,
       "max_payout": 11518,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "unknown",
       "added_at": "2026-12-20",
@@ -8426,6 +8588,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8443,7 +8607,6 @@
       },
       "min_payout": 100,
       "max_payout": 2500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8455,6 +8618,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8473,7 +8637,6 @@
       },
       "min_payout": 100,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8481,6 +8644,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8498,7 +8663,6 @@
       },
       "min_payout": 75,
       "max_payout": 500,
-      "safe_harbor": "partial",
       "identity_verification": "not-required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8506,6 +8670,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8523,7 +8689,6 @@
       },
       "min_payout": 100,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -8534,6 +8699,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8551,7 +8718,6 @@
       },
       "min_payout": 200,
       "max_payout": 5000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8559,6 +8725,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8576,7 +8744,6 @@
       },
       "min_payout": 500,
       "max_payout": 25000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8584,6 +8751,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8601,7 +8770,6 @@
       },
       "min_payout": 250,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8611,6 +8779,8 @@
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
       "screened_at": "2026-12-26",
       "screen_reason": "dead_http_530",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8628,7 +8798,6 @@
       },
       "min_payout": 80,
       "max_payout": 8000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8636,6 +8805,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8669,6 +8840,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -8681,12 +8853,10 @@
       "payout_table": {
         "critical": 10000,
         "high": 5000,
-        "medium": 1000,
-        "low": 0
+        "medium": 1000
       },
-      "min_payout": 0,
+      "min_payout": 1000,
       "max_payout": 10000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8696,6 +8866,8 @@
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
       "screened_at": "2026-12-26",
       "screen_reason": "dead_http_404",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8720,6 +8892,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8737,7 +8911,6 @@
       },
       "min_payout": 100,
       "max_payout": 3000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-20",
@@ -8748,6 +8921,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8781,6 +8956,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -8798,7 +8974,6 @@
       },
       "min_payout": 150,
       "max_payout": 15000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8806,6 +8981,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8818,12 +8995,10 @@
       "payout_table": {
         "critical": 3210,
         "high": 1070,
-        "medium": 321,
-        "low": 0
+        "medium": 321
       },
-      "min_payout": 0,
+      "min_payout": 321,
       "max_payout": 3210,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8834,6 +9009,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8846,12 +9023,10 @@
       "payout_table": {
         "critical": 5000,
         "high": 2500,
-        "medium": 1000,
-        "low": 0
+        "medium": 1000
       },
-      "min_payout": 0,
+      "min_payout": 1000,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8859,6 +9034,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8876,7 +9053,6 @@
       },
       "min_payout": 54,
       "max_payout": 2140,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8887,6 +9063,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8904,7 +9082,6 @@
       },
       "min_payout": 125,
       "max_payout": 12500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8912,6 +9089,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8929,7 +9108,6 @@
       },
       "min_payout": 54,
       "max_payout": 535,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8937,6 +9115,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8949,12 +9129,10 @@
       "payout_table": {
         "critical": 2079,
         "high": 693,
-        "medium": 208,
-        "low": 0
+        "medium": 208
       },
-      "min_payout": 0,
+      "min_payout": 208,
       "max_payout": 2079,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8962,6 +9140,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -8979,7 +9159,6 @@
       },
       "min_payout": 250,
       "max_payout": 20000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -8987,6 +9166,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9011,6 +9192,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9021,13 +9204,13 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 100000,
-        "high": 10000,
-        "medium": 5000,
-        "low": 2000
+        "critical": 1,
+        "high": 500,
+        "medium": 250,
+        "low": 0
       },
-      "min_payout": 2000,
-      "max_payout": 100000,
+      "min_payout": 0,
+      "max_payout": 500,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -9044,6 +9227,7 @@
       "screened_at": "2026-12-26",
       "kyc": "required",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -9056,12 +9240,10 @@
       "payout_table": {
         "critical": 10000,
         "high": 1000,
-        "medium": 250,
-        "low": 0
+        "medium": 250
       },
-      "min_payout": 0,
+      "min_payout": 250,
       "max_payout": 10000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -9069,6 +9251,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9086,7 +9270,6 @@
       },
       "min_payout": 27,
       "max_payout": 270,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -9097,6 +9280,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9115,7 +9300,6 @@
       },
       "min_payout": 100,
       "max_payout": 1500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -9123,6 +9307,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9135,12 +9321,10 @@
       "payout_table": {
         "critical": 10000,
         "high": 2500,
-        "medium": 1000,
-        "low": 0
+        "medium": 1000
       },
-      "min_payout": 0,
+      "min_payout": 1000,
       "max_payout": 10000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -9152,6 +9336,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9175,6 +9360,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9199,6 +9386,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9216,7 +9405,6 @@
       },
       "min_payout": 250,
       "max_payout": 10000,
-      "safe_harbor": "full",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-20",
@@ -9224,6 +9412,8 @@
       "first_seen_at": "2026-12-20",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9241,7 +9431,6 @@
       },
       "min_payout": 500,
       "max_payout": 10000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9249,6 +9438,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9259,14 +9450,13 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 20000,
-        "high": 10000,
-        "medium": 3000,
-        "low": 400
+        "critical": 10,
+        "high": 3,
+        "medium": 400,
+        "low": 40
       },
-      "min_payout": 400,
-      "max_payout": 20000,
-      "safe_harbor": "partial",
+      "min_payout": 3,
+      "max_payout": 400,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9283,6 +9473,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "partial",
       "visibility": "paused"
     },
     {
@@ -9300,7 +9491,6 @@
       },
       "min_payout": 50,
       "max_payout": 500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9308,6 +9498,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9325,7 +9517,6 @@
       },
       "min_payout": 250,
       "max_payout": 10000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9335,6 +9526,8 @@
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
       "screened_at": "2026-12-26",
       "screen_reason": "dead_http_403",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9347,11 +9540,9 @@
       "payout_table": {
         "critical": 1000,
         "medium": 1000,
-        "low": 100,
-        "informational": 0
+        "low": 100
       },
-      "min_payout": 0,
-      "safe_harbor": "full",
+      "min_payout": 100,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9363,6 +9554,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "rewards": null,
+      "max_payout": 1000,
       "visibility": "paused"
     },
     {
@@ -9379,7 +9572,6 @@
       },
       "min_payout": 5000,
       "max_payout": 20000,
-      "safe_harbor": "partial",
       "identity_verification": "not-required",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9387,6 +9579,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9404,7 +9598,6 @@
       },
       "min_payout": 200,
       "max_payout": 5000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9434,12 +9627,10 @@
       "payout_table": {
         "critical": 163,
         "high": 81,
-        "medium": 27,
-        "low": 0
+        "medium": 27
       },
-      "min_payout": 0,
+      "min_payout": 27,
       "max_payout": 163,
-      "safe_harbor": "partial",
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9450,6 +9641,8 @@
       "screened_at": "2026-12-26",
       "kyc": "required",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9466,7 +9659,6 @@
       },
       "min_payout": 2133,
       "max_payout": 10667,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9474,6 +9666,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9489,7 +9683,6 @@
       },
       "min_payout": 4000,
       "max_payout": 30000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9502,6 +9695,8 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
       "screen_reason": "platform_program",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9513,7 +9708,7 @@
       "currency": "USD",
       "payout_table": {
         "high": 25,
-        "medium": 25,
+        "medium": 10,
         "low": 5
       },
       "min_payout": 5,
@@ -9535,6 +9730,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
       "screen_reason": "platform_program",
+      "safe_harbour": "unknown",
       "visibility": "paused"
     },
     {
@@ -9551,7 +9747,6 @@
       },
       "min_payout": 200,
       "max_payout": 1500,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9564,6 +9759,8 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
       "screen_reason": "platform_program",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9580,7 +9777,6 @@
       },
       "min_payout": 2500,
       "max_payout": 50000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9588,6 +9784,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "partial",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9604,7 +9802,6 @@
       },
       "min_payout": 3000,
       "max_payout": 100000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9612,6 +9809,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9629,7 +9828,6 @@
       },
       "min_payout": 100,
       "max_payout": 750,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9643,6 +9841,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
       "screen_reason": "platform_program",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9659,7 +9858,6 @@
       },
       "min_payout": 50,
       "max_payout": 200,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9667,6 +9865,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9679,12 +9879,10 @@
       "payout_table": {
         "critical": 2500,
         "high": 500,
-        "medium": 150,
-        "low": 0
+        "medium": 150
       },
-      "min_payout": 0,
+      "min_payout": 150,
       "max_payout": 2500,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9692,6 +9890,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9702,13 +9902,12 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 10000,
-        "high": 5000,
+        "critical": 5000,
+        "high": 1000,
         "medium": 1000
       },
       "min_payout": 1000,
-      "max_payout": 10000,
-      "safe_harbor": "partial",
+      "max_payout": 5000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9724,6 +9923,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "partial",
       "visibility": "paused"
     },
     {
@@ -9734,14 +9934,12 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 100000,
-        "high": 20000,
-        "medium": 5000,
-        "low": 1000
+        "critical": 20000,
+        "high": 5000,
+        "low": 300
       },
-      "min_payout": 1000,
-      "max_payout": 100000,
-      "safe_harbor": "full",
+      "min_payout": 300,
+      "max_payout": 20000,
       "identity_verification": "required",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9759,6 +9957,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
       "screen_reason": "platform_program",
+      "safe_harbour": "full",
       "visibility": "paused"
     },
     {
@@ -9776,7 +9975,6 @@
       },
       "min_payout": 250,
       "max_payout": 1000000,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9793,6 +9991,7 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "partial",
       "visibility": "paused"
     },
     {
@@ -9810,7 +10009,6 @@
       },
       "min_payout": 27,
       "max_payout": 320,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-19",
@@ -9821,6 +10019,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "official_page_paused_or_closed",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9837,7 +10037,6 @@
       },
       "min_payout": 128,
       "max_payout": 2133,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-19",
@@ -9845,6 +10044,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-25",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9869,6 +10070,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9886,7 +10089,6 @@
       },
       "min_payout": 249,
       "max_payout": 9999,
-      "safe_harbor": "partial",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9894,10 +10096,11 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-26",
       "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-      "safe_harbour": "full",
+      "safe_harbour": "unknown",
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9921,6 +10124,8 @@
       "first_seen_at": "2026-12-19",
       "last_checked": "2026-12-24",
       "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+      "safe_harbour": "unknown",
+      "rewards": null,
       "visibility": "paused"
     },
     {
@@ -9931,14 +10136,13 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 2000,
-        "high": 800,
-        "medium": 400,
-        "low": 150
+        "high": 2000,
+        "medium": 800,
+        "low": 400,
+        "informational": 150
       },
-      "min_payout": 150,
+      "min_payout": 400,
       "max_payout": 2000,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -9957,6 +10161,7 @@
       "active_until": "2027-02-24",
       "valid_until": "2027-12-19",
       "screen_reason": "platform_program",
+      "safe_harbour": "full",
       "visibility": "paused"
     },
     {
@@ -9967,14 +10172,13 @@
       "status": "paused",
       "currency": "USD",
       "payout_table": {
-        "critical": 5000,
-        "high": 1500,
+        "critical": 3000,
+        "high": 1000,
         "medium": 500,
-        "low": 150
+        "low": 500
       },
-      "min_payout": 150,
-      "max_payout": 5000,
-      "safe_harbor": "full",
+      "min_payout": 500,
+      "max_payout": 3000,
       "identity_verification": "unknown",
       "scope": "defined",
       "added_at": "2026-12-19",
@@ -10009,7 +10213,6 @@
       },
       "min_payout": 5,
       "max_payout": 541,
-      "safe_harbor": "full",
       "identity_verification": "unknown",
       "scope": "not-defined",
       "added_at": "2026-12-19",
@@ -10020,6 +10223,8 @@
       "screened_at": "2026-12-26",
       "kyc": "unknown",
       "screen_reason": "no_official_paid_evidence",
+      "safe_harbour": "full",
+      "rewards": null,
       "visibility": "paused"
     }
   ]

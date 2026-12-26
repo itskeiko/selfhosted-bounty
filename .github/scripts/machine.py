@@ -37,25 +37,11 @@ def entry_gate(c):
  if key in flagged: reasons.append('community-reported flag blocks entry')
  return reasons
 def audit():
- ps=programs(); pa=paused(); errors=[]; seen=set()
- for p in ps+pa:
-  k=(norm(p.get('company')),host(p.get('url') or p.get('program_url')))
-  if k in seen: errors.append(f"duplicate entry: {p.get('company')}")
-  seen.add(k)
-  u=p.get('url') or p.get('program_url') or ''
-  if u and not u.startswith('https://'): errors.append(f"non-https URL: {p.get('company')}")
- hidden=[p for p in ps if (p.get('flag') or {}).get('visibility')=='hidden']
- for p in hidden:
-  f=p.get('flag') or {}
-  if not (f.get('reason') and f.get('evidence_url') and f.get('report_date')): errors.append(f"hidden entry lacks flag evidence: {p.get('company')}")
- report={'generated_at':today(),'active_entries':len(ps),'visible_active':len(ps)-len(hidden),'hidden_flagged':len(hidden),'paused':len(pa),'full_safe_harbour':sum(1 for p in ps if p.get('safe_harbour')=='full'),'safe_harbour_unknown':sum(1 for p in ps if not p.get('safe_harbour') or p.get('safe_harbour')=='unknown'),'empty_reward_table':sum(1 for p in ps if not p.get('rewards')),'missing_last_checked':sum(1 for p in ps if not p.get('last_checked')),'guardianx':{'active':any(norm(p.get('company'))=='guardianx' for p in ps),'paused':any(norm(p.get('company'))=='guardianx' for p in pa),'flagged':any(norm(x.get('company'))=='guardianx' for x in load('scam-flags.json',{}).get('flagged',[]))},'errors':errors}
- save('audit-report.json',report); print(json.dumps(report,indent=2)); return 1 if errors else 0
+ import truth
+ return truth.generate()
 def validate_audit():
- r=load('audit-report.json',None)
- if not r: print('audit report missing'); return 1
- if r.get('errors'): print('audit errors present'); return 1
- if r.get('active_entries')!=len(programs()) or r.get('paused')!=len(paused()): print('audit counts drifted'); return 1
- print('audit report valid'); return 0
+ import truth
+ return truth.validate()
 def discover(dry=False):
  state=load('discovery-state.json',{'seen':[]}); seen=set(state.get('seen',[])); added=[]; held=[]
  try:

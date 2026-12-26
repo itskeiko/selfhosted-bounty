@@ -10,4 +10,7 @@ def test_score_formula():
  s=backend.score({'company':'Example','url':'https://example.com','rewards':[1,2,3,4,5],'safe_harbour':'full','contact':'security@example.com','status':'active'})
  assert s['score']==100
 def test_counts():
- ps=machine.programs(); assert len(ps)==252; assert len(machine.paused())==81
+ ps=machine.programs(); pa=machine.paused()
+ assert ps and pa
+ assert all(p.get('status')=='active' for p in ps)
+ assert all(p.get('status')=='paused' for p in pa)

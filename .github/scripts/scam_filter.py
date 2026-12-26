@@ -102,57 +102,15 @@ def load_programs():
     return data,(data if isinstance(data,list) else data.get('programs',[]))
 def counts(programs):
     active=[p for p in programs if p.get('status')=='active']
-    hidden=[p for p in active if p.get('hidden')]
+    hidden=[p for p in active if (p.get('flag') or {}).get('visibility')=='hidden']
     paused=json.loads((PROGRAMS.parent/'paused.json').read_text(encoding='utf-8')) if (PROGRAMS.parent/'paused.json').exists() else []; paused=paused if isinstance(paused,list) else paused.get('programs',[])
     return active,hidden,paused
 def update_counts(data,programs):
-    active,hidden,paused=counts(programs)
-    visible=len(active)-len(hidden); full=sum(1 for p in active if p.get('safe_harbour')=='full'); total=len(active)+len(paused); now=datetime.now(timezone.utc)
     PROGRAMS.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
-    digest=hashlib.sha256(PROGRAMS.read_bytes()).hexdigest()
-    for path in (MANIFEST,SOURCE):
-        if path.exists():
-            m=json.loads(path.read_text(encoding='utf-8'))
-            if 'programs_sha256' in m or path==MANIFEST: m['programs_sha256']=digest
-            if 'active' in m or path==MANIFEST: m['active']=len(active)
-            m['visible_active']=visible; m['hidden_flagged']=len(hidden); m['paused']=len(paused); m['full_safe_harbor']=full; m['total']=total; m.update({'generated_at_utc':now.strftime('%Y-%m-%dT%H:%M:%SZ')}) if path==MANIFEST else None
-            path.write_text(json.dumps(m,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
-    if README.exists():
-        t=README.read_text(encoding='utf-8')
-        t=re.sub(r'active%20programs-\d+','active%20programs-'+str(len(active)),t); t=re.sub(r'full%20safe%20harbour-\d+','full%20safe%20harbour-'+str(full),t); t=re.sub(r'(full safe harbour: )\d+',r'\g<1>'+str(full),t); t=re.sub(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z',now.strftime('%Y-%m-%dT%H:%M:%SZ'),t); t=re.sub(r'[0-9a-f]{64}(  data/programs\.json)',digest+r'\g<1>',t)
-        t=re.sub(r'visible%20active%20programs-\d+','visible%20active%20programs-'+str(visible),t)
-        if 'visible%20active%20programs-' not in t:
-            badge=f'[![Visible active programs](https://img.shields.io/badge/visible%20active%20programs-{visible}-6f8a77?style=flat-square)](data/scam-flags.json)'
-            t=re.sub(r'(\[!\[Active programs\][^\n]*\n)',r'\1'+badge+'\n',t,count=1)
-        t=re.sub(r'Active programs: \d+','Active programs: '+str(len(active)),t)
-        t=re.sub(r'visible active programs: \d+','visible active programs: '+str(visible),t,flags=re.I)
-        t=re.sub(r'hidden community-reported programs: \d+','hidden community-reported programs: '+str(len(hidden)),t,flags=re.I)
-        t=re.sub(r'Paused programs: \d+','Paused programs: '+str(len(paused)),t)
-        if 'visible active programs:' not in t.lower():
-            t=re.sub(r'(Active programs: '+str(len(active))+r')',r'\1, visible active programs: '+str(visible)+', hidden community-reported programs: '+str(len(hidden)),t,count=1)
-        t=re.sub(r'(\| Active programs \| )\d+( \|)','\\g<1>'+str(len(active))+r'\2',t)
-        if '| Visible active programs |' not in t:
-            t=re.sub(r'(\| Active programs \| '+str(len(active))+r' \|\n)',r'\1| Visible active programs | '+str(visible)+' |\n| Hidden community-reported programs | '+str(len(hidden))+' |\n',t,count=1)
-        else:
-            t=re.sub(r'(\| Visible active programs \| )\d+( \|)','\\g<1>'+str(visible)+r'\2',t)
-            t=re.sub(r'(\| Hidden community-reported programs \| )\d+( \|)','\\g<1>'+str(len(hidden))+r'\2',t)
-        t=re.sub(r'(\| Paused programs \| )\d+( \|)','\\g<1>'+str(len(paused))+r'\2',t)
-        note='<!-- community-reported-hidden -->\n> Community-reported safety note: '+str(len(hidden))+' active entries are hidden from the visible list because they match community scam reports. They stay in the data with a specific reason, evidence link, and report date in [data/scam-flags.json](data/scam-flags.json); do not work on hidden entries.'
-        if '<!-- community-reported-hidden -->' in t:
-            t=re.sub(r'<!-- community-reported-hidden -->\n> Community-reported safety note:[^\n]*',note,t,count=1)
-        else:
-            t=re.sub(r'(Current snapshot[^\n]*\n)',r'\1\n'+note+'\n',t,count=1)
-        hidden_names={p.get('company') for p in hidden}
-        lines=t.splitlines(); out=[]; in_active=False
-        for line in lines:
-            if re.match(r'##\s+Active programs',line): in_active=True
-            elif in_active and re.match(r'##\s+',line): in_active=False
-            if in_active and line.startswith('|'):
-                cells=[c.strip() for c in line.strip().strip('|').split('|')]
-                if cells and cells[0] in hidden_names: continue
-            out.append(line)
-        README.write_text('\n'.join(out)+'\n',encoding='utf-8')
-    return visible
+    import truth
+    truth.generate(ROOT)
+    active,hidden,paused=counts(programs)
+    return len(active)-len(hidden)
 def apply_gate(offline=False):
     reports,origin=load_reports(offline)
     index=build_index(reports)

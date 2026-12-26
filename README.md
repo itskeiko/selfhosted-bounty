@@ -1,117 +1,153 @@
-<div align="center">
+<img src="docs/assets/hero.svg" alt="Find paid self-hosted programs. A simple list that helps hunters find bug bounty programs companies run themselves." width="880">
 
-<img src="docs/assets/hero.svg" alt="Find paid self-hosted programs. A simple list that helps hunters find bug bounty programs companies run themselves." width="880"><br>
-<img alt="Paid, self-hosted bug bounty programs, checked against official company pages, read the scope before testing" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1100&color=7d8a99&center=true&vCenter=true&width=760&height=36&lines=Paid%2C+self-hosted+bug+bounty+programs;Checked+against+official+company+pages;Read+the+scope+before+testing">
+<table>
+<tr>
+<td width="96" valign="top"><img src="docs/assets/logo.png" alt="its-keiko logo" width="84"></td>
+<td valign="center"><img alt="Paid, self-hosted bug bounty programs, checked against official company pages, read the scope before testing" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1100&color=7d8a99&center=false&vCenter=true&width=760&height=36&lines=Paid%2C+self-hosted+bug+bounty+programs;Checked+against+official+company+pages;Read+the+scope+before+testing"></td>
+</tr>
+</table>
 
 [![Active programs](https://img.shields.io/badge/active%20programs-181-3f5f5b)](data/manifest.json)
 [![Visible active programs](https://img.shields.io/badge/visible%20active%20programs-177-6f8a77?style=flat-square)](data/scam-flags.json)
-[![Full safe harbour](https://img.shields.io/badge/full%20safe%20harbour-80-475569)](data/manifest.json)
- 
-
-[Quick start](#quick-start) · [Data](#data) · [Record fields](#record-fields) ·
-[Host your own copy](#host-your-own-copy) · [Corrections](#corrections)
-</div>
+[![Full safe harbour](https://img.shields.io/badge/full%20safe%20harbour-100-475569)](data/manifest.json)
 
 > [!IMPORTANT]
 > This list only helps you find programs. It is not a bug bounty program, so please do not send reports here. Send each finding directly to the company through its official page, and stay within its scope and rules.
 
-## What's inside
+## Snapshot
 
-- **Self-hosted only** — paid programs run by the company itself, not listings
-  on a bounty platform.
-- **Official sources** — every record links back to the company's own page.
-- **Plain JSON** — download it, filter it with `jq`, mirror it, or build your
-  own search on top.
-- **No guessing** — if a company does not publish a detail, the record says
-  `unknown` or `not-defined` instead of filling in a guess.
+Active programs: 181, visible active programs: 177, hidden community-reported programs: 4, full safe harbour: 100.
 
-Current snapshot — Active programs: 181, visible active programs: 177, hidden community-reported programs: 4, full safe harbour: 80, generated
+Generated `2026-12-26T20:36:53Z` from [`data/programs.json`](data/programs.json) and [`data/paused.json`](data/paused.json). The figures below are a projection, not a second copy.
+
+| Population | Programs | Full safe harbour | Partial | Unknown |
+|---|---:|---:|---:|---:|
+| Active programs | 181 | 100 | 19 | 62 |
+| Visible active programs | 177 | 98 | 19 | 60 |
+| Hidden community-reported programs | 4 | 2 | 0 | 2 |
+| Paused programs | 152 | 77 | 26 | 49 |
+| Total records | 333 | | | |
 
 <!-- community-reported-hidden -->
 > Community-reported safety note: 4 active entries are hidden from the visible list because they match community scam reports. They stay in the data with a specific reason, evidence link, and report date in [data/scam-flags.json](data/scam-flags.json); do not work on hidden entries.
-`2026-12-26T19:03:24Z` (UTC) from source commit
-`a2e09d880ab0677ff3d34154e066a62ca8890fc9`. Counts change as programs open and
-close, so check [`data/manifest.json`](data/manifest.json) for the latest
-numbers and checksum before quoting them.
 
-<details>
-<summary>List checksum (SHA-256)</summary>
+[`data/manifest.json`](data/manifest.json) checksum `7562b0745f1b3b1492eba9474f152d076f81087880a9dae8193ac9bc74fbe357` for `data/programs.json`.
 
-```text
-8a43aea054d668f69c3893e4699fe3ad34fe9e8d12da018043af56fc68e04ba9  data/programs.json
-```
+## Rewards
 
-</details>
+A published table is a set of tiers with amounts. Unknown means the program did not publish a figure we could store. It is not zero and it is not "no reward".
+
+| | Active programs |
+|---|---:|
+| Published reward table | 169 |
+| Reward unknown | 12 |
+| Min and max both known | 169 |
+| Highest known max | 1000000 |
+
+Currencies, as published, with no conversion: USD 159, EUR 9, GBP 1.
+
+`payout_table`, `min_payout` and `max_payout` are the numeric projection of `rewards` when the published text is one amount. Informational tiers stay in the table but do not set the minimum. A non-zero table with null `rewards` means the sentence was not captured.
+
+## Fresh 5
+
+Newest visible programs by `added_at_utc`.
+
+| | Company | Safe harbour | Currency | Max | Official page |
+|---|---|---|---|---|---|
+| 1 | Etherscan | unknown | USD | 3000 | https://etherscan.io/bugbounty |
+| 2 | Idena | unknown | unknown | unknown | https://www.idena.io/contribute |
+| 3 | childcare.co.uk | unknown | unknown | unknown | https://www.childcare.co.uk/responsible-disclosure-policy |
+| 4 | TryHackMe | unknown | USD | 500 | https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program |
+| 5 | Mollie | unknown | unknown | unknown | https://www.mollie.com/legal/responsible-disclosure |
+
+## How we check
+
+- Programs are self-hosted and paid. Platform-hosted listings are not added.
+- Reward, scope and safe harbour come from the official company page. Missing detail stays `unknown` or null.
+- `safe_harbour` is the only safe-harbour field: `full`, `partial`, or `unknown`.
+- Hidden entries keep a community-reported reason, evidence URL and report date.
+- This README, the manifest, stats, audit, website bundle and scores are regenerated from the two record files. Hand-edited numbers fail validation.
+
+## Program Score
+
+Visible programs only. Hidden entries are not ranked. Unknown reward scores 0, not a partial reward. Unknown safe harbour scores 0.
+
+| Part | Points |
+|---|---:|
+| Published reward tier | 40, else 0 |
+| Safe harbour full / partial / unknown | 25 / 10 / 0 |
+| Contact published | 15, else 0 |
+| Active | 10 |
+| Table depth | 2 per published tier, max 10 |
+
+Visible programs scored: 177. Average score: 84.04.
+
+| | Company | Score | Reward | Safe harbour | Depth |
+|---|---|---:|---:|---:|---:|
+| 1 | Aspora | 100 | 40 | 25 | 10 |
+| 2 | Bitfinex | 100 | 40 | 25 | 10 |
+| 3 | Distributed Systems | 100 | 40 | 25 | 10 |
+| 4 | Onidel | 100 | 40 | 25 | 10 |
+| 5 | 1099Policy | 98 | 40 | 25 | 8 |
 
 ## Quick start
 
-Download the list, then explore it with `jq`:
+`data/programs.json` is a JSON array.
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/itskeiko/selfhosted-bounty/main/data/programs.json -o programs.json
 
-# How many programs are there?
-jq '.programs | length' programs.json
+# How many programs are in this file?
+jq 'length' programs.json
 
-# Active programs with a defined scope: company and official page
-jq -r '.programs[] | select(.status == "active" and .scope == "defined")
-  | "\(.company)\t\(.url)"' programs.json
+# Active programs with a defined scope
+jq -r '.[] | select(.status == "active" and .scope == "defined") | "\(.company)\t\(.url)"' programs.json
 
 # Find a company by name (replace "example")
-jq '.programs[] | select(.company | test("example"; "i"))' programs.json
+jq '.[] | select(.company | test("example"; "i"))' programs.json
 ```
 
-That's it. Before relying on an older copy, check
-[`data/manifest.json`](data/manifest.json) for the latest counts and checksum.
+Check [`data/manifest.json`](data/manifest.json) before quoting a count or a checksum.
 
-## Data
+## Data files
 
-| File | What's in it |
+| File | Role |
 |---|---|
-| [`data/programs.json`](data/programs.json) | The list: metadata plus the `programs` array |
-| [`data/manifest.json`](data/manifest.json) | Generation time, current counts, SHA-256 of `programs.json` |
-| [`data/source.json`](data/source.json) | Where the list came from |
-| [`data/evidence.json`](data/evidence.json) | Evidence behind the records |
-| [`docs/FIXES.md`](docs/FIXES.md) | Log of known fixes and corrections |
+| [`data/programs.json`](data/programs.json) | Authoritative active records, including hidden ones |
+| [`data/paused.json`](data/paused.json) | Authoritative paused records |
+| [`data/manifest.json`](data/manifest.json) | Projection: time, counts, safe harbour, rewards, checksum |
+| [`data/stats.json`](data/stats.json) | Same counts and reward summary |
+| [`data/audit-report.json`](data/audit-report.json) | Same counts, plus audit errors |
+| [`data/website.json`](data/website.json) | Same counts and the record bundle for the site |
+| [`data/scores.json`](data/scores.json) | Program Score projection for visible programs |
+| [`data/source.json`](data/source.json) | Provenance of the copied list; counts follow the manifest |
+| [`data/evidence.json`](data/evidence.json) | Evidence behind records |
+| [`docs/FIXES.md`](docs/FIXES.md) | Notes on fixes that still need a human decision |
 
 ## Record fields
 
 | Field | Meaning |
 |---|---|
 | `company` | Company running the program |
-| `url` | Official program page. Start here before testing anything. |
+| `url` | Official program page |
 | `contact` | Published reporting contact, when available |
 | `program_type` | For example, `bounty` |
-| `status` | For example, `active` |
-| `scope` | `defined`, or `not-defined` when none is published |
+| `status` | `active` in the active file, `paused` in the paused file |
+| `scope` | `defined`, `not-defined`, or `unknown` |
+| `safe_harbour` | `full`, `partial`, or `unknown`. The only safe-harbour field |
+| `rewards` | Published tier text, or null when the sentence was not captured |
+| `payout_table` | Numeric tiers projected from `rewards`, or the only numeric table when text is null |
+| `min_payout` / `max_payout` | Lowest non-informational tier and highest tier, or null |
+| `currency` | Currency of those amounts, or null. No conversion is applied |
 | `identity_verification` | Published requirement, or `unknown` |
-| `added_at_utc` / `first_seen_at` | The day it joined the hunt list |
+| `added_at_utc` / `first_seen_at` | When it joined the list |
 | `last_checked` | When the official page was last checked |
 
-Example record (trimmed):
+`unknown` and null mean **not published**. They do not mean allowed, unpaid, or unsafe. Re-read the official page before testing.
 
-```json
-{
-  "company": "Example Inc.",
-  "url": "https://example.com/security/bounty",
-  "contact": "security@example.com",
-  "program_type": "bounty",
-  "status": "active",
-  "scope": "defined",
-  "identity_verification": "unknown",
-  "last_checked": "2026-12-25"
-}
-```
+## Host
 
-> [!WARNING]
-> `unknown` and `not-defined` mean **not published** — not "allowed". Programs
-> also change without notice, so re-read the official page, scope,
-> safe-harbour terms and payout rules before every test. Being listed here is
-> not a promise that a company will pay.
-
-## Host your own copy
-
-The list is a simple JSON file, so you can keep it anywhere you like. Clone the repo, serve the folder, and pull whenever you want the latest programs.
+The list is JSON. Clone it, serve the folder, and pull when you want newer records.
 
 ```bash
 git clone https://github.com/itskeiko/selfhosted-bounty.git
@@ -120,29 +156,19 @@ python3 -m http.server 8000
 # http://localhost:8000/data/programs.json
 ```
 
-You are welcome to build your own search, alerts or exports on top — please
-credit us when you share it. Each update refreshes `data/manifest.json`
-(counts, generation time, checksum) and `data/source.json` (provenance), so
-you can pin or verify an exact snapshot instead of trusting a copy of
-unknown age.
+You are welcome to build your own search on top. Credit this list when you share it. Each regeneration refreshes the manifest checksum.
 
 ## Corrections
 
-Found a program that has closed, a scope that changed, or a self-hosted bounty
-we missed? Open an issue with:
+Found a closed program, a changed scope, or a self-hosted bounty we missed? Open an issue with:
 
 1. The company and the record `url`.
-2. The **official page** that shows the change.
-3. What should change: status, scope, contact, or another field.
+2. The official page that shows the change.
+3. What should change: status, scope, contact, safe harbour, reward, or another field.
 
-Again, please do not send vulnerability reports here — those go to the company
-directly.
+Do not send vulnerability reports here.
 
-## Support
-
-Thank you so much for being here. Every program is carefully filtered and checked on official pages, so finding a target feels easier. If you choose to support this list, thank you from the heart. It truly helps keep it alive.
-
-## Usage and licence
+## Licence
 
 © 2026 selfhosted-bounty. This list helps hunters find paid bug bounty programs companies run themselves. Every program is carefully filtered and checked on official pages for rewards, scope, contact, safe harbour, and identity rules where published.
 
@@ -150,12 +176,24 @@ You may use it for personal, non-commercial research and share small excerpts wi
 
 This is a helper list, not a bounty program. It does not accept vulnerability reports and does not give permission to test. Always read the official program page and stay within its scope and rules.
 
----
+## Support
+
+Sponsor slots are empty on purpose. A name is added only when someone actually sponsors the list. No sponsor is implied.
+
+| Slot | Sponsor |
+|---|---|
+| Infrastructure | _open_ |
+| Research | _open_ |
+| Community | _open_ |
+
+`.github/FUNDING.yml` points at the maintainer GitHub account (`github: itskeiko`). That is a funding link, not a filled sponsor slot.
+
+Corrections are not paid support. Use a correction issue. Vulnerability reports still go to the company.
 
 <div align="center">
 
-<img src="docs/assets/footer-logo.png" alt="its-keiko logo" width="32"><br>
-Spend less time searching, more time hunting your next target.<br>
+<img src="docs/assets/footer-logo.png" alt="" width="32"><br>
+<small>Spend less time searching, more time hunting your next target.</small><br>
 <small>its-keiko</small>
 
 </div>

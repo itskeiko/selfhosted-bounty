@@ -12,15 +12,13 @@
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
-    "min_payout": 0,
-    "max_payout": 0,
-    "payout_table": {
-      "critical": 0,
-      "high": 0,
-      "medium": 0,
-      "low": 0
-    },
-    "notes": "Audited 2026-12-26: official responsible-disclosure page returns 404; stays paused."
+    "min_payout": null,
+    "max_payout": null,
+    "payout_table": null,
+    "notes": "Audited 2026-12-26: official responsible-disclosure page returns 404; stays paused.",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "currency": null
   },
   {
     "company": "City-Data.com",
@@ -39,15 +37,13 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-24",
-    "min_payout": 0,
-    "max_payout": 0,
-    "payout_table": {
-      "critical": 0,
-      "high": 0,
-      "medium": 0,
-      "low": 0
-    },
-    "notes": "Audited 2026-12-26: official bug bounty page could not be verified (site-wide 403); moved to paused until verified."
+    "min_payout": null,
+    "max_payout": null,
+    "payout_table": null,
+    "notes": "Audited 2026-12-26: official bug bounty page could not be verified (site-wide 403); moved to paused until verified.",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "currency": null
   },
   {
     "company": "clamxav.com",
@@ -66,15 +62,13 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-24",
-    "min_payout": 0,
-    "max_payout": 0,
-    "payout_table": {
-      "critical": 0,
-      "high": 0,
-      "medium": 0,
-      "low": 0
-    },
-    "notes": "Audited 2026-12-26: official bug-bounty.txt returns 404; moved to paused."
+    "min_payout": null,
+    "max_payout": null,
+    "payout_table": null,
+    "notes": "Audited 2026-12-26: official bug-bounty.txt returns 404; moved to paused.",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "currency": null
   },
   {
     "company": "Multichain",
@@ -94,15 +88,13 @@
     "active_until": "2027-02-24",
     "valid_until": "2027-12-24",
     "screen_reason": "platform_program",
-    "min_payout": 0,
-    "max_payout": 0,
-    "payout_table": {
-      "critical": 0,
-      "high": 0,
-      "medium": 0,
-      "low": 0
-    },
-    "notes": "Audited 2026-12-26: official docs bug-bounty page returns 404 and the program was Immunefi-hosted, not self-hosted; moved to paused."
+    "min_payout": null,
+    "max_payout": null,
+    "payout_table": null,
+    "notes": "Audited 2026-12-26: official docs bug-bounty page returns 404 and the program was Immunefi-hosted, not self-hosted; moved to paused.",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "currency": null
   },
   {
     "company": "Air Mail",
@@ -125,7 +117,9 @@
     "added_at_utc": "2026-12-20T18:06:57Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Axio Exchange",
@@ -142,14 +136,15 @@
     },
     "min_payout": 250,
     "max_payout": 20000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:15:37Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "BestWebby",
@@ -161,19 +156,19 @@
     "payout_table": {
       "critical": 2079,
       "high": 693,
-      "medium": 208,
-      "low": 0
+      "medium": 208
     },
-    "min_payout": 0,
+    "min_payout": 208,
     "max_payout": 2079,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:15:37Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Bitazza",
@@ -196,7 +191,9 @@
     "added_at_utc": "2026-12-20T01:49:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "BNESIM",
@@ -213,14 +210,15 @@
     },
     "min_payout": 54,
     "max_payout": 535,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:15:37Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Bron",
@@ -237,14 +235,15 @@
     },
     "min_payout": 250,
     "max_payout": 10000,
-    "safe_harbor": "full",
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T00:09:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Bybit",
@@ -267,7 +266,9 @@
     "added_at_utc": "2026-12-20T00:09:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Cabify",
@@ -289,7 +290,9 @@
     "added_at_utc": "2026-12-19T19:55:30Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "CDN77",
@@ -306,14 +309,15 @@
     },
     "min_payout": 400,
     "max_payout": 2000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:04:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "CoderPad",
@@ -330,14 +334,15 @@
     },
     "min_payout": 50,
     "max_payout": 500,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:36:49Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Coincall",
@@ -360,7 +365,9 @@
     "added_at_utc": "2026-12-20T14:31:22Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "CoinEx",
@@ -382,7 +389,9 @@
     "added_at_utc": "2026-12-20T00:09:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Crypto of Thrones",
@@ -399,14 +408,15 @@
     },
     "min_payout": 125,
     "max_payout": 12500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:15:37Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Danskebank",
@@ -420,7 +430,13 @@
     "added_at_utc": "2026-12-24T19:31:34Z",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Dex.CR",
@@ -437,14 +453,15 @@
     },
     "min_payout": 80,
     "max_payout": 8000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:49:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "DueWallet",
@@ -467,7 +484,9 @@
     "added_at_utc": "2026-12-20T13:34:34Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Dune",
@@ -479,19 +498,19 @@
     "payout_table": {
       "critical": 5000,
       "high": 2500,
-      "medium": 1000,
-      "low": 0
+      "medium": 1000
     },
-    "min_payout": 0,
+    "min_payout": 1000,
     "max_payout": 5000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:15:37Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "elmah.io",
@@ -499,14 +518,19 @@
     "contact": "mailto:info@elmah.io",
     "program_type": "bounty",
     "status": "paused",
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-24",
     "added_at_utc": "2026-12-24T19:31:53Z",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Empuls",
@@ -522,14 +546,15 @@
     },
     "min_payout": 10,
     "max_payout": 50,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T21:10:55Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Entrilex News Network",
@@ -546,14 +571,15 @@
     },
     "min_payout": 100,
     "max_payout": 2000,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T17:00:31Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "flatmates.com.au",
@@ -561,14 +587,19 @@
     "contact": "mailto:security-vulnerability@rea-group.com",
     "program_type": "bounty",
     "status": "paused",
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-24",
     "added_at_utc": "2026-12-24T19:32:28Z",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Forex Factory",
@@ -585,14 +616,15 @@
     },
     "min_payout": 250,
     "max_payout": 10000,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "unknown",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:36:49Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Fourthwall",
@@ -610,14 +642,15 @@
     },
     "min_payout": 100,
     "max_payout": 1500,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T00:09:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Full Sail",
@@ -629,10 +662,9 @@
     "payout_table": {
       "critical": 5000,
       "high": 1000,
-      "medium": 200,
-      "low": 0
+      "medium": 200
     },
-    "min_payout": 0,
+    "min_payout": 200,
     "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -640,7 +672,9 @@
     "added_at_utc": "2026-12-20T16:16:58Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Furlpay",
@@ -657,14 +691,15 @@
     },
     "min_payout": 500,
     "max_payout": 25000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:49:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "GuardianX",
@@ -681,14 +716,15 @@
     },
     "min_payout": 100,
     "max_payout": 1000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T16:39:33Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Happeo",
@@ -705,14 +741,15 @@
     },
     "min_payout": 150,
     "max_payout": 2500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T14:05:12Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Hivenet",
@@ -729,14 +766,15 @@
     },
     "min_payout": 50,
     "max_payout": 500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
     "added_at_utc": "2026-12-19T23:13:13Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "HL Gaming",
@@ -753,14 +791,15 @@
     },
     "min_payout": 5,
     "max_payout": 50,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:34:34Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "HostAfrica",
@@ -777,14 +816,15 @@
     },
     "min_payout": 200,
     "max_payout": 5000,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:49:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "imToken",
@@ -805,7 +845,9 @@
     "added_at_utc": "2026-12-20T17:16:04Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Intempt",
@@ -822,14 +864,15 @@
     },
     "min_payout": 100,
     "max_payout": 3500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T02:00:24Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Jochen Schweizer mydays Group",
@@ -852,7 +895,9 @@
     "added_at_utc": "2026-12-19T19:55:30Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Jumpseller",
@@ -864,19 +909,19 @@
     "payout_table": {
       "critical": 2500,
       "high": 500,
-      "medium": 150,
-      "low": 0
+      "medium": 150
     },
-    "min_payout": 0,
+    "min_payout": 150,
     "max_payout": 2500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
     "added_at_utc": "2026-12-19T19:58:47Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Kindo",
@@ -892,14 +937,15 @@
     },
     "min_payout": 150,
     "max_payout": 1000,
-    "safe_harbor": "full",
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:36:49Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Kontent.ai",
@@ -915,14 +961,15 @@
     },
     "min_payout": 50,
     "max_payout": 200,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
     "added_at_utc": "2026-12-19T19:58:47Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Lumo",
@@ -939,14 +986,15 @@
     },
     "min_payout": 50,
     "max_payout": 400,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T15:30:43Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "MAX Exchange / MaiCoin",
@@ -969,7 +1017,9 @@
     "added_at_utc": "2026-12-20T13:34:34Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Microblink",
@@ -985,14 +1035,15 @@
     },
     "min_payout": 49,
     "max_payout": 500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T16:22:09Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "MONETA Money Bank",
@@ -1008,14 +1059,15 @@
     },
     "min_payout": 128,
     "max_payout": 2133,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-19",
     "added_at_utc": "2026-12-19T19:55:30Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "National Compute",
@@ -1027,19 +1079,19 @@
     "payout_table": {
       "critical": 10000,
       "high": 1000,
-      "medium": 250,
-      "low": 0
+      "medium": 250
     },
-    "min_payout": 0,
+    "min_payout": 250,
     "max_payout": 10000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T00:09:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Nexis",
@@ -1056,14 +1108,15 @@
     },
     "min_payout": 5000,
     "max_payout": 250000,
-    "safe_harbor": "full",
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:34:34Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Nuuvem",
@@ -1080,14 +1133,15 @@
     },
     "min_payout": 299,
     "max_payout": 5000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:36:49Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Oath Wallet",
@@ -1098,11 +1152,9 @@
     "currency": "USD",
     "payout_table": {
       "critical": 10000,
-      "high": 500,
-      "medium": 0,
-      "low": 0
+      "high": 500
     },
-    "min_payout": 0,
+    "min_payout": 500,
     "max_payout": 10000,
     "identity_verification": "required",
     "scope": "defined",
@@ -1110,7 +1162,9 @@
     "added_at_utc": "2026-12-20T17:10:12Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Octopus",
@@ -1121,20 +1175,19 @@
     "currency": "USD",
     "payout_table": {
       "critical": 2000,
-      "high": 500,
-      "medium": 0,
-      "low": 0
+      "high": 500
     },
-    "min_payout": 0,
+    "min_payout": 500,
     "max_payout": 2000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:34:34Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "OnePlus",
@@ -1157,7 +1210,9 @@
     "added_at_utc": "2026-12-20T17:00:31Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "OSINT Solutions",
@@ -1174,14 +1229,15 @@
     },
     "min_payout": 200,
     "max_payout": 5000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "unknown",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T17:29:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Pipeboard",
@@ -1198,14 +1254,15 @@
     },
     "min_payout": 75,
     "max_payout": 500,
-    "safe_harbor": "partial",
     "identity_verification": "not-required",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:49:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Probly",
@@ -1221,14 +1278,15 @@
     },
     "min_payout": 3000,
     "max_payout": 100000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
     "added_at_utc": "2026-12-19T19:58:47Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Proton",
@@ -1244,14 +1302,15 @@
     },
     "min_payout": 2500,
     "max_payout": 50000,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
     "added_at_utc": "2026-12-19T19:58:47Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Proxidize",
@@ -1268,14 +1327,15 @@
     },
     "min_payout": 100,
     "max_payout": 1500,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:36:49Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Punchzee",
@@ -1291,14 +1351,15 @@
     },
     "min_payout": 50,
     "max_payout": 500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T15:41:41Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "QNAP",
@@ -1314,14 +1375,15 @@
     },
     "min_payout": 5000,
     "max_payout": 20000,
-    "safe_harbor": "partial",
     "identity_verification": "not-required",
     "scope": "defined",
     "added_at": "2026-12-19",
     "added_at_utc": "2026-12-19T20:10:46Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "QoreChain",
@@ -1339,14 +1401,15 @@
     },
     "min_payout": 100,
     "max_payout": 5000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:49:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Relay",
@@ -1362,7 +1425,7 @@
       "low": 2000,
       "informational": 500
     },
-    "min_payout": 500,
+    "min_payout": 2000,
     "max_payout": 100000,
     "identity_verification": "required",
     "scope": "defined",
@@ -1370,7 +1433,9 @@
     "added_at_utc": "2026-12-20T16:42:48Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Request Finance",
@@ -1387,14 +1452,15 @@
     },
     "min_payout": 2000,
     "max_payout": 20000,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:36:49Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "RMM Labs",
@@ -1410,14 +1476,15 @@
     },
     "min_payout": 268,
     "max_payout": 1606,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T17:29:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Scroogle Mail",
@@ -1434,14 +1501,15 @@
     },
     "min_payout": 346,
     "max_payout": 11518,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "unknown",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:49:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "SerenityOS",
@@ -1455,7 +1523,13 @@
     "added_at_utc": "2026-12-24T19:21:48Z",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Skybriz",
@@ -1472,14 +1546,15 @@
     },
     "min_payout": 50,
     "max_payout": 200,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T17:29:07Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Smackdab",
@@ -1496,14 +1571,15 @@
     },
     "min_payout": 20,
     "max_payout": 200,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:34:34Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Sport.Fun",
@@ -1520,14 +1596,15 @@
     },
     "min_payout": 500,
     "max_payout": 50000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:04:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "STONKBULLZ",
@@ -1550,7 +1627,9 @@
     "added_at_utc": "2026-12-20T15:47:14Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Superside",
@@ -1562,19 +1641,19 @@
     "payout_table": {
       "critical": 2000,
       "high": 1000,
-      "medium": 400,
-      "low": 0
+      "medium": 400
     },
-    "min_payout": 0,
+    "min_payout": 400,
     "max_payout": 2000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T13:36:49Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Sweap",
@@ -1596,7 +1675,9 @@
     "added_at_utc": "2026-12-20T18:12:39Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Telekom",
@@ -1612,14 +1693,15 @@
     },
     "min_payout": 2133,
     "max_payout": 10667,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
     "added_at_utc": "2026-12-19T19:58:47Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "thexyz.com",
@@ -1627,14 +1709,19 @@
     "contact": "https://www.thexyz.com/about/security-policy",
     "program_type": "bounty",
     "status": "paused",
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-24",
     "added_at_utc": "2026-12-24T19:22:23Z",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "tidio.com",
@@ -1648,7 +1735,13 @@
     "added_at_utc": "2026-12-24T19:27:37Z",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "TransIP",
@@ -1662,7 +1755,13 @@
     "added_at_utc": "2026-12-24T23:16:58Z",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "TxFlow",
@@ -1678,14 +1777,15 @@
     },
     "min_payout": 10000,
     "max_payout": 150000,
-    "safe_harbor": "full",
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T16:16:58Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "UGREEN",
@@ -1708,7 +1808,9 @@
     "added_at_utc": "2026-12-20T17:22:55Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Unionize.Live",
@@ -1725,14 +1827,15 @@
     },
     "min_payout": 500,
     "max_payout": 10000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T15:55:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Velocity Protocol",
@@ -1755,7 +1858,9 @@
     "added_at_utc": "2026-12-20T15:55:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Visma",
@@ -1763,14 +1868,19 @@
     "contact": "mailto:security@visma.com",
     "program_type": "bounty",
     "status": "paused",
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-24",
     "added_at_utc": "2026-12-24T19:28:07Z",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Vultr",
@@ -1793,7 +1903,9 @@
     "added_at_utc": "2026-12-20T00:09:40Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "WhiteBIT",
@@ -1810,14 +1922,15 @@
     },
     "min_payout": 500,
     "max_payout": 10000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
     "added_at_utc": "2026-12-19T23:13:13Z",
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-25",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Yarbo",
@@ -1834,14 +1947,15 @@
     },
     "min_payout": 150,
     "max_payout": 15000,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
     "added_at_utc": "2026-12-20T01:15:37Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Zoom",
@@ -1849,14 +1963,19 @@
     "contact": "mailto:security@zoom.us",
     "program_type": "bounty",
     "status": "paused",
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-24",
     "added_at_utc": "2026-12-24T19:28:59Z",
     "first_seen_at": "2026-12-24",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "full",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Zoomex",
@@ -1879,7 +1998,9 @@
     "added_at_utc": "2026-12-20T17:35:41Z",
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-24",
-    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md."
+    "source_notice": "© 2026 selfhosted-bounty (keiko-radar/selfhosted-bounty). Source: https://github.com/keiko-radar/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty Data License. See LICENSE and docs/usage-rules.md.",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "patchstack.com",
@@ -1887,7 +2008,6 @@
     "contact": "mailto:report-vulnerability@patchstack.com",
     "program_type": "bounty",
     "status": "paused",
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-24",
@@ -1898,7 +2018,12 @@
     "screened_at": "2026-12-26",
     "safe_harbour": "full",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "ozlotteries.com",
@@ -1915,7 +2040,13 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "oviva.com",
@@ -1923,7 +2054,6 @@
     "contact": "mailto:security@oviva.com",
     "program_type": "bounty",
     "status": "paused",
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-24",
@@ -1933,7 +2063,13 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "partial",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Halodoc",
@@ -1949,7 +2085,13 @@
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
-    "screen_reason": "dead_http_403"
+    "screen_reason": "dead_http_403",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Global",
@@ -1957,7 +2099,6 @@
     "contact": "mailto:bugbounty@global.com",
     "program_type": "bounty",
     "status": "paused",
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-24",
@@ -1968,7 +2109,12 @@
     "screened_at": "2026-12-26",
     "safe_harbour": "full",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Samsung Mobile",
@@ -1985,7 +2131,13 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "unknown",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Racinage",
@@ -1993,16 +2145,10 @@
     "contact": "https://docs.racinage.com/bug-bounty",
     "program_type": "bounty",
     "status": "paused",
-    "currency": "USD",
-    "payout_table": {
-      "critical": 500,
-      "high": 250,
-      "medium": 100,
-      "low": 20
-    },
-    "min_payout": 20,
-    "max_payout": 500,
-    "safe_harbor": "partial",
+    "currency": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2011,11 +2157,8 @@
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
-    "safe_harbour": "full",
-    "rewards": {
-      "medium": ", USD",
-      "low": ", USD"
-    },
+    "safe_harbour": "unknown",
+    "rewards": null,
     "kyc": "unknown",
     "screen_reason": "official_page_paused_or_closed"
   },
@@ -2034,7 +2177,6 @@
     },
     "min_payout": 11,
     "max_payout": 161,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2045,7 +2187,8 @@
     "screened_at": "2026-12-26",
     "safe_harbour": "full",
     "kyc": "unknown",
-    "screen_reason": "swag_or_gift_card_only"
+    "screen_reason": "swag_or_gift_card_only",
+    "rewards": null
   },
   {
     "company": "Divar",
@@ -2056,13 +2199,10 @@
     "currency": "USD",
     "payout_table": {
       "critical": 7500,
-      "high": 2500,
-      "medium": 0,
-      "low": 0
+      "high": 2500
     },
-    "min_payout": 0,
+    "min_payout": 2500,
     "max_payout": 7500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2072,7 +2212,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Hero",
@@ -2089,7 +2231,6 @@
     },
     "min_payout": 50,
     "max_payout": 375,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -2099,7 +2240,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Payop",
@@ -2107,16 +2250,14 @@
     "contact": "https://www.payop.com/cyber-bounty-program",
     "program_type": "bounty",
     "status": "paused",
-    "currency": "USD",
+    "currency": "EUR",
     "payout_table": {
-      "critical": 2667,
-      "high": 1067,
-      "medium": 533,
-      "low": 160
+      "critical": 1000,
+      "high": 500,
+      "medium": 150
     },
-    "min_payout": 160,
-    "max_payout": 2667,
-    "safe_harbor": "full",
+    "min_payout": 150,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2168,7 +2309,9 @@
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
-    "screen_reason": "dead_http_403"
+    "screen_reason": "dead_http_403",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Owl Browser",
@@ -2185,7 +2328,6 @@
     },
     "min_payout": 1000,
     "max_payout": 5000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2195,7 +2337,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Sperax",
@@ -2205,14 +2349,12 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 15000,
-      "high": 5000,
-      "medium": 2500,
+      "critical": 1000,
+      "high": 1000,
       "low": 1000
     },
     "min_payout": 1000,
-    "max_payout": 15000,
-    "safe_harbor": "full",
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2258,7 +2400,6 @@
     },
     "min_payout": 5000,
     "max_payout": 300000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2268,7 +2409,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "TidyShot",
@@ -2285,7 +2428,6 @@
     },
     "min_payout": 500,
     "max_payout": 4000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2294,7 +2436,9 @@
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
-    "screen_reason": "dead_http_404"
+    "screen_reason": "dead_http_404",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Obol",
@@ -2304,14 +2448,13 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 100000,
-      "high": 10000,
-      "medium": 2500,
-      "low": 499
+      "critical": 25000,
+      "high": 2500,
+      "medium": 500,
+      "low": 125
     },
-    "min_payout": 499,
-    "max_payout": 100000,
-    "safe_harbor": "full",
+    "min_payout": 125,
+    "max_payout": 25000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2327,7 +2470,8 @@
     },
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "full"
   },
   {
     "company": "Pokee",
@@ -2343,7 +2487,6 @@
     },
     "min_payout": 100,
     "max_payout": 500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2354,7 +2497,8 @@
     "safe_harbour": "full",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "rewards": null
   },
   {
     "company": "Setpoint Medical",
@@ -2370,7 +2514,6 @@
     },
     "min_payout": 100,
     "max_payout": 10000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2380,7 +2523,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Bentley",
@@ -2410,7 +2555,6 @@
     },
     "min_payout": 100,
     "max_payout": 1200,
-    "safe_harbor": "full",
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2420,7 +2564,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "MoneyKit",
@@ -2446,7 +2592,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Borderless",
@@ -2478,7 +2626,8 @@
     },
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "unknown"
   },
   {
     "company": "AdsPower",
@@ -2495,7 +2644,6 @@
     },
     "min_payout": 25,
     "max_payout": 750,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2503,10 +2651,11 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "rewards": null
   },
   {
     "company": "ZCode",
@@ -2532,7 +2681,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Bloomsbury Health",
@@ -2542,15 +2693,14 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 4500,
-      "high": 2500,
-      "medium": 750,
-      "low": 225,
+      "critical": 3500,
+      "high": 1500,
+      "medium": 500,
+      "low": 175,
       "informational": 30
     },
-    "min_payout": 30,
-    "max_payout": 4500,
-    "safe_harbor": "full",
+    "min_payout": 175,
+    "max_payout": 3500,
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2585,7 +2735,6 @@
     },
     "min_payout": 50,
     "max_payout": 500,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2594,7 +2743,9 @@
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
-    "screen_reason": "dead_http_403"
+    "screen_reason": "dead_http_403",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Rabbit",
@@ -2611,7 +2762,6 @@
     },
     "min_payout": 100,
     "max_payout": 2500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2622,7 +2772,8 @@
     "safe_harbour": "full",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "rewards": null
   },
   {
     "company": "Danny Wallet",
@@ -2634,12 +2785,10 @@
     "payout_table": {
       "critical": 10000,
       "high": 5000,
-      "medium": 1000,
-      "low": 0
+      "medium": 1000
     },
-    "min_payout": 0,
+    "min_payout": 1000,
     "max_payout": 10000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2648,7 +2797,9 @@
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
-    "screen_reason": "dead_http_404"
+    "screen_reason": "dead_http_404",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Lolli",
@@ -2665,7 +2816,6 @@
     },
     "min_payout": 100,
     "max_payout": 5000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -2675,7 +2825,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "TradeCo",
@@ -2701,7 +2853,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "unknown",
+    "rewards": null
   },
   {
     "company": "Find The Breach",
@@ -2718,7 +2872,6 @@
     },
     "min_payout": 250,
     "max_payout": 5000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2727,7 +2880,9 @@
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
-    "screen_reason": "dead_http_530"
+    "screen_reason": "dead_http_530",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Deskpro",
@@ -2759,7 +2914,8 @@
     },
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "unknown"
   },
   {
     "company": "AIO Panel",
@@ -2776,7 +2932,6 @@
     },
     "min_payout": 100,
     "max_payout": 3000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -2786,7 +2941,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Zoho",
@@ -2818,7 +2975,8 @@
     },
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "unknown"
   },
   {
     "company": "PXLSec",
@@ -2830,12 +2988,10 @@
     "payout_table": {
       "critical": 3210,
       "high": 1070,
-      "medium": 321,
-      "low": 0
+      "medium": 321
     },
-    "min_payout": 0,
+    "min_payout": 321,
     "max_payout": 3210,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2845,7 +3001,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Digiteal",
@@ -2862,7 +3020,6 @@
     },
     "min_payout": 54,
     "max_payout": 2140,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2872,7 +3029,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Trezor",
@@ -2882,13 +3041,13 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 100000,
-      "high": 10000,
-      "medium": 5000,
-      "low": 2000
+      "critical": 1,
+      "high": 500,
+      "medium": 250,
+      "low": 0
     },
-    "min_payout": 2000,
-    "max_payout": 100000,
+    "min_payout": 0,
+    "max_payout": 500,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2904,7 +3063,8 @@
     },
     "screened_at": "2026-12-26",
     "kyc": "required",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "unknown"
   },
   {
     "company": "dAutomata",
@@ -2916,12 +3076,10 @@
     "payout_table": {
       "critical": 10000,
       "high": 2500,
-      "medium": 1000,
-      "low": 0
+      "medium": 1000
     },
-    "min_payout": 0,
+    "min_payout": 1000,
     "max_payout": 10000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2932,7 +3090,8 @@
     "safe_harbour": "full",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "rewards": null
   },
   {
     "company": "Kredivo",
@@ -2949,7 +3108,6 @@
     },
     "min_payout": 27,
     "max_payout": 270,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2959,7 +3117,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Metaplex",
@@ -2969,14 +3129,13 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 20000,
-      "high": 10000,
-      "medium": 3000,
-      "low": 400
+      "critical": 10,
+      "high": 3,
+      "medium": 400,
+      "low": 40
     },
-    "min_payout": 400,
-    "max_payout": 20000,
-    "safe_harbor": "partial",
+    "min_payout": 3,
+    "max_payout": 400,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -2992,7 +3151,8 @@
     },
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "partial"
   },
   {
     "company": "Energy EXCH",
@@ -3009,7 +3169,6 @@
     },
     "min_payout": 250,
     "max_payout": 10000,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3018,7 +3177,9 @@
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
-    "screen_reason": "dead_http_403"
+    "screen_reason": "dead_http_403",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Amartha",
@@ -3030,12 +3191,10 @@
     "payout_table": {
       "critical": 163,
       "high": 81,
-      "medium": 27,
-      "low": 0
+      "medium": 27
     },
-    "min_payout": 0,
+    "min_payout": 27,
     "max_payout": 163,
-    "safe_harbor": "partial",
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3045,7 +3204,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "required",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Glia",
@@ -3062,7 +3223,6 @@
     },
     "min_payout": 200,
     "max_payout": 5000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3091,11 +3251,9 @@
     "payout_table": {
       "critical": 1000,
       "medium": 1000,
-      "low": 100,
-      "informational": 0
+      "low": 100
     },
-    "min_payout": 0,
-    "safe_harbor": "full",
+    "min_payout": 100,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3106,7 +3264,9 @@
     "safe_harbour": "full",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "rewards": null,
+    "max_payout": 1000
   },
   {
     "company": "Intersect",
@@ -3116,13 +3276,12 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 10000,
-      "high": 5000,
+      "critical": 5000,
+      "high": 1000,
       "medium": 1000
     },
     "min_payout": 1000,
-    "max_payout": 10000,
-    "safe_harbor": "partial",
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3137,7 +3296,8 @@
     },
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "partial"
   },
   {
     "company": "Across Protocol",
@@ -3154,7 +3314,6 @@
     },
     "min_payout": 250,
     "max_payout": 1000000,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3170,7 +3329,8 @@
     },
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "partial"
   },
   {
     "company": "Ably",
@@ -3180,14 +3340,13 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "high": 1500,
+      "critical": 3000,
+      "high": 1000,
       "medium": 500,
-      "low": 150
+      "low": 500
     },
-    "min_payout": 150,
-    "max_payout": 5000,
-    "safe_harbor": "full",
+    "min_payout": 500,
+    "max_payout": 3000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3221,7 +3380,6 @@
     },
     "min_payout": 249,
     "max_payout": 9999,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3229,10 +3387,11 @@
     "first_seen_at": "2026-12-19",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "rewards": null
   },
   {
     "company": "NN Group",
@@ -3249,7 +3408,6 @@
     },
     "min_payout": 27,
     "max_payout": 320,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-19",
@@ -3259,7 +3417,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "official_page_paused_or_closed"
+    "screen_reason": "official_page_paused_or_closed",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "Abhieo",
@@ -3276,7 +3436,6 @@
     },
     "min_payout": 5,
     "max_payout": 541,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-19",
@@ -3286,7 +3445,9 @@
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
-    "screen_reason": "no_official_paid_evidence"
+    "screen_reason": "no_official_paid_evidence",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "ALSCO",
@@ -3294,7 +3455,6 @@
     "contact": "mailto:security@alscotoday.com",
     "program_type": "bounty",
     "status": "paused",
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-24",
@@ -3307,7 +3467,12 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-24",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "rewards": null,
+    "payout_table": null,
+    "min_payout": null,
+    "max_payout": null,
+    "currency": null
   },
   {
     "company": "Hootsuite",
@@ -3315,13 +3480,13 @@
     "contact": "mailto:hootsec@hootsuite.com",
     "program_type": "bounty",
     "status": "paused",
-    "currency": "USD",
+    "currency": "CAD",
     "payout_table": {
       "critical": 100,
-      "high": 100,
-      "medium": 75
+      "high": 75,
+      "medium": 50
     },
-    "min_payout": 75,
+    "min_payout": 50,
     "max_payout": 100,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -3339,7 +3504,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-21",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "unknown"
   },
   {
     "company": "UXCam",
@@ -3349,13 +3515,13 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 650,
-      "medium": 300,
-      "low": 150
+      "critical": 650,
+      "high": 300,
+      "medium": 150,
+      "low": 50
     },
-    "min_payout": 150,
-    "max_payout": 1000,
+    "min_payout": 50,
+    "max_payout": 650,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3373,7 +3539,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "unknown"
   },
   {
     "company": "Meta Pool",
@@ -3383,12 +3550,11 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "high": 3000,
-      "medium": 2000,
-      "low": 400
+      "high": 5000,
+      "medium": 3000,
+      "low": 2000
     },
-    "min_payout": 400,
+    "min_payout": 2000,
     "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -3406,7 +3572,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "unknown"
   },
   {
     "company": "Zoviz",
@@ -3416,14 +3583,13 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
       "high": 700,
       "medium": 350,
-      "low": 150
+      "low": 150,
+      "informational": 0
     },
     "min_payout": 150,
-    "max_payout": 1000,
-    "safe_harbor": "full",
+    "max_payout": 700,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3461,15 +3627,14 @@
     "contact": "mailto:security@kosli.com",
     "program_type": "bounty",
     "status": "paused",
-    "currency": "USD",
+    "currency": "GBP",
     "payout_table": {
-      "critical": 1278,
-      "high": 639,
-      "medium": 319,
-      "low": 0
+      "critical": 500,
+      "high": 250,
+      "low": 1000
     },
-    "min_payout": 0,
-    "max_payout": 1278,
+    "min_payout": 250,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3486,7 +3651,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "unknown"
   },
   {
     "company": "Deeper Network",
@@ -3520,7 +3686,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "unknown"
   },
   {
     "company": "Tori Finance",
@@ -3531,13 +3698,12 @@
     "currency": "USD",
     "payout_table": {
       "critical": 1000000,
-      "high": 50000,
-      "medium": 10000,
+      "high": 10000,
+      "medium": 1000,
       "low": 1000
     },
     "min_payout": 1000,
     "max_payout": 1000000,
-    "safe_harbor": "full",
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3555,7 +3721,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "full"
   },
   {
     "company": "7N7D Protocol",
@@ -3565,14 +3732,12 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "high": 1500,
-      "medium": 300,
+      "high": 5000,
+      "medium": 1500,
       "low": 50
     },
     "min_payout": 50,
     "max_payout": 5000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3589,7 +3754,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "full"
   },
   {
     "company": "Passwd",
@@ -3606,7 +3772,6 @@
     },
     "min_payout": 100,
     "max_payout": 1500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3618,7 +3783,9 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "full",
+    "rewards": null
   },
   {
     "company": "X-VPN",
@@ -3629,13 +3796,10 @@
     "currency": "USD",
     "payout_table": {
       "critical": 500,
-      "high": 200,
-      "medium": 100,
       "low": 50
     },
     "min_payout": 50,
     "max_payout": 500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3651,7 +3815,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "full"
   },
   {
     "company": "PotatoVPN",
@@ -3685,7 +3850,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "unknown"
   },
   {
     "company": "Seibert Group",
@@ -3700,7 +3866,6 @@
     },
     "min_payout": 900,
     "max_payout": 1500,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3713,7 +3878,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "rewards": null
   },
   {
     "company": "BNB Chain",
@@ -3723,14 +3889,12 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 100000,
-      "high": 20000,
-      "medium": 5000,
-      "low": 1000
+      "critical": 20000,
+      "high": 5000,
+      "low": 300
     },
-    "min_payout": 1000,
-    "max_payout": 100000,
-    "safe_harbor": "full",
+    "min_payout": 300,
+    "max_payout": 20000,
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3747,7 +3911,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "full"
   },
   {
     "company": "SendSafely",
@@ -3763,7 +3928,6 @@
     },
     "min_payout": 200,
     "max_payout": 1500,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3775,7 +3939,9 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "Synology",
@@ -3790,7 +3956,6 @@
     },
     "min_payout": 4000,
     "max_payout": 30000,
-    "safe_harbor": "partial",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3802,7 +3967,9 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "partial",
+    "rewards": null
   },
   {
     "company": "SnapDeploy",
@@ -3813,7 +3980,7 @@
     "currency": "USD",
     "payout_table": {
       "high": 25,
-      "medium": 25,
+      "medium": 10,
       "low": 5
     },
     "min_payout": 5,
@@ -3834,7 +4001,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "unknown"
   },
   {
     "company": "Porkbun",
@@ -3851,7 +4019,6 @@
     },
     "min_payout": 100,
     "max_payout": 750,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3864,7 +4031,8 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "rewards": null
   },
   {
     "company": "Betterteam",
@@ -3874,14 +4042,13 @@
     "status": "paused",
     "currency": "USD",
     "payout_table": {
-      "critical": 2000,
-      "high": 800,
-      "medium": 400,
-      "low": 150
+      "high": 2000,
+      "medium": 800,
+      "low": 400,
+      "informational": 150
     },
-    "min_payout": 150,
+    "min_payout": 400,
     "max_payout": 2000,
-    "safe_harbor": "full",
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -3899,6 +4066,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "screen_reason": "platform_program"
+    "screen_reason": "platform_program",
+    "safe_harbour": "full"
   }
 ]
