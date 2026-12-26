@@ -10,7 +10,7 @@
     "growth-history.json": "e03fd71fe2fb36d5dfaff4d8138fcdae38f8422c764ce4664a969f06fac8cf45",
     "health.json": "2e379cf280281be33b52af3965c718efa1cafe776eeb704341b688310a795c53",
     "i18n.json": "b98eb4ce78a6ef479d8e7c72a54d215f2ac26d7267a1c6876d1f34746f719f1d",
-    "manifest.json": "a81ff8f0d8dce6364c8ce5da2187bdfb5caac053fafbad351bf5a5e76e21151b",
+    "manifest.json": "fcea20866da7c8d003c30f55cc5cbee0a809cb8c8de333d930c4a936163940d6",
     "paused.json": "e431b6c02317615f9a9f695735ca15e5ac580472313ea2030f210818de5cdd8d",
     "picks.json": "0383dd7b2d6e751042f66c9f9cea4230ebc1eb65d304e8b0f4aaa77b407d8d3c",
     "programs.json": "db3557f8548c79ab2bea3d71fcdfc406d15a772e6c75a21303776880b664472b",
@@ -24,6 +24,6 @@
     "source.json": "3fbf8a2c8b0ffbfba29ab53abe295c384be119ac621967712b4fecfa6b47a910",
     "stats.json": "67c07b68f2cc27f107da14629bc1a3e37fa714d219c5e0a990b2f64a0210f805",
     "sync.json": "a46a9c2e4eb763f3288ffcc5185b912c8c9ce0c406f82b0972ce08ed1099a4e0",
-    "website.json": "48999208ecfc3e95fe006166a024b8883807ff5b5ec61346686c7110c994c4a4"
+    "website.json": "5e6ec4ab120f8bb1132888a4bd60da079100fe95fd14996c1c5f5c93ef2f2336"
   }
 }
