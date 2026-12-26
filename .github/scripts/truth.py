@@ -90,11 +90,31 @@ def min_max(table):
     return (min(eligible) if eligible else None), max(table.values())
 
 
+def positive_tiers(table):
+    if not isinstance(table, dict):
+        return {}
+    return {str(k): to_num(v) for k, v in table.items() if isinstance(v, (int, float)) and not isinstance(v, bool) and v > 0}
+
+
 def canonical_reward(p):
-    """Projection rules. Does not invent a currency or a zero tier."""
+    """Projection rules. Does not invent a currency or a zero tier.
+
+    payout_table holds the highest published figure per tier and wins when
+    present. rewards text (often the lower end of a range) only fills the
+    table when no numeric tier is stored.
+    """
     rewards = p.get("rewards")
     table = p.get("payout_table")
     notes = []
+    kept = positive_tiers(table)
+    unconfirmed = p.get("max_status") == "unconfirmed"
+    if kept or unconfirmed:
+        currency = p.get("currency") if p.get("currency") in {"USD", "EUR", "GBP", "CAD"} else None
+        out = {"rewards": rewards or None, "payout_table": kept or None, "currency": currency}
+        out["min_payout"], out["max_payout"] = min_max(kept)
+        if unconfirmed:
+            out["max_payout"] = None
+        return out, notes
     if isinstance(rewards, dict) and rewards:
         parsed = {}
         for tier, raw in rewards.items():
@@ -248,7 +268,14 @@ def reward_summary(rows):
             with_range += 1
         if isinstance(row.get("max_payout"), (int, float)) and not isinstance(row.get("max_payout"), bool):
             maximum = row["max_payout"] if maximum is None else max(maximum, row["max_payout"])
+    total = {}
+    for row in rows:
+        if row.get("max_payout") is not None:
+            key = row.get("currency") or "unknown"
+            total[key] = total.get(key, 0) + row["max_payout"]
     return {
+        "total_max_payout": sum(total.values()),
+        "total_by_currency": dict(sorted(total.items())),
         "with_table": with_table,
         "unknown": len(rows) - with_table,
         "with_range": with_range,
@@ -489,6 +516,19 @@ def source_document(facts, current):
     return doc
 
 
+def money(value, currency):
+    symbol = {"USD": "$", "EUR": "\u20ac", "GBP": "\u00a3"}.get(currency)
+    if symbol:
+        return f"{symbol}{value:,}"
+    return f"{value:,} {currency or '(currency unknown)'}"
+
+
+def reward_label(row):
+    if row.get("max_payout") is not None:
+        return money(row["max_payout"], row.get("currency"))
+    return "Discretionary" if row.get("reward_type") == "discretionary" else "Unknown"
+
+
 def render_readme(root, facts):
     counts = facts["counts"]
     safe = facts["safe_harbour"]
@@ -499,10 +539,14 @@ def render_readme(root, facts):
     hidden = counts["hidden_flagged"]
     paused = counts["paused"]
     currencies = ", ".join(f"{name} {amount}" for name, amount in rewards["by_currency"].items()) or "none published"
-    maximum = rewards["max_payout"] if rewards["max_payout"] is not None else "unknown"
+    top = max((row for row in facts["visible"] if row.get("max_payout") is not None), key=lambda row: row["max_payout"], default=None)
+    maximum = money(top["max_payout"], top.get("currency")) if top else "Unknown"
+    total = f"${rewards['total_max_payout']:,}"
+    unconfirmed = ", ".join(row["company"] for row in facts["visible"] + facts["hidden"] if row.get("max_status") == "unconfirmed") or "none"
+    mix = ", ".join(money(amount, name) for name, amount in rewards["total_by_currency"].items())
     average = facts["average_score"] if facts["average_score"] is not None else "unknown"
     fresh_rows = "\n".join(
-        f"| {index} | {row.get('company')} | {row.get('safe_harbour')} | {row.get('currency') or 'unknown'} | {row.get('max_payout') if row.get('max_payout') is not None else 'unknown'} | {row.get('url')} |"
+        f"| {index} | {row.get('company')} | {reward_label(row)} | {row.get('safe_harbour')} | {row.get('url')} |"
         for index, row in enumerate(facts["fresh"][:5], 1)
     )
     top_rows = "\n".join(
@@ -555,17 +599,23 @@ A published table is a set of tiers with amounts. Unknown means the program did 
 | Reward unknown | {rewards['unknown']} |
 | Min and max both known | {rewards['with_range']} |
 | Highest known max | {maximum} |
+| Total active | {total} |
 
 Currencies, as published, with no conversion: {currencies}.
 
-`payout_table`, `min_payout` and `max_payout` are the numeric projection of `rewards` when the published text is one amount. Informational tiers stay in the table but do not set the minimum. A non-zero table with null `rewards` means the sentence was not captured.
+Definitions, computed from active records (hidden ones included):
+
+- **Published reward table**: at least one tier above zero in `payout_table`. Every other active record counts as reward unknown.
+- **Highest known max**: largest `max_payout` among visible records.
+- **Total active**: sum of each record's `max_payout`. Records marked `max_status: unconfirmed` ({unconfirmed}) add nothing. It adds different currencies at face value ({mix}), so it is an indicator, not a dollar amount or a prize pool.
+- **Full safe harbour**: records whose `safe_harbour` is `full`.
 
 ## Fresh 5
 
 Newest visible programs by `added_at_utc`.
 
-| | Company | Safe harbour | Currency | Max | Official page |
-|---|---|---|---|---|---|
+| | Company | Max reward | Safe harbour | Official page |
+|---|---|---|---|---|
 {fresh_rows}
 
 ## How we check
@@ -640,7 +690,9 @@ Check [`data/manifest.json`](data/manifest.json) before quoting a count or a che
 | `scope` | `defined`, `not-defined`, or `unknown` |
 | `safe_harbour` | `full`, `partial`, or `unknown`. The only safe-harbour field |
 | `rewards` | Published tier text, or null when the sentence was not captured |
-| `payout_table` | Numeric tiers projected from `rewards`, or the only numeric table when text is null |
+| `payout_table` | Highest published figure per tier; filled from `rewards` when no number is stored |
+| `max_status` | `unconfirmed` when a tier amount is recorded but no maximum is confirmed; otherwise absent |
+| `reward_type` | `discretionary` when the official page says so without amounts; otherwise absent |
 | `min_payout` / `max_payout` | Lowest non-informational tier and highest tier, or null |
 | `currency` | Currency of those amounts, or null. No conversion is applied |
 | `identity_verification` | Published requirement, or `unknown` |
@@ -672,10 +724,6 @@ Found a closed program, a changed scope, or a self-hosted bounty we missed? Open
 
 Do not send vulnerability reports here.
 
-## Licence
-
-{licence}
-
 ## Support
 
 Sponsor slots are empty on purpose. A name is added only when someone actually sponsors the list. No sponsor is implied.
@@ -689,6 +737,10 @@ Sponsor slots are empty on purpose. A name is added only when someone actually s
 `.github/FUNDING.yml` points at the maintainer GitHub account (`github: itskeiko`). That is a funding link, not a filled sponsor slot.
 
 Corrections are not paid support. Use a correction issue. Vulnerability reports still go to the company.
+
+## Licence
+
+{licence}
 
 <div align="center">
 
@@ -948,9 +1000,9 @@ def self_test():
     errs = source_errors([duplicate], "data/programs.json", "active")
     if not any("data/programs.json[0].safe_harbor" in item for item in errs):
         failures.append("duplicate safe_harbor was accepted")
-    mismatch = {"company": "B", "status": "active", "safe_harbour": "unknown", "rewards": {"critical": "$100"}, "payout_table": {"critical": 250}, "min_payout": 250, "max_payout": 250, "currency": "USD"}
+    mismatch = {"company": "B", "status": "active", "safe_harbour": "unknown", "rewards": {"critical": "$100"}, "payout_table": {"critical": 250}, "min_payout": 100, "max_payout": 100, "currency": "USD"}
     errs = source_errors([mismatch], "data/programs.json", "active")
-    if not any("data/programs.json[0].payout_table" in item and "canonical" in item for item in errs):
+    if not any("data/programs.json[0].max_payout" in item and "canonical" in item for item in errs):
         failures.append(f"reward mismatch was accepted: {errs}")
     zeros = {"company": "C", "status": "active", "safe_harbour": "unknown", "rewards": None, "payout_table": {"critical": 0, "low": 0}, "min_payout": 0, "max_payout": 0, "currency": None}
     errs = source_errors([zeros], "data/programs.json", "active")

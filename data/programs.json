@@ -23,13 +23,12 @@
     "active_until": "2027-02-24",
     "valid_until": "2027-12-24",
     "min_payout": 100,
-    "max_payout": 500,
+    "max_payout": 1000,
     "currency": "USD",
     "payout_table": {
-      "critical": 500,
+      "critical": 1000,
       "high": 250,
-      "medium": 100,
-      "low": 100
+      "medium": 100
     },
     "notes": "Audited 2026-12-26: official tiers are $100 medium, $250 high, $1000 critical.",
     "safe_harbour": "unknown"
@@ -56,7 +55,8 @@
     "notes": "Audited 2026-12-26: discretionary cash rewards, amounts undisclosed on the official policy page.",
     "safe_harbour": "unknown",
     "rewards": null,
-    "currency": null
+    "currency": null,
+    "reward_type": "discretionary"
   },
   {
     "company": "Idena",
@@ -81,7 +81,8 @@
     "notes": "Audited 2026-12-26: rewards are discretionary in IDNA, amounts undisclosed; report to info@idena.io.",
     "safe_harbour": "unknown",
     "rewards": null,
-    "currency": null
+    "currency": null,
+    "reward_type": "discretionary"
   },
   {
     "company": "Etherscan",
@@ -321,14 +322,12 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-24",
-    "safe_harbour": "full",
-    "payout_table": {
-      "critical": 20000,
-      "low": 20000
-    },
+    "safe_harbour": "unknown",
+    "payout_table": null,
     "currency": "USD",
-    "min_payout": 20000,
-    "max_payout": 20000
+    "min_payout": null,
+    "max_payout": null,
+    "max_status": "unconfirmed"
   },
   {
     "company": "Spreaker",
@@ -388,9 +387,10 @@
     "payout_table": {
       "critical": 1000,
       "high": 500,
-      "medium": 250
+      "medium": 250,
+      "low": 100
     },
-    "min_payout": 250,
+    "min_payout": 100,
     "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -452,13 +452,13 @@
     "status": "active",
     "currency": "EUR",
     "payout_table": {
-      "critical": 500,
-      "high": 200,
-      "medium": 100,
-      "low": 50
+      "critical": 535,
+      "high": 214,
+      "medium": 107,
+      "low": 54
     },
-    "min_payout": 50,
-    "max_payout": 500,
+    "min_payout": 54,
+    "max_payout": 535,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -466,7 +466,7 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "rewards": {
       "critical": "€500",
       "high": "€200",
@@ -550,13 +550,13 @@
     "status": "active",
     "currency": "EUR",
     "payout_table": {
-      "critical": 50,
-      "high": 50,
-      "medium": 50,
-      "low": 50
+      "critical": 1071,
+      "high": 375,
+      "medium": 107,
+      "low": 54
     },
-    "min_payout": 50,
-    "max_payout": 50,
+    "min_payout": 54,
+    "max_payout": 1071,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -584,12 +584,13 @@
     "status": "active",
     "currency": "EUR",
     "payout_table": {
-      "high": 150,
-      "medium": 75,
-      "low": 30
+      "critical": 161,
+      "high": 80,
+      "medium": 32,
+      "low": 11
     },
-    "min_payout": 30,
-    "max_payout": 150,
+    "min_payout": 11,
+    "max_payout": 161,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -616,13 +617,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1500,
-      "high": 500,
-      "medium": 100,
-      "low": 35
+      "critical": 3500,
+      "high": 1500,
+      "medium": 500,
+      "low": 100
     },
-    "min_payout": 35,
-    "max_payout": 1500,
+    "min_payout": 100,
+    "max_payout": 3500,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -650,12 +651,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 30000,
-      "medium": 10000,
-      "low": 3000
+      "critical": 3020,
+      "high": 906,
+      "medium": 302,
+      "low": 91
     },
-    "min_payout": 3000,
-    "max_payout": 30000,
+    "min_payout": 91,
+    "max_payout": 3020,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -672,7 +674,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Zepp Health",
@@ -682,12 +684,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 150,
-      "high": 100,
-      "medium": 20
+      "critical": 300,
+      "high": 150,
+      "medium": 100
     },
-    "min_payout": 20,
-    "max_payout": 150,
+    "min_payout": 100,
+    "max_payout": 300,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -714,11 +716,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "medium": 500,
-      "low": 250
+      "critical": 10000,
+      "high": 500,
+      "medium": 250,
+      "low": 75
     },
-    "min_payout": 250,
-    "max_payout": 500,
+    "min_payout": 75,
+    "max_payout": 10000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -734,7 +738,7 @@
     "kyc": "required",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Virginia Tech",
@@ -766,7 +770,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Distributed Systems",
@@ -795,7 +799,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "rewards": null
   },
   {
@@ -806,13 +810,13 @@
     "status": "active",
     "currency": "EUR",
     "payout_table": {
-      "critical": 200,
-      "high": 50,
-      "medium": 10,
-      "low": 1000
+      "critical": 803,
+      "high": 213,
+      "medium": 107,
+      "low": 54
     },
-    "min_payout": 10,
-    "max_payout": 1000,
+    "min_payout": 54,
+    "max_payout": 803,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -862,7 +866,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Gofrugal",
@@ -970,7 +974,7 @@
     "kyc": "required",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "CreateSolana",
@@ -980,13 +984,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 500,
-      "medium": 100,
-      "low": 50
+      "critical": 10000,
+      "high": 5000,
+      "medium": 1000,
+      "low": 500
     },
-    "min_payout": 50,
-    "max_payout": 1000,
+    "min_payout": 500,
+    "max_payout": 10000,
     "identity_verification": "not-required",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1004,7 +1008,7 @@
     "kyc": "required",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Gaokey",
@@ -1014,12 +1018,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 1000,
-      "medium": 250,
-      "low": 50
+      "critical": 20000,
+      "high": 5000,
+      "medium": 1000,
+      "low": 250
     },
-    "min_payout": 50,
-    "max_payout": 1000,
+    "min_payout": 250,
+    "max_payout": 20000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1047,8 +1052,9 @@
     "currency": "USD",
     "payout_table": {
       "critical": 150,
-      "high": 100,
-      "medium": 50
+      "high": 150,
+      "medium": 100,
+      "low": 50
     },
     "min_payout": 50,
     "max_payout": 150,
@@ -1068,7 +1074,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Flux",
@@ -1107,13 +1113,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 2500,
-      "high": 1000,
-      "medium": 500,
-      "low": 100
+      "critical": 10000,
+      "high": 2500,
+      "medium": 1000,
+      "low": 500
     },
-    "min_payout": 100,
-    "max_payout": 2500,
+    "min_payout": 500,
+    "max_payout": 10000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1141,13 +1147,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 2500,
-      "high": 1000,
-      "medium": 250,
-      "low": 100
+      "critical": 5000,
+      "high": 2500,
+      "medium": 1000,
+      "low": 250
     },
-    "min_payout": 100,
-    "max_payout": 2500,
+    "min_payout": 250,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1165,7 +1171,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Dialhard",
@@ -1175,13 +1181,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 50,
+      "critical": 1000,
       "high": 250,
       "medium": 100,
-      "low": 10
+      "low": 50
     },
-    "min_payout": 10,
-    "max_payout": 250,
+    "min_payout": 50,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1209,13 +1215,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 500,
-      "medium": 50,
-      "low": 50
+      "critical": 5000,
+      "high": 1000,
+      "medium": 250
     },
-    "min_payout": 50,
-    "max_payout": 1000,
+    "min_payout": 250,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1224,7 +1229,7 @@
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
     "screened_at": "2026-12-26",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "rewards": {
       "critical": "$1,000 USD",
       "high": "$500 USD",
@@ -1243,13 +1248,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 1000,
-      "medium": 1000,
-      "low": 1000
+      "critical": 10000,
+      "high": 2500,
+      "medium": 500,
+      "low": 100
     },
-    "min_payout": 1000,
-    "max_payout": 1000,
+    "min_payout": 100,
+    "max_payout": 10000,
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -1335,12 +1340,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
+      "critical": 5000,
       "high": 2000,
-      "medium": 500,
-      "low": 150
+      "medium": 500
     },
-    "min_payout": 150,
-    "max_payout": 2000,
+    "min_payout": 500,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1357,7 +1362,7 @@
     "kyc": "required",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "PANOPTIQ",
@@ -1384,7 +1389,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "rewards": null
   },
   {
@@ -1424,13 +1429,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 500,
-      "high": 150,
-      "medium": 50,
-      "low": 25
+      "critical": 250,
+      "high": 75,
+      "medium": 25,
+      "low": 10
     },
-    "min_payout": 25,
-    "max_payout": 500,
+    "min_payout": 10,
+    "max_payout": 250,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1487,7 +1492,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "rewards": null
   },
   {
@@ -1530,12 +1535,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
+      "critical": 1000,
       "high": 500,
       "medium": 250,
       "low": 100
     },
     "min_payout": 100,
-    "max_payout": 500,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -1562,13 +1568,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 500,
-      "high": 250,
-      "medium": 100,
+      "critical": 1000,
+      "high": 500,
+      "medium": 250,
       "low": 100
     },
     "min_payout": 100,
-    "max_payout": 500,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1631,8 +1637,8 @@
     "currency": "USD",
     "payout_table": {
       "critical": 1000,
-      "high": 1000,
-      "medium": 300,
+      "high": 300,
+      "medium": 80,
       "low": 30
     },
     "min_payout": 30,
@@ -1664,13 +1670,13 @@
     "status": "active",
     "currency": "GBP",
     "payout_table": {
-      "critical": 1000,
-      "high": 150,
-      "medium": 50,
-      "low": 10
+      "critical": 12777,
+      "high": 1278,
+      "medium": 192,
+      "low": 64
     },
-    "min_payout": 10,
-    "max_payout": 1000,
+    "min_payout": 64,
+    "max_payout": 12777,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1732,13 +1738,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 2000,
-      "high": 1000,
-      "medium": 200,
-      "low": 100
+      "critical": 1292,
+      "high": 646,
+      "medium": 129,
+      "low": 65
     },
-    "min_payout": 100,
-    "max_payout": 2000,
+    "min_payout": 65,
+    "max_payout": 1292,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1794,13 +1800,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 2500,
-      "high": 1000,
-      "medium": 250,
-      "low": 100
+      "critical": 5000,
+      "high": 2500,
+      "medium": 1000,
+      "low": 250
     },
-    "min_payout": 100,
-    "max_payout": 2500,
+    "min_payout": 250,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -1852,7 +1858,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Vulcan Technologies",
@@ -1876,7 +1882,7 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
     "active_until": "2027-02-24",
@@ -1925,9 +1931,9 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 1500,
-      "medium": 500,
-      "low": 150
+      "critical": 1500,
+      "high": 500,
+      "medium": 150
     },
     "min_payout": 150,
     "max_payout": 1500,
@@ -1960,9 +1966,9 @@
       "critical": 1500,
       "high": 600,
       "medium": 200,
-      "low": 200
+      "low": 50
     },
-    "min_payout": 200,
+    "min_payout": 50,
     "max_payout": 1500,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -2005,7 +2011,7 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
     "active_until": "2027-02-24",
@@ -2054,13 +2060,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 10000,
-      "high": 5000,
-      "medium": 1000,
-      "low": 100
+      "critical": 50000,
+      "high": 10000,
+      "medium": 5000,
+      "low": 1000
     },
-    "min_payout": 100,
-    "max_payout": 10000,
+    "min_payout": 1000,
+    "max_payout": 50000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2100,7 +2106,7 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "rewards": {
       "critical": "$500 USD",
       "high": "$250 USD"
@@ -2118,12 +2124,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 0,
-      "high": 2500,
+      "critical": 2500,
+      "high": 1000,
       "medium": 250,
       "low": 50
     },
-    "min_payout": 0,
+    "min_payout": 50,
     "max_payout": 2500,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -2211,9 +2217,9 @@
     "currency": "USD",
     "payout_table": {
       "critical": 20000,
-      "high": 20000
+      "high": 3000
     },
-    "min_payout": 20000,
+    "min_payout": 3000,
     "max_payout": 20000,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -2230,7 +2236,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Aurasell",
@@ -2274,11 +2280,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 5000,
-      "medium": 2000,
-      "low": 750
+      "critical": 5000,
+      "high": 2000,
+      "medium": 749,
+      "low": 250
     },
-    "min_payout": 750,
+    "min_payout": 250,
     "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -2308,6 +2315,7 @@
     "payout_table": {
       "critical": 2000,
       "high": 1000,
+      "medium": 200,
       "low": 100
     },
     "min_payout": 100,
@@ -2406,12 +2414,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 5000,
+      "critical": 15000,
+      "high": 4997,
       "medium": 2500,
       "low": 500
     },
     "min_payout": 500,
-    "max_payout": 5000,
+    "max_payout": 15000,
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2438,13 +2447,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 4000,
-      "high": 1000,
-      "medium": 200,
+      "critical": 15000,
+      "high": 4000,
+      "medium": 1000,
       "low": 200
     },
     "min_payout": 200,
-    "max_payout": 4000,
+    "max_payout": 15000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2462,7 +2471,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "W Services",
@@ -2472,11 +2481,11 @@
     "status": "active",
     "currency": "EUR",
     "payout_table": {
-      "critical": 500,
-      "high": 250
+      "critical": 533,
+      "high": 267
     },
-    "min_payout": 250,
-    "max_payout": 500,
+    "min_payout": 267,
+    "max_payout": 533,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2536,13 +2545,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 500,
-      "medium": 100,
-      "low": 100
+      "critical": 2000,
+      "high": 1000,
+      "medium": 500,
+      "low": 200
     },
-    "min_payout": 100,
-    "max_payout": 1000,
+    "min_payout": 200,
+    "max_payout": 2000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2599,12 +2608,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
+      "critical": 5000,
       "high": 2000,
       "medium": 750,
       "low": 200
     },
     "min_payout": 200,
-    "max_payout": 2000,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2634,8 +2644,7 @@
       "critical": 1000,
       "high": 500,
       "medium": 150,
-      "low": 50,
-      "informational": 50
+      "low": 50
     },
     "min_payout": 50,
     "max_payout": 1000,
@@ -2667,11 +2676,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 0,
-      "high": 2000,
-      "low": 500
+      "critical": 2000,
+      "high": 1000,
+      "medium": 500,
+      "low": 200
     },
-    "min_payout": 0,
+    "min_payout": 200,
     "max_payout": 2000,
     "identity_verification": "unknown",
     "scope": "not-defined",
@@ -2699,13 +2709,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 500,
-      "high": 250,
-      "medium": 100,
-      "low": 50
+      "critical": 1000,
+      "high": 500,
+      "medium": 250,
+      "low": 100
     },
-    "min_payout": 50,
-    "max_payout": 500,
+    "min_payout": 100,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -2761,13 +2771,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 501,
-      "high": 251,
-      "medium": 51,
-      "low": 5
+      "critical": 1000,
+      "high": 500,
+      "medium": 250,
+      "low": 50
     },
-    "min_payout": 5,
-    "max_payout": 501,
+    "min_payout": 50,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -2795,13 +2805,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
+      "critical": 5000,
       "high": 2000,
       "medium": 1000,
-      "low": 500,
-      "informational": 100
+      "low": 500
     },
     "min_payout": 500,
-    "max_payout": 2000,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2829,13 +2839,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 750,
-      "high": 250,
-      "medium": 100,
-      "low": 50
+      "critical": 2000,
+      "high": 750,
+      "medium": 250,
+      "low": 100
     },
-    "min_payout": 50,
-    "max_payout": 750,
+    "min_payout": 100,
+    "max_payout": 2000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -2932,8 +2942,8 @@
     "currency": "USD",
     "payout_table": {
       "critical": 2500,
-      "high": 1000,
-      "medium": 250,
+      "high": 2500,
+      "medium": 1000,
       "low": 250
     },
     "min_payout": 250,
@@ -3099,9 +3109,9 @@
       "critical": 5000,
       "high": 1000,
       "medium": 250,
-      "low": 50
+      "low": 100
     },
-    "min_payout": 50,
+    "min_payout": 100,
     "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "not-defined",
@@ -3130,13 +3140,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 50,
-      "high": 10,
-      "medium": 1,
-      "low": 100
+      "critical": 250000,
+      "high": 50000,
+      "medium": 10000,
+      "low": 1000
     },
-    "min_payout": 1,
-    "max_payout": 100,
+    "min_payout": 1000,
+    "max_payout": 250000,
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -3164,7 +3174,8 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 50000,
+      "critical": 50000,
+      "high": 25000,
       "medium": 10000,
       "low": 2000
     },
@@ -3186,7 +3197,7 @@
     "kyc": "required",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "VPN.com",
@@ -3225,7 +3236,7 @@
     "currency": "USD",
     "payout_table": {
       "critical": 1500,
-      "high": 500,
+      "high": 750,
       "medium": 250,
       "low": 100
     },
@@ -3269,13 +3280,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 2500,
-      "high": 1000,
-      "medium": 250,
-      "low": 120
+      "critical": 5000,
+      "high": 2500,
+      "medium": 1000,
+      "low": 100
     },
-    "min_payout": 120,
-    "max_payout": 2500,
+    "min_payout": 100,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -3378,7 +3389,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "rewards": null
   },
   {
@@ -3453,9 +3464,9 @@
     "payout_table": {
       "critical": 100,
       "high": 50,
-      "medium": 0
+      "medium": 20
     },
-    "min_payout": 0,
+    "min_payout": 20,
     "max_payout": 100,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -3473,7 +3484,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "GroveX",
@@ -3484,11 +3495,11 @@
     "currency": "USD",
     "payout_table": {
       "critical": 5000,
-      "high": 1000,
-      "medium": 250,
-      "low": 50
+      "high": 3000,
+      "medium": 1000,
+      "low": 250
     },
-    "min_payout": 50,
+    "min_payout": 250,
     "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -3517,12 +3528,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 900,
-      "high": 300,
-      "medium": 100
+      "critical": 2500,
+      "high": 900,
+      "medium": 300
     },
-    "min_payout": 100,
-    "max_payout": 900,
+    "min_payout": 300,
+    "max_payout": 2500,
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3578,12 +3589,11 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "medium": 1000,
-      "low": 250
+      "critical": 100000,
+      "high": 25000
     },
-    "min_payout": 250,
-    "max_payout": 5000,
+    "min_payout": 25000,
+    "max_payout": 100000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3610,11 +3620,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 3000,
-      "medium": 1000,
-      "low": 500
+      "critical": 3000,
+      "high": 1000,
+      "medium": 500,
+      "low": 100
     },
-    "min_payout": 500,
+    "min_payout": 100,
     "max_payout": 3000,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -3670,13 +3681,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 300,
-      "high": 100,
-      "medium": 50,
-      "low": 10
+      "critical": 1000,
+      "high": 300,
+      "medium": 100,
+      "low": 50
     },
-    "min_payout": 10,
-    "max_payout": 300,
+    "min_payout": 50,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3704,12 +3715,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 3500,
-      "medium": 1500,
-      "low": 50,
-      "informational": 150
+      "critical": 3500,
+      "high": 1500,
+      "medium": 500,
+      "low": 150
     },
-    "min_payout": 50,
+    "min_payout": 150,
     "max_payout": 3500,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -3718,7 +3729,7 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "rewards": {
       "high": "$3,500",
       "medium": "$1,500",
@@ -3752,7 +3763,7 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "screened_at": "2026-12-26",
     "kyc": "unknown",
     "active_until": "2027-02-24",
@@ -3796,13 +3807,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 500,
-      "medium": 200,
+      "critical": 3000,
+      "high": 1000,
+      "medium": 500,
       "low": 200
     },
     "min_payout": 200,
-    "max_payout": 1000,
+    "max_payout": 3000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3830,13 +3841,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 2500,
-      "high": 1000,
-      "medium": 300,
-      "low": 100
+      "critical": 10000,
+      "high": 2500,
+      "medium": 1000,
+      "low": 300
     },
-    "min_payout": 100,
-    "max_payout": 2500,
+    "min_payout": 300,
+    "max_payout": 10000,
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -3854,7 +3865,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Gladia",
@@ -3911,7 +3922,7 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "rewards": {
       "critical": "1,000 USD",
       "high": "400 USD",
@@ -3930,13 +3941,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 2000,
-      "high": 500,
-      "medium": 25,
-      "low": 10
+      "critical": 5000,
+      "high": 2000,
+      "medium": 100,
+      "low": 25
     },
-    "min_payout": 10,
-    "max_payout": 2000,
+    "min_payout": 25,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3964,13 +3975,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "high": 1000,
-      "medium": 100,
-      "low": 100
+      "critical": 10000,
+      "high": 5000,
+      "medium": 1000
     },
-    "min_payout": 100,
-    "max_payout": 5000,
+    "min_payout": 1000,
+    "max_payout": 10000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -3978,7 +3988,7 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "rewards": {
       "critical": "$5,000",
       "high": "$1,000",
@@ -4027,13 +4037,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "high": 1500,
-      "medium": 300,
-      "low": 50
+      "critical": 50000,
+      "high": 5000,
+      "medium": 1500,
+      "low": 300
     },
-    "min_payout": 50,
-    "max_payout": 5000,
+    "min_payout": 300,
+    "max_payout": 50000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4101,13 +4111,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "high": 1500,
-      "medium": 300,
-      "low": 50
+      "critical": 25000,
+      "high": 5000,
+      "medium": 1500,
+      "low": 300
     },
-    "min_payout": 50,
-    "max_payout": 5000,
+    "min_payout": 300,
+    "max_payout": 25000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4135,12 +4145,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 5000,
-      "medium": 1000,
-      "low": 500
+      "critical": 5000,
+      "high": 1000,
+      "medium": 500,
+      "low": 100
     },
-    "min_payout": 500,
+    "min_payout": 100,
     "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "not-defined",
@@ -4169,12 +4179,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 500,
-      "high": 150,
-      "medium": 50
+      "critical": 1000,
+      "high": 500,
+      "medium": 150
     },
-    "min_payout": 50,
-    "max_payout": 500,
+    "min_payout": 150,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4191,7 +4201,7 @@
     "kyc": "required",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "CAKE.com",
@@ -4202,11 +4212,11 @@
     "currency": "USD",
     "payout_table": {
       "critical": 2500,
-      "high": 2500,
-      "medium": 2500,
-      "low": 2500
+      "high": 1000,
+      "medium": 500,
+      "low": 100
     },
-    "min_payout": 2500,
+    "min_payout": 100,
     "max_payout": 2500,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -4235,12 +4245,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 80,
-      "high": 30,
-      "medium": 10
+      "critical": 500,
+      "high": 200,
+      "medium": 80,
+      "low": 30
     },
-    "min_payout": 10,
-    "max_payout": 80,
+    "min_payout": 30,
+    "max_payout": 500,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4335,13 +4346,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 15,
-      "high": 2,
-      "medium": 500,
+      "critical": 50000,
+      "high": 15000,
+      "medium": 2000,
       "low": 500
     },
-    "min_payout": 2,
-    "max_payout": 500,
+    "min_payout": 500,
+    "max_payout": 50000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4369,10 +4380,10 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 200,
-      "high": 100,
-      "medium": 50,
-      "low": 300
+      "critical": 300,
+      "high": 200,
+      "medium": 100,
+      "low": 50
     },
     "min_payout": 50,
     "max_payout": 300,
@@ -4403,13 +4414,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 500,
-      "high": 150,
-      "medium": 50,
-      "low": 10
+      "critical": 1500,
+      "high": 500,
+      "medium": 150,
+      "low": 50
     },
-    "min_payout": 10,
-    "max_payout": 500,
+    "min_payout": 50,
+    "max_payout": 1500,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4437,9 +4448,9 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 1000,
-      "medium": 150,
-      "low": 150
+      "critical": 1000,
+      "high": 500,
+      "medium": 150
     },
     "min_payout": 150,
     "max_payout": 1000,
@@ -4469,13 +4480,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 500,
-      "high": 150,
-      "medium": 50,
-      "low": 10
+      "critical": 5000,
+      "high": 500,
+      "medium": 150,
+      "low": 50
     },
-    "min_payout": 10,
-    "max_payout": 500,
+    "min_payout": 50,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4532,13 +4543,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 0,
-      "high": 71,
-      "medium": 31,
-      "low": 16
+      "critical": 200,
+      "high": 70,
+      "medium": 30,
+      "low": 15
     },
-    "min_payout": 0,
-    "max_payout": 71,
+    "min_payout": 15,
+    "max_payout": 200,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4566,13 +4577,13 @@
     "status": "active",
     "currency": "EUR",
     "payout_table": {
-      "critical": 400,
-      "high": 150,
-      "medium": 30,
-      "low": 5
+      "critical": 1067,
+      "high": 747,
+      "medium": 533,
+      "low": 11
     },
-    "min_payout": 5,
-    "max_payout": 400,
+    "min_payout": 11,
+    "max_payout": 1067,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4600,12 +4611,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 4000,
-      "high": 1000,
-      "medium": 200
+      "critical": 15000,
+      "high": 4000,
+      "medium": 1000,
+      "low": 200
     },
     "min_payout": 200,
-    "max_payout": 4000,
+    "max_payout": 15000,
     "identity_verification": "unknown",
     "scope": "not-defined",
     "added_at": "2026-12-20",
@@ -4622,7 +4634,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Asterix",
@@ -4632,13 +4644,13 @@
     "status": "active",
     "currency": "EUR",
     "payout_table": {
-      "critical": 20000,
-      "high": 5000,
-      "medium": 1000,
-      "low": 250
+      "critical": 53500,
+      "high": 21400,
+      "medium": 5350,
+      "low": 1070
     },
-    "min_payout": 250,
-    "max_payout": 20000,
+    "min_payout": 1070,
+    "max_payout": 53500,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4690,7 +4702,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "SKEL.GG",
@@ -4700,13 +4712,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 500,
-      "medium": 100,
-      "low": 25
+      "critical": 5000,
+      "high": 1000,
+      "medium": 500,
+      "low": 100
     },
-    "min_payout": 25,
-    "max_payout": 1000,
+    "min_payout": 100,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4734,13 +4746,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 10000,
-      "high": 2500,
-      "medium": 500,
-      "low": 100
+      "critical": 100000,
+      "high": 10000,
+      "medium": 2500,
+      "low": 500
     },
-    "min_payout": 100,
-    "max_payout": 10000,
+    "min_payout": 500,
+    "max_payout": 100000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4748,7 +4760,7 @@
     "first_seen_at": "2026-12-20",
     "last_checked": "2026-12-26",
     "source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
-    "safe_harbour": "unknown",
+    "safe_harbour": "full",
     "rewards": {
       "critical": "$10,000",
       "high": "$2,500",
@@ -4792,7 +4804,7 @@
     "kyc": "required",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Ethereum Foundation",
@@ -4858,7 +4870,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "HTX",
@@ -4868,13 +4880,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "high": 1500,
-      "medium": 100,
-      "low": 100
+      "critical": 10000,
+      "high": 5000,
+      "medium": 1500,
+      "low": 500
     },
-    "min_payout": 100,
-    "max_payout": 5000,
+    "min_payout": 500,
+    "max_payout": 10000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4902,13 +4914,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 10000,
-      "high": 1500,
-      "medium": 350,
+      "critical": 20000,
+      "high": 5000,
+      "medium": 500,
       "low": 150
     },
     "min_payout": 150,
-    "max_payout": 10000,
+    "max_payout": 20000,
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -4984,7 +4996,7 @@
     "kyc": "required",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-20",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "rewards": null
   },
   {
@@ -4995,13 +5007,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
+      "critical": 2000,
       "high": 800,
       "medium": 500,
       "low": 100
     },
     "min_payout": 100,
-    "max_payout": 1000,
+    "max_payout": 2000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -5029,7 +5041,8 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 1000,
+      "critical": 1000,
+      "high": 500,
       "medium": 250,
       "low": 100
     },
@@ -5061,13 +5074,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 300,
+      "critical": 1000,
       "high": 75,
       "medium": 50,
       "low": 25
     },
     "min_payout": 25,
-    "max_payout": 300,
+    "max_payout": 1000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -5095,11 +5108,11 @@
     "status": "active",
     "currency": "EUR",
     "payout_table": {
-      "critical": 300,
-      "high": 250
+      "critical": 321,
+      "very_high": 268
     },
-    "min_payout": 250,
-    "max_payout": 300,
+    "min_payout": 268,
+    "max_payout": 321,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-20",
@@ -5143,7 +5156,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "rewards": null
   },
   {
@@ -5183,12 +5196,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "high": 1000,
-      "medium": 250
+      "critical": 7000,
+      "high": 3000,
+      "medium": 500
     },
-    "min_payout": 250,
-    "max_payout": 5000,
+    "min_payout": 500,
+    "max_payout": 7000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5215,13 +5228,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1500,
-      "high": 500,
-      "medium": 150,
-      "low": 50
+      "critical": 5000,
+      "high": 1500,
+      "medium": 500,
+      "low": 150
     },
-    "min_payout": 50,
-    "max_payout": 1500,
+    "min_payout": 150,
+    "max_payout": 5000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5249,13 +5262,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 500,
-      "medium": 100,
-      "low": 20
+      "critical": 2000,
+      "high": 1000,
+      "medium": 500,
+      "low": 100
     },
-    "min_payout": 20,
-    "max_payout": 1000,
+    "min_payout": 100,
+    "max_payout": 2000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5283,13 +5296,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 500,
-      "high": 300,
-      "medium": 100,
-      "low": 50
+      "critical": 1000,
+      "high": 500,
+      "medium": 300,
+      "low": 100
     },
-    "min_payout": 50,
-    "max_payout": 500,
+    "min_payout": 100,
+    "max_payout": 1000,
     "identity_verification": "required",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5365,7 +5378,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "safe_harbour": "full",
+    "safe_harbour": "unknown",
     "rewards": null
   },
   {
@@ -5376,13 +5389,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 600,
-      "high": 600,
-      "medium": 600,
-      "low": 600
+      "critical": 1200,
+      "high": 200,
+      "medium": 100,
+      "low": 50
     },
-    "min_payout": 600,
-    "max_payout": 600,
+    "min_payout": 50,
+    "max_payout": 1200,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5441,12 +5454,12 @@
     "currency": "USD",
     "payout_table": {
       "critical": 500,
-      "high": 200,
-      "medium": 100,
-      "low": 25,
-      "informational": 0
+      "high": 300,
+      "medium": 200,
+      "low": 50,
+      "informational": 25
     },
-    "min_payout": 25,
+    "min_payout": 50,
     "max_payout": 500,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -5476,13 +5489,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 100000,
-      "high": 20000,
-      "medium": 2500,
-      "low": 500
+      "critical": 1500000,
+      "high": 50000,
+      "medium": 5000,
+      "low": 1000
     },
-    "min_payout": 500,
-    "max_payout": 100000,
+    "min_payout": 1000,
+    "max_payout": 1500000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5500,7 +5513,7 @@
     "kyc": "unknown",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "ClickTime",
@@ -5510,7 +5523,6 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 100,
       "high": 100,
       "medium": 25,
       "low": 25
@@ -5534,7 +5546,8 @@
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
     "safe_harbour": "unknown",
-    "max_payout": 100
+    "max_payout": null,
+    "max_status": "unconfirmed"
   },
   {
     "company": "TapsIM",
@@ -5544,13 +5557,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 25000,
+      "critical": 50000,
       "high": 25000,
-      "medium": 25000,
-      "low": 25000
+      "medium": 5000,
+      "low": 1000
     },
-    "min_payout": 25000,
-    "max_payout": 25000,
+    "min_payout": 1000,
+    "max_payout": 50000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5610,13 +5623,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 1000,
-      "high": 500,
-      "medium": 250,
+      "critical": 2000,
+      "high": 1000,
+      "medium": 500,
       "low": 250
     },
     "min_payout": 250,
-    "max_payout": 1000,
+    "max_payout": 2000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5644,13 +5657,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 2000,
-      "high": 1000,
-      "medium": 300,
-      "low": 50
+      "critical": 3230,
+      "high": 1292,
+      "medium": 646,
+      "low": 194
     },
-    "min_payout": 50,
-    "max_payout": 2000,
+    "min_payout": 194,
+    "max_payout": 3230,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5678,13 +5691,13 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "critical": 5000,
-      "high": 1000,
-      "medium": 500,
-      "low": 200
+      "critical": 20000,
+      "high": 5000,
+      "medium": 1000,
+      "low": 500
     },
-    "min_payout": 200,
-    "max_payout": 5000,
+    "min_payout": 500,
+    "max_payout": 20000,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5712,13 +5725,13 @@
     "status": "active",
     "currency": "EUR",
     "payout_table": {
-      "critical": 2000,
-      "high": 500,
-      "medium": 200,
-      "low": 50
+      "critical": 2133,
+      "high": 533,
+      "medium": 213,
+      "low": 53
     },
-    "min_payout": 50,
-    "max_payout": 2000,
+    "min_payout": 53,
+    "max_payout": 2133,
     "identity_verification": "unknown",
     "scope": "defined",
     "added_at": "2026-12-19",
@@ -5748,9 +5761,10 @@
     "payout_table": {
       "critical": 200000,
       "high": 25000,
-      "medium": 3000
+      "medium": 3000,
+      "low": 50
     },
-    "min_payout": 3000,
+    "min_payout": 50,
     "max_payout": 200000,
     "identity_verification": "required",
     "scope": "defined",
@@ -5768,7 +5782,7 @@
     "kyc": "required",
     "active_until": "2027-02-24",
     "valid_until": "2027-12-19",
-    "safe_harbour": "full"
+    "safe_harbour": "unknown"
   },
   {
     "company": "Wallbox",
@@ -5778,11 +5792,12 @@
     "status": "active",
     "currency": "USD",
     "payout_table": {
-      "high": 500,
-      "medium": 300,
-      "low": 100
+      "critical": 500,
+      "high": 300,
+      "medium": 100,
+      "low": 50
     },
-    "min_payout": 100,
+    "min_payout": 50,
     "max_payout": 500,
     "identity_verification": "unknown",
     "scope": "defined",

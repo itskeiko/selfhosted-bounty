@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-26T20:36:53Z",
-  "programs_sha256": "7562b0745f1b3b1492eba9474f152d076f81087880a9dae8193ac9bc74fbe357",
-  "paused_sha256": "4445990d67a99859b50dcf46f68875e73b5b95aa034cce26b5a654aac5fa7b4f",
+  "generated_at_utc": "2026-12-26T21:12:56Z",
+  "programs_sha256": "db3557f8548c79ab2bea3d71fcdfc406d15a772e6c75a21303776880b664472b",
+  "paused_sha256": "e431b6c02317615f9a9f695735ca15e5ac580472313ea2030f210818de5cdd8d",
   "counts": {
     "active": 181,
     "visible_active": 177,
@@ -10,27 +10,33 @@
     "total": 333
   },
   "safe_harbour": {
-    "full": 100,
+    "full": 80,
     "partial": 19,
-    "unknown": 62
+    "unknown": 82
   },
   "rewards": {
-    "with_table": 169,
-    "unknown": 12,
-    "with_range": 169,
-    "max_payout": 1000000,
+    "total_max_payout": 6393521,
+    "total_by_currency": {
+      "EUR": 60124,
+      "GBP": 12777,
+      "USD": 6320620
+    },
+    "with_table": 168,
+    "unknown": 13,
+    "with_range": 167,
+    "max_payout": 1500000,
     "by_currency": {
-      "USD": 159,
+      "USD": 158,
       "EUR": 9,
       "GBP": 1
     }
   },
-  "average_score": 84.04,
+  "average_score": 81.66,
   "active": 181,
   "visible_active": 177,
   "hidden_flagged": 4,
   "paused": 152,
   "total": 333,
-  "full_safe_harbor": 100,
+  "full_safe_harbor": 80,
   "paused_file": "data/paused.json"
 }

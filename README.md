@@ -9,29 +9,29 @@
 
 [![Active programs](https://img.shields.io/badge/active%20programs-181-3f5f5b)](data/manifest.json)
 [![Visible active programs](https://img.shields.io/badge/visible%20active%20programs-177-6f8a77?style=flat-square)](data/scam-flags.json)
-[![Full safe harbour](https://img.shields.io/badge/full%20safe%20harbour-100-475569)](data/manifest.json)
+[![Full safe harbour](https://img.shields.io/badge/full%20safe%20harbour-80-475569)](data/manifest.json)
 
 > [!IMPORTANT]
 > This list only helps you find programs. It is not a bug bounty program, so please do not send reports here. Send each finding directly to the company through its official page, and stay within its scope and rules.
 
 ## Snapshot
 
-Active programs: 181, visible active programs: 177, hidden community-reported programs: 4, full safe harbour: 100.
+Active programs: 181, visible active programs: 177, hidden community-reported programs: 4, full safe harbour: 80.
 
-Generated `2026-12-26T20:36:53Z` from [`data/programs.json`](data/programs.json) and [`data/paused.json`](data/paused.json). The figures below are a projection, not a second copy.
+Generated `2026-12-26T21:12:56Z` from [`data/programs.json`](data/programs.json) and [`data/paused.json`](data/paused.json). The figures below are a projection, not a second copy.
 
 | Population | Programs | Full safe harbour | Partial | Unknown |
 |---|---:|---:|---:|---:|
-| Active programs | 181 | 100 | 19 | 62 |
-| Visible active programs | 177 | 98 | 19 | 60 |
-| Hidden community-reported programs | 4 | 2 | 0 | 2 |
+| Active programs | 181 | 80 | 19 | 82 |
+| Visible active programs | 177 | 80 | 19 | 78 |
+| Hidden community-reported programs | 4 | 0 | 0 | 4 |
 | Paused programs | 152 | 77 | 26 | 49 |
 | Total records | 333 | | | |
 
 <!-- community-reported-hidden -->
 > Community-reported safety note: 4 active entries are hidden from the visible list because they match community scam reports. They stay in the data with a specific reason, evidence link, and report date in [data/scam-flags.json](data/scam-flags.json); do not work on hidden entries.
 
-[`data/manifest.json`](data/manifest.json) checksum `7562b0745f1b3b1492eba9474f152d076f81087880a9dae8193ac9bc74fbe357` for `data/programs.json`.
+[`data/manifest.json`](data/manifest.json) checksum `db3557f8548c79ab2bea3d71fcdfc406d15a772e6c75a21303776880b664472b` for `data/programs.json`.
 
 ## Rewards
 
@@ -39,26 +39,32 @@ A published table is a set of tiers with amounts. Unknown means the program did 
 
 | | Active programs |
 |---|---:|
-| Published reward table | 169 |
-| Reward unknown | 12 |
-| Min and max both known | 169 |
-| Highest known max | 1000000 |
+| Published reward table | 168 |
+| Reward unknown | 13 |
+| Min and max both known | 167 |
+| Highest known max | $1,500,000 |
+| Total active | $6,393,521 |
 
-Currencies, as published, with no conversion: USD 159, EUR 9, GBP 1.
+Currencies, as published, with no conversion: USD 158, EUR 9, GBP 1.
 
-`payout_table`, `min_payout` and `max_payout` are the numeric projection of `rewards` when the published text is one amount. Informational tiers stay in the table but do not set the minimum. A non-zero table with null `rewards` means the sentence was not captured.
+Definitions, computed from active records (hidden ones included):
+
+- **Published reward table**: at least one tier above zero in `payout_table`. Every other active record counts as reward unknown.
+- **Highest known max**: largest `max_payout` among visible records.
+- **Total active**: sum of each record's `max_payout`. Records marked `max_status: unconfirmed` (Yammer, ClickTime) add nothing. It adds different currencies at face value (€60,124, £12,777, $6,320,620), so it is an indicator, not a dollar amount or a prize pool.
+- **Full safe harbour**: records whose `safe_harbour` is `full`.
 
 ## Fresh 5
 
 Newest visible programs by `added_at_utc`.
 
-| | Company | Safe harbour | Currency | Max | Official page |
-|---|---|---|---|---|---|
-| 1 | Etherscan | unknown | USD | 3000 | https://etherscan.io/bugbounty |
-| 2 | Idena | unknown | unknown | unknown | https://www.idena.io/contribute |
-| 3 | childcare.co.uk | unknown | unknown | unknown | https://www.childcare.co.uk/responsible-disclosure-policy |
-| 4 | TryHackMe | unknown | USD | 500 | https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program |
-| 5 | Mollie | unknown | unknown | unknown | https://www.mollie.com/legal/responsible-disclosure |
+| | Company | Max reward | Safe harbour | Official page |
+|---|---|---|---|---|
+| 1 | Etherscan | $3,000 | unknown | https://etherscan.io/bugbounty |
+| 2 | Idena | Discretionary | unknown | https://www.idena.io/contribute |
+| 3 | childcare.co.uk | Discretionary | unknown | https://www.childcare.co.uk/responsible-disclosure-policy |
+| 4 | TryHackMe | $1,000 | unknown | https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program |
+| 5 | Mollie | Unknown | unknown | https://www.mollie.com/legal/responsible-disclosure |
 
 ## How we check
 
@@ -80,15 +86,15 @@ Visible programs only. Hidden entries are not ranked. Unknown reward scores 0, n
 | Active | 10 |
 | Table depth | 2 per published tier, max 10 |
 
-Visible programs scored: 177. Average score: 84.04.
+Visible programs scored: 177. Average score: 81.66.
 
 | | Company | Score | Reward | Safe harbour | Depth |
 |---|---|---:|---:|---:|---:|
-| 1 | Aspora | 100 | 40 | 25 | 10 |
-| 2 | Bitfinex | 100 | 40 | 25 | 10 |
-| 3 | Distributed Systems | 100 | 40 | 25 | 10 |
-| 4 | Onidel | 100 | 40 | 25 | 10 |
-| 5 | 1099Policy | 98 | 40 | 25 | 8 |
+| 1 | Onidel | 100 | 40 | 25 | 10 |
+| 2 | 1099Policy | 98 | 40 | 25 | 8 |
+| 3 | Abusix | 98 | 40 | 25 | 8 |
+| 4 | Aghanim | 98 | 40 | 25 | 8 |
+| 5 | AlgoNexus | 98 | 40 | 25 | 8 |
 
 ## Quick start
 
@@ -136,7 +142,9 @@ Check [`data/manifest.json`](data/manifest.json) before quoting a count or a che
 | `scope` | `defined`, `not-defined`, or `unknown` |
 | `safe_harbour` | `full`, `partial`, or `unknown`. The only safe-harbour field |
 | `rewards` | Published tier text, or null when the sentence was not captured |
-| `payout_table` | Numeric tiers projected from `rewards`, or the only numeric table when text is null |
+| `payout_table` | Highest published figure per tier; filled from `rewards` when no number is stored |
+| `max_status` | `unconfirmed` when a tier amount is recorded but no maximum is confirmed; otherwise absent |
+| `reward_type` | `discretionary` when the official page says so without amounts; otherwise absent |
 | `min_payout` / `max_payout` | Lowest non-informational tier and highest tier, or null |
 | `currency` | Currency of those amounts, or null. No conversion is applied |
 | `identity_verification` | Published requirement, or `unknown` |
@@ -168,14 +176,6 @@ Found a closed program, a changed scope, or a self-hosted bounty we missed? Open
 
 Do not send vulnerability reports here.
 
-## Licence
-
-© 2026 selfhosted-bounty. This list helps hunters find paid bug bounty programs companies run themselves. Every program is carefully filtered and checked on official pages for rewards, scope, contact, safe harbour, and identity rules where published.
-
-You may use it for personal, non-commercial research and share small excerpts with credit and a link back. Please ask first before commercial use, bulk scraping, mirroring, or publishing it as a competing list.
-
-This is a helper list, not a bounty program. It does not accept vulnerability reports and does not give permission to test. Always read the official program page and stay within its scope and rules.
-
 ## Support
 
 Sponsor slots are empty on purpose. A name is added only when someone actually sponsors the list. No sponsor is implied.
@@ -189,6 +189,14 @@ Sponsor slots are empty on purpose. A name is added only when someone actually s
 `.github/FUNDING.yml` points at the maintainer GitHub account (`github: itskeiko`). That is a funding link, not a filled sponsor slot.
 
 Corrections are not paid support. Use a correction issue. Vulnerability reports still go to the company.
+
+## Licence
+
+© 2026 selfhosted-bounty. This list helps hunters find paid bug bounty programs companies run themselves. Every program is carefully filtered and checked on official pages for rewards, scope, contact, safe harbour, and identity rules where published.
+
+You may use it for personal, non-commercial research and share small excerpts with credit and a link back. Please ask first before commercial use, bulk scraping, mirroring, or publishing it as a competing list.
+
+This is a helper list, not a bounty program. It does not accept vulnerability reports and does not give permission to test. Always read the official program page and stay within its scope and rules.
 
 <div align="center">
 

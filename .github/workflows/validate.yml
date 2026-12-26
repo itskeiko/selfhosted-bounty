@@ -39,7 +39,6 @@ jobs:
         run: |
           python3 .github/scripts/website_data.py --self-test
           python3 .github/scripts/website_data.py --check
-          python3 .github/scripts/website_data.py --check-url https://itskeiko.vercel.app/api/data --retries 12
       - name: Scam audit and backend gates
         run: |
           python3 .github/scripts/scam_filter.py --self-test
@@ -47,4 +46,14 @@ jobs:
           python3 .github/scripts/machine.py validate-audit
           python3 .github/scripts/backend.py top --limit 1
           python3 .github/scripts/truth.py --self-test validate
-                              
+      # Strict on main and whenever the data matches main. A branch that changes
+      # data cannot match the live site before deploy, so it only warns there.
+      - name: Live website sync
+        run: |
+          check() { python3 .github/scripts/website_data.py --check-url https://itskeiko.vercel.app/api/data --retries "$1"; }
+          if [ "$GITHUB_REF" = "refs/heads/main" ]; then check 12; exit; fi
+          git fetch --quiet --depth=1 origin main
+          if git diff --quiet FETCH_HEAD HEAD -- data/programs.json data/paused.json data/manifest.json; then check 12; exit; fi
+          if ! check 0; then
+            echo "::warning title=Live site not updated::Data differs from main and the live site does not match it yet. The check is enforced on main."
+          fi

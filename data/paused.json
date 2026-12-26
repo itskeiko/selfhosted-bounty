@@ -3043,10 +3043,9 @@
     "payout_table": {
       "critical": 1,
       "high": 500,
-      "medium": 250,
-      "low": 0
+      "medium": 250
     },
-    "min_payout": 0,
+    "min_payout": 1,
     "max_payout": 500,
     "identity_verification": "unknown",
     "scope": "defined",
@@ -3585,8 +3584,7 @@
     "payout_table": {
       "high": 700,
       "medium": 350,
-      "low": 150,
-      "informational": 0
+      "low": 150
     },
     "min_payout": 150,
     "max_payout": 700,
