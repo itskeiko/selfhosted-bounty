@@ -1,7 +1,11 @@
 name: Apply approved preview patch
 
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - truth-safe-harbour-v5
+    paths:
+      - .github/workflows/apply-preview-patch.yml
 
 permissions:
   contents: write
