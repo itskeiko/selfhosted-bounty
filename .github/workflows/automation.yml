@@ -1,0 +1,50 @@
+name: Automation
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: Job to run
+        required: true
+        type: choice
+        options: [discover, collector, screen, audit, backend, sync-check]
+  schedule:
+    - cron: '2-57/5 * * * *'
+    - cron: '17 3 * * *'
+    - cron: '23 4 * * *'
+    - cron: '41 5 * * 1'
+    - cron: '17 2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: selfhosted-data-write
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the scheduled job
+        env:
+          JOB: ${{ inputs.job }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          set -e
+          git config user.name 'its-keiko'
+          git config user.email 'its-keiko@users.noreply.github.com'
+          case "$SCHEDULE" in
+            '2-57/5 * * * *') JOB=discover ;;
+            '17 3 * * *') JOB=collector ;;
+            '23 4 * * *') JOB=backend ;;
+            '41 5 * * 1') JOB=audit ;;
+            '17 2 * * *') JOB=sync-check ;;
+          esac
+          echo "running $JOB"
+          if [ "$JOB" = discover ]; then python3 .github/scripts/scam_filter.py --offline; python3 .github/scripts/machine.py discover; python3 .github/scripts/machine.py audit; python3 .github/scripts/backend.py generate; python3 .github/scripts/website_data.py; fi
+          if [ "$JOB" = collector ]; then python3 .github/scripts/machine.py collector --limit 60; python3 .github/scripts/machine.py recheck --limit 60; python3 .github/scripts/scam_filter.py --offline; python3 .github/scripts/website_data.py; fi
+          if [ "$JOB" = screen ]; then python3 .github/scripts/screen.py; python3 .github/scripts/machine.py audit; python3 .github/scripts/backend.py generate; python3 .github/scripts/scam_filter.py --offline; python3 .github/scripts/website_data.py; fi; if [ "$JOB" = audit ]; then python3 .github/scripts/machine.py audit; python3 .github/scripts/scam_filter.py --offline; python3 .github/scripts/website_data.py; fi
+          if [ "$JOB" = backend ]; then python3 .github/scripts/screen.py; python3 .github/scripts/machine.py audit; python3 .github/scripts/backend.py generate; python3 .github/scripts/scam_filter.py --offline; python3 .github/scripts/website_data.py; fi
+          if [ "$JOB" = sync-check ]; then python3 .github/scripts/website_data.py --self-test; python3 .github/scripts/website_data.py --check; python3 .github/scripts/website_data.py --check-url https://itskeiko.vercel.app/api/data --retries 4; exit 0; fi
+          git add -A -- ':!.github/workflows'
+          if git diff --cached --quiet; then echo 'no changes to commit'; exit 0; fi
+          OLD=$(git rev-parse HEAD); git checkout --orphan squash-root; git add -A; git commit -m "selfhosted-bounty"
+          git push origin HEAD:main --force-with-lease=main:$OLD

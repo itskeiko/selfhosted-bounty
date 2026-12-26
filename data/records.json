@@ -1,0 +1,1595 @@
+[
+  {
+    "company": "TryHackMe",
+    "url": "https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "childcare.co.uk",
+    "url": "https://www.childcare.co.uk/responsible-disclosure-policy",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Idena",
+    "url": "https://www.idena.io/contribute",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Etherscan",
+    "url": "https://etherscan.io/bugbounty",
+    "first_seen_at": "2026-12-25",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Mollie",
+    "url": "https://www.mollie.com/legal/responsible-disclosure",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "LogMeOnce",
+    "url": "https://logmeonce.com/legal/vulnerability-disclosure",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "HTC",
+    "url": "https://www.htc.com/in/terms/product-security",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "PureVPN",
+    "url": "https://www.purevpn.com/vulnerability-disclosure-policy",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "CareEvolution",
+    "url": "https://careevolution.com/trust/security-research",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Automox",
+    "url": "https://www.automox.com/platform/security/responsible-disclosure",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "AmpCode.com",
+    "url": "https://ampcode.com/security",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "accengage.com",
+    "url": "https://www.airship.com/legal/full-disclosure-security-policy",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Yammer",
+    "url": "https://www.microsoft.com/en-us/msrc/bounty-online-services?rtc=1",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Spreaker",
+    "url": "https://help.spreaker.com/en/articles/5123644-bug-bounty-program",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Spokeo",
+    "url": "https://www.spokeo.com/bug-bounty",
+    "first_seen_at": "2026-12-24",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Coinpayments",
+    "url": "https://www.coinpayments.net/vulnerability-disclosure-bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Aghanim",
+    "url": "https://support.aghanim.com/bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Billie",
+    "url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Nozbe",
+    "url": "https://nozbe.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Loopscale",
+    "url": "https://docs.loopscale.com/resources/audits",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Gifty",
+    "url": "https://gifty.nl/en/security/vulnerability-reward-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Engineparse",
+    "url": "https://eparser.cc/legal/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "eSimka",
+    "url": "https://esimka.io/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Oen Tech",
+    "url": "https://oen.tw/security?lng=en-US",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Zepp Health",
+    "url": "https://src.zepp.com/bounty/index.html",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "7TX",
+    "url": "https://7tx.ae/en/bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Virginia Tech",
+    "url": "https://bugbounty.iso.vt.edu",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Distributed Systems",
+    "url": "https://www.distributed.systems/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "CYBORA",
+    "url": "https://cybora.tech/resources/bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Z-TEXT",
+    "url": "https://z-text.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Gofrugal",
+    "url": "https://www.gofrugal.com/bugbounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "PayDo",
+    "url": "https://paydo.com/bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "CreateSolana",
+    "url": "https://www.createsolana.com/legal/safe-harbor",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Gaokey",
+    "url": "https://key.gao.global/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "SuperMoney",
+    "url": "https://www.supermoney.com/bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Flux",
+    "url": "https://runonflux.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Miter",
+    "url": "https://www.miter.com/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "LFG Labs",
+    "url": "https://veritylabs.dev/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Dialhard",
+    "url": "https://dialhard.com/bug_bounty.html",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Ethos",
+    "url": "https://whitepaper.ethos.network/security/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "ZTE",
+    "url": "https://www.zte.com.cn/global/about/trust-center/ztepsirt/bug-bounty/products.html",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "ArkanSoar",
+    "url": "https://www.arkansoar.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Pacifica",
+    "url": "https://docs.pacifica.fi/programs/bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "OrbChain",
+    "url": "https://orbchain.io/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "PANOPTIQ",
+    "url": "https://security.panoptiq.ai",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Pachca",
+    "url": "https://pachca.com/en/security/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Nomba",
+    "url": "https://nomba.com/security-disclosure",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "AMILLIPAY",
+    "url": "https://www.amillipay.com/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "AfterQuery",
+    "url": "https://docs.afterquery.com/report-a-bug",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "Zonely Rent",
+    "url": "https://www.zonely.rent/en/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "AuditBase",
+    "url": "https://www.auditbase.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Eulen",
+    "url": "https://eulen.app/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Tiquo",
+    "url": "https://www.tiquo.co/en/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Neo",
+    "url": "https://neo.org/bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Care GP",
+    "url": "https://www.caregp.com.au/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Nervos",
+    "url": "https://bounty.nervos.org/en",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "DeFi Intel",
+    "url": "https://defi-intel.com/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "AIMPACT",
+    "url": "https://www.aimpact.com/en/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Vulcan Technologies",
+    "url": "https://trust.vulcangov.app/security.html",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "1099Policy",
+    "url": "https://www.1099policy.com/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "MicroChat",
+    "url": "https://docs.microchat.co/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Humming Arms",
+    "url": "https://hummingarms.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "dCorps",
+    "url": "https://docs.dcorps.com/security/BUG-BOUNTY",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Goodgrade",
+    "url": "https://goodgrade.ai/info/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "usmewe",
+    "url": "https://docs.usmewe.com/security/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Ivy Cyber",
+    "url": "https://ivycyber.com/security-policy",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Puzzle",
+    "url": "https://puzzle.io/legal/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Honest",
+    "url": "https://www.honest.co.id/en/vulnerability-disclosure-policy",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Whatfix",
+    "url": "https://whatfix.com/trust/vulnerability-disclosure-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Mozilla",
+    "url": "https://www.mozilla.org/en-US/security/client-bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Aurasell",
+    "url": "https://www.aurasell.ai/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Beyond Memory",
+    "url": "https://beyondmemory.io/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "BisectHosting",
+    "url": "https://www.bisecthosting.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Range",
+    "url": "https://docs.range.org/resources/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Foundation",
+    "url": "https://foundation.xyz/responsible-disclosure",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "0DIN",
+    "url": "https://0din.ai/policy",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "SpectroCoin",
+    "url": "https://spectrocoin.com/bug-bounty.html",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "W Services",
+    "url": "https://www.wservices.ch/en/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "atmail",
+    "url": "https://www.atmail.com/bug-bounty-terms",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Loox",
+    "url": "https://loox.app/legal/loox-bug-bounty-policy",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Govee",
+    "url": "https://security.govee.com",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "AlgoNexus",
+    "url": "https://www.algonexus.trade/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Aspora",
+    "url": "https://www.aspora.com/report-vulnerability",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Livesport",
+    "url": "https://bugbounty.livesport.eu",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "Entratus",
+    "url": "https://www.entratus.us/bugbounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "Alaan",
+    "url": "https://www.alaan.com/bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Strise",
+    "url": "https://docs.strise.ai/technology/bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "Sentinel Den",
+    "url": "https://sentinelden.com/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "American Space & Intelligence Corporation (ASIC)",
+    "url": "https://spaceintel.us/legal/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Lexzur",
+    "url": "https://documentation.lexzur.com/spaces/ISSLA/pages/140902900/Lexzur+Bug+Bounty+Program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Parabol",
+    "url": "https://www.parabol.co/security-disclosure",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "Helixbeat",
+    "url": "https://docs.helixbeat.com/bounty.html",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "PrivaMesh",
+    "url": "https://privamesh.org/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Exponent",
+    "url": "https://docs.exponent.finance/user-documentation/audits-bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "TED Protocol",
+    "url": "https://docs.tedprotocol.io/security/audits",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Totalcoin",
+    "url": "https://totalcoin.io/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "CryptoSwapPro",
+    "url": "https://www.cryptoswappro.io/trust",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "BitClout Wallet",
+    "url": "https://bitcloutwallet.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "CryptoShield",
+    "url": "https://www.cryptoshield.live/security.html",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "VPN.com",
+    "url": "https://www.vpn.com/company/trust",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "PingCAP",
+    "url": "https://www.pingcap.com/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "Abusix",
+    "url": "https://abusix.com/security/disclosure",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "ThreatDefence",
+    "url": "https://threatdefence.com/vulnerability-disclosure",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Chesscast",
+    "url": "https://security.chesscast.tv",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Delta Exchange",
+    "url": "https://global.delta.exchange/bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Spectro Cloud",
+    "url": "https://www.spectrocloud.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Socrative",
+    "url": "https://help.socrative.com/en/articles/4932454-reporting-security-vulnerabilities",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "GroveX",
+    "url": "https://www.grovex.io/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Foxy",
+    "url": "https://www.foxy.io/security-contact",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Pionex.US",
+    "url": "https://intercom.help/pionexus/en/articles/18944005-vulnerability-bounty-programme",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "MNX",
+    "url": "https://docs.mnx.fi/security/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Spark",
+    "url": "https://sparkmailapp.com/legal/responsible-disclosure",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "PanLuma",
+    "url": "https://www.panluma.ai/security/disclosure",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Ryne",
+    "url": "https://ryne.ai/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Haulvana",
+    "url": "https://www.haulvana.com/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Euronodes",
+    "url": "https://kb.euronodes.com/bounties/security-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "DRIVUNO",
+    "url": "https://drivuno.com/security/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "BlueMail",
+    "url": "https://bluemail.me/bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "PayVera",
+    "url": "https://payvera.net/en/security-policy",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "Gladia",
+    "url": "https://www.gladia.io/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "SaabFi",
+    "url": "https://docs.saabfi.com/bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "NBX",
+    "url": "https://nbx.com/en/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Fyxer",
+    "url": "https://www.fyxer.com/vulnerability-disclosure-policy",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "UPVED",
+    "url": "https://www.upved.org/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "UUPAY",
+    "url": "https://uupay.com/announcements/security-update-20260722",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Cryptorio",
+    "url": "https://www.cryptorio.com/security/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Braavos",
+    "url": "https://www.braavos.app/braavos-wallet-bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "ArionPay",
+    "url": "https://arionpay.com/security/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "CAKE.com",
+    "url": "https://security.cake.com",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Birdview",
+    "url": "https://birdviewpsa.com/company/vulnerability-reward-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Zid",
+    "url": "https://bounty.zid.sa",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Waitwhile",
+    "url": "https://waitwhile.com/security/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "BlancVPN",
+    "url": "https://blancvpn.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "LunoVPN",
+    "url": "https://www.lunovpn.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Gustello",
+    "url": "https://www.gustello.net/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "IM Host",
+    "url": "https://im-host.com/en/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Advin Servers",
+    "url": "https://advinservers.com/docs/information/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Site.pro",
+    "url": "https://site.pro/bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Nube Cloud",
+    "url": "https://support.nube.sh/en-us/docs/legal-documents/36",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Fusiora",
+    "url": "https://fusiora.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Bankera",
+    "url": "https://bankera.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "Asterix",
+    "url": "https://asterix-app.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Keboola",
+    "url": "https://bugbounty.keboola.com",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "SKEL.GG",
+    "url": "https://www.skel.gg/bug-bounty.html",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Midas",
+    "url": "https://midas.exchange/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "PayFar",
+    "url": "https://payfar.org/en/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Ethereum Foundation",
+    "url": "https://ethereum.org/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Safe Foundation",
+    "url": "https://docs.safefoundation.org/security/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "HTX",
+    "url": "https://www.htx.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Gemini",
+    "url": "https://www.gemini.com/.well-known/security.txt",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "DoiT",
+    "url": "https://help.doit.com/docs/vendor-information/bug-bounty-program",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Bitfinex",
+    "url": "https://www.bitfinex.com/bug-bounty",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Xsolla",
+    "url": "https://help.xsolla.com/rules/rewards",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "DepiPay",
+    "url": "https://depipay.com/bug-bounty.html",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "CubePath",
+    "url": "https://cubepath.com/security",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "AirVPN",
+    "url": "https://airvpn.dev/security_policy",
+    "first_seen_at": "2026-12-20",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Wormhole",
+    "url": "https://bounty.wormhole.com",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "not-defined",
+    "scope_status": "not-defined"
+  },
+  {
+    "company": "Byte Federal",
+    "url": "https://www.bytefederal.com/security-bug-bounty",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Coda Payments",
+    "url": "https://www.coda.co/policy/coda-payments-vulnerability-disclosure-policy",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Neon",
+    "url": "https://nullneon.com/vulnerability-disclosure",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Nothing",
+    "url": "https://nothing.tech/pages/vulnerability-report",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Pintu",
+    "url": "https://bugbounty.pintu.co.id/policy",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Netlify",
+    "url": "https://www.netlify.com/bug-bounty",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Zürcher Kantonalbank",
+    "url": "https://www.zkb.ch/reporting-security-vulnerabilities",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Lumin",
+    "url": "https://www.luminpdf.com/bug-bounty-program",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "WazirX",
+    "url": "https://support.wazirx.com/hc/en-us/articles/360002288734-Do-you-have-a-Bug-Bounty-program",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Onidel",
+    "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Kraken",
+    "url": "https://www.kraken.com/security/bug-bounty",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "ClickTime",
+    "url": "https://s41153.pcdn.co/policy/security-reward-program",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "TapsIM",
+    "url": "https://taps.im/security/bug-bounty",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Venice",
+    "url": "https://venice.ai/bug-bounty",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Voatz",
+    "url": "https://voatz.com/bug-bounty",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Stormrake",
+    "url": "https://www.stormrake.com/offering/stormrake-bug-bounty-program",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "CodeRabbit",
+    "url": "https://www.coderabbit.ai/vulnerability-disclosure",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Spendesk",
+    "url": "https://www.spendesk.com/.well-known/security.txt",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "partial",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Ticko",
+    "url": "https://docs.ticko.xyz/resources/ticko-bug-bounty",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "unknown",
+    "scope": "defined",
+    "scope_status": "defined"
+  },
+  {
+    "company": "Wallbox",
+    "url": "https://wallbox.com/.well-known/security-policy.html",
+    "first_seen_at": "2026-12-19",
+    "last_checked": "2026-12-26",
+    "safe_harbour": "full",
+    "scope": "defined",
+    "scope_status": "defined"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "name": "selfhosted-bounty",
+  "generated_at_utc": "2026-12-26T22:45:01Z",
+  "programs_sha256": "779ad8b78687a48ab113ed1d79e9136737bdf135af3febd3a5a5603fe13ef2ad",
+  "paused_sha256": "03bd7869851ab5e8b0f50b80def637f30d1f655b9f8dc24fb749e8c1037f15ba",
+  "counts": {
+    "active": 181,
+    "visible_active": 177,
+    "hidden_flagged": 4,
+    "paused": 152,
+    "total": 333
+  },
+  "safe_harbour": {
+    "full": 80,
+    "partial": 19,
+    "unknown": 82
+  },
+  "rewards": {
+    "total_max_payout": 6393521,
+    "total_by_currency": {
+      "EUR": 60124,
+      "GBP": 12777,
+      "USD": 6320620
+    },
+    "with_table": 168,
+    "unknown": 13,
+    "with_range": 167,
+    "max_payout": 1500000,
+    "by_currency": {
+      "USD": 158,
+      "EUR": 9,
+      "GBP": 1
+    }
+  },
+  "average_score": 81.66,
+  "active": 181,
+  "visible_active": 177,
+  "hidden_flagged": 4,
+  "paused": 152,
+  "total": 333,
+  "full_safe_harbor": 80,
+  "paused_file": "data/paused.json"
+}

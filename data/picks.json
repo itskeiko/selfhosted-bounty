@@ -1,0 +1,596 @@
+{
+  "generated_at": "2026-12-26",
+  "daily_pick": {
+    "company": "Spreaker",
+    "url": "https://help.spreaker.com/en/articles/5123644-bug-bounty-program",
+    "score": 25,
+    "parts": {
+      "reward": 0,
+      "safe_harbour": 0,
+      "contact": 15,
+      "active": 10,
+      "table_depth": 0
+    }
+  },
+  "program_of_the_week": {
+    "company": "Haulvana",
+    "url": "https://www.haulvana.com/security",
+    "score": 98,
+    "parts": {
+      "reward": 40,
+      "safe_harbour": 25,
+      "contact": 15,
+      "active": 10,
+      "table_depth": 8
+    }
+  },
+  "hall_of_fame": [
+    {
+      "company": "Onidel",
+      "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
+      "score": 100,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 10
+      }
+    },
+    {
+      "company": "1099Policy",
+      "url": "https://www.1099policy.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Abusix",
+      "url": "https://abusix.com/security/disclosure",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Aghanim",
+      "url": "https://support.aghanim.com/bounty-program",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "AlgoNexus",
+      "url": "https://www.algonexus.trade/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "American Space & Intelligence Corporation (ASIC)",
+      "url": "https://spaceintel.us/legal/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "ArkanSoar",
+      "url": "https://www.arkansoar.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Aspora",
+      "url": "https://www.aspora.com/report-vulnerability",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Asterix",
+      "url": "https://asterix-app.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "atmail",
+      "url": "https://www.atmail.com/bug-bounty-terms",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    }
+  ],
+  "top_programs": [
+    {
+      "company": "Onidel",
+      "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
+      "score": 100,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 10
+      }
+    },
+    {
+      "company": "1099Policy",
+      "url": "https://www.1099policy.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Abusix",
+      "url": "https://abusix.com/security/disclosure",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Aghanim",
+      "url": "https://support.aghanim.com/bounty-program",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "AlgoNexus",
+      "url": "https://www.algonexus.trade/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "American Space & Intelligence Corporation (ASIC)",
+      "url": "https://spaceintel.us/legal/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "ArkanSoar",
+      "url": "https://www.arkansoar.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Aspora",
+      "url": "https://www.aspora.com/report-vulnerability",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Asterix",
+      "url": "https://asterix-app.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "atmail",
+      "url": "https://www.atmail.com/bug-bounty-terms",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Beyond Memory",
+      "url": "https://beyondmemory.io/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Billie",
+      "url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "BlancVPN",
+      "url": "https://blancvpn.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Byte Federal",
+      "url": "https://www.bytefederal.com/security-bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Care GP",
+      "url": "https://www.caregp.com.au/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "CodeRabbit",
+      "url": "https://www.coderabbit.ai/vulnerability-disclosure",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Coinpayments",
+      "url": "https://www.coinpayments.net/vulnerability-disclosure-bug-bounty-program",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "CubePath",
+      "url": "https://cubepath.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "CYBORA",
+      "url": "https://cybora.tech/resources/bug-bounty-program",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "dCorps",
+      "url": "https://docs.dcorps.com/security/BUG-BOUNTY",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "DeFi Intel",
+      "url": "https://defi-intel.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "DepiPay",
+      "url": "https://depipay.com/bug-bounty.html",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Dialhard",
+      "url": "https://dialhard.com/bug_bounty.html",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "DRIVUNO",
+      "url": "https://drivuno.com/security/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Engineparse",
+      "url": "https://eparser.cc/legal/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    }
+  ],
+  "fresh_finds": [
+    {
+      "company": "Etherscan",
+      "url": "https://etherscan.io/bugbounty",
+      "added_at_utc": "2026-12-25T03:08:14Z",
+      "first_seen_at": "2026-12-25",
+      "safe_harbour": "unknown",
+      "currency": "USD",
+      "max_payout": 3000
+    },
+    {
+      "company": "Idena",
+      "url": "https://www.idena.io/contribute",
+      "added_at_utc": "2026-12-24T23:36:12Z",
+      "first_seen_at": "2026-12-24",
+      "safe_harbour": "unknown",
+      "currency": null,
+      "max_payout": null
+    },
+    {
+      "company": "childcare.co.uk",
+      "url": "https://www.childcare.co.uk/responsible-disclosure-policy",
+      "added_at_utc": "2026-12-24T23:32:40Z",
+      "first_seen_at": "2026-12-24",
+      "safe_harbour": "unknown",
+      "currency": null,
+      "max_payout": null
+    },
+    {
+      "company": "TryHackMe",
+      "url": "https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program",
+      "added_at_utc": "2026-12-24T23:27:56Z",
+      "first_seen_at": "2026-12-24",
+      "safe_harbour": "unknown",
+      "currency": "USD",
+      "max_payout": 1000
+    },
+    {
+      "company": "Mollie",
+      "url": "https://www.mollie.com/legal/responsible-disclosure",
+      "added_at_utc": "2026-12-24T23:27:11Z",
+      "first_seen_at": "2026-12-24",
+      "safe_harbour": "unknown",
+      "currency": null,
+      "max_payout": null
+    },
+    {
+      "company": "LogMeOnce",
+      "url": "https://logmeonce.com/legal/vulnerability-disclosure",
+      "added_at_utc": "2026-12-24T23:26:44Z",
+      "first_seen_at": "2026-12-24",
+      "safe_harbour": "partial",
+      "currency": null,
+      "max_payout": null
+    },
+    {
+      "company": "HTC",
+      "url": "https://www.htc.com/in/terms/product-security",
+      "added_at_utc": "2026-12-24T23:26:41Z",
+      "first_seen_at": "2026-12-24",
+      "safe_harbour": "unknown",
+      "currency": null,
+      "max_payout": null
+    },
+    {
+      "company": "PureVPN",
+      "url": "https://www.purevpn.com/vulnerability-disclosure-policy",
+      "added_at_utc": "2026-12-24T23:12:01Z",
+      "first_seen_at": "2026-12-24",
+      "safe_harbour": "unknown",
+      "currency": null,
+      "max_payout": null
+    },
+    {
+      "company": "CareEvolution",
+      "url": "https://careevolution.com/trust/security-research",
+      "added_at_utc": "2026-12-24T23:07:34Z",
+      "first_seen_at": "2026-12-24",
+      "safe_harbour": "partial",
+      "currency": null,
+      "max_payout": null
+    },
+    {
+      "company": "Automox",
+      "url": "https://www.automox.com/platform/security/responsible-disclosure",
+      "added_at_utc": "2026-12-24T23:07:10Z",
+      "first_seen_at": "2026-12-24",
+      "safe_harbour": "full",
+      "currency": null,
+      "max_payout": null
+    }
+  ],
+  "categories": {
+    "bounty": 177
+  },
+  "safe_harbour_categories": {
+    "full": 80,
+    "partial": 19,
+    "unknown": 78
+  },
+  "quality_dashboard": {
+    "generated_at": "2026-12-26",
+    "counts": {
+      "active": 181,
+      "visible_active": 177,
+      "hidden_flagged": 4,
+      "paused": 152,
+      "total": 333
+    },
+    "safe_harbour": {
+      "full": 80,
+      "partial": 19,
+      "unknown": 82
+    },
+    "safe_harbour_visible": {
+      "full": 80,
+      "partial": 19,
+      "unknown": 78
+    },
+    "rewards": {
+      "total_max_payout": 6393521,
+      "total_by_currency": {
+        "EUR": 60124,
+        "GBP": 12777,
+        "USD": 6320620
+      },
+      "with_table": 168,
+      "unknown": 13,
+      "with_range": 167,
+      "max_payout": 1500000,
+      "by_currency": {
+        "USD": 158,
+        "EUR": 9,
+        "GBP": 1
+      }
+    },
+    "average_score": 81.66,
+    "active_entries": 181,
+    "visible_active": 177,
+    "hidden_flagged": 4,
+    "paused": 152,
+    "full_safe_harbour": 80,
+    "safe_harbour_unknown": 82,
+    "with_reward_table": 168
+  }
+}

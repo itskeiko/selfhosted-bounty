@@ -1,0 +1,14 @@
+{
+  "en": {
+    "active_programs": "Active programs",
+    "paused_programs": "Paused programs",
+    "safe_harbour": "Safe harbour",
+    "program_score": "Program Score"
+  },
+  "id": {
+    "active_programs": "Program aktif",
+    "paused_programs": "Program dijeda",
+    "safe_harbour": "Perlindungan aman",
+    "program_score": "Skor Program"
+  }
+}

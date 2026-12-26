@@ -1,0 +1,64 @@
+name: Validate
+"on":
+  push:
+  pull_request:
+  workflow_dispatch:
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate data and derived files
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, sys
+          raw=open('data/programs.json','rb').read(); programs=json.loads(raw)
+          paused=json.load(open('data/paused.json')); manifest=json.load(open('data/manifest.json'))
+          errors=[]
+          if manifest.get('programs_sha256')!=hashlib.sha256(raw).hexdigest(): errors.append('manifest sha mismatch')
+          if manifest.get('active')!=len(programs): errors.append('manifest active mismatch')
+          if manifest.get('paused')!=len(paused): errors.append('manifest paused mismatch')
+          if manifest.get('total')!=len(programs)+len(paused): errors.append('manifest total mismatch')
+          hidden=[p for p in programs if (p.get('flag') or {}).get('visibility')=='hidden']
+          if manifest.get('visible_active')!=len(programs)-len(hidden): errors.append('manifest visible mismatch')
+          if manifest.get('hidden_flagged')!=len(hidden): errors.append('manifest hidden mismatch')
+          readme=open('README.md').read()
+          if f"Active programs: {len(programs)}" not in readme: errors.append('README count stale')
+          for word in ('fast'+'er','data'+'set','cle'+'an','Keiko'+' Radar'):
+            if word.lower() in readme.lower(): errors.append(f'forbidden README word {word}')
+          if sorted(x for x in os.listdir('.') if x!='.git')!=sorted(['.githooks','.github','data','docs','LICENSE','README.md']): errors.append('root is not compact')
+          print('errors',errors); sys.exit(1 if errors else 0)
+          PY
+      # Runs before any step that regenerates files, so it checks what was committed.
+      - name: Committed records validator
+        run: python3 .github/scripts/truth.py --self-test validate
+      - name: Website data lock
+        run: |
+          python3 .github/scripts/website_data.py --self-test
+          python3 .github/scripts/website_data.py --check
+      - name: Scam audit and backend gates
+        run: |
+          python3 .github/scripts/scam_filter.py --self-test
+          python3 .github/scripts/scam_filter.py --offline
+          python3 .github/scripts/machine.py validate-audit
+          python3 .github/scripts/backend.py top --limit 1
+          python3 .github/scripts/truth.py --self-test validate
+      # Strict on main and whenever the data matches main. A branch that changes
+      # data cannot match the live site before deploy, so it only warns there.
+      - name: Live website sync
+        run: |
+          # The scam audit regenerates data in the runner; compare the committed files.
+          git checkout --quiet HEAD -- data README.md
+          check() { python3 .github/scripts/website_data.py --check-url https://itskeiko.vercel.app/api/data --retries "$1"; }
+          if [ "$GITHUB_REF" = "refs/heads/main" ]; then check 12; exit; fi
+          git fetch --quiet --depth=1 origin main
+          if git diff --quiet FETCH_HEAD HEAD -- data/programs.json data/paused.json data/manifest.json; then check 12; exit; fi
+          if ! check 0; then
+            echo "::warning title=Live site not updated::Data differs from main and the live site does not match it yet. The check is enforced on main."
+          fi

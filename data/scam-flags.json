@@ -1,0 +1,60 @@
+{
+  "source": "BugBountyScam community reports",
+  "checked_at": "2026-12-26",
+  "reports_origin": "live",
+  "reports_checked": 67,
+  "active_entries": 181,
+  "visible_active": 177,
+  "hidden_flagged": 4,
+  "paused_entries": 152,
+  "flagged": [
+    {
+      "company": "Dashverse",
+      "url": "https://www.dashverse.ai/bug-bounty",
+      "matched_on": "domain dashverse.ai",
+      "status": "community-reported",
+      "visibility": "hidden",
+      "reason": "Community-reported scam report (severity: critical) for dashverse.ai, matched on domain dashverse.ai.",
+      "evidence_url": "https://bugbountyscam.com",
+      "report_date": "2026-12-26",
+      "checked_at": "2026-12-26",
+      "source": "BugBountyScam community reports"
+    },
+    {
+      "company": "Bankr",
+      "url": "https://docs.bankr.bot/security/bug-bounty",
+      "matched_on": "domain docs.bankr.bot",
+      "status": "community-reported",
+      "visibility": "hidden",
+      "reason": "Community-reported scam report (severity: critical) for bankr.bot, matched on domain docs.bankr.bot.",
+      "evidence_url": "https://bugbountyscam.com",
+      "report_date": "2026-12-26",
+      "checked_at": "2026-12-26",
+      "source": "BugBountyScam community reports"
+    },
+    {
+      "company": "Hivelocity",
+      "url": "https://developers.hivelocity.net/docs/bug-bounty-program",
+      "matched_on": "domain developers.hivelocity.net",
+      "status": "community-reported",
+      "visibility": "hidden",
+      "reason": "Community-reported scam report (severity: critical) for hivelocity.net, matched on domain developers.hivelocity.net.",
+      "evidence_url": "https://bugbountyscam.com",
+      "report_date": "2026-12-26",
+      "checked_at": "2026-12-26",
+      "source": "BugBountyScam community reports"
+    },
+    {
+      "company": "ByteExchange",
+      "url": "https://bexc.io/help/bug-bounty",
+      "matched_on": "domain bexc.io",
+      "status": "community-reported",
+      "visibility": "hidden",
+      "reason": "Community-reported scam report (severity: high) for bexc.io, matched on domain bexc.io.",
+      "evidence_url": "https://bugbountyscam.com",
+      "report_date": "2026-12-26",
+      "checked_at": "2026-12-26",
+      "source": "BugBountyScam community reports"
+    }
+  ]
+}

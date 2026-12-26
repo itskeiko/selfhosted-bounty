@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-26",
+  "files": {
+    "audit-report.json": "8f9b55a375368b18850cea3f30bcf1d0663d259e5084ea0c20f5a75a76a8015a",
+    "collector-changes.json": "85bd66335530b0515f9a6e7e1d2e681869545e2be3994d0981a492347cf0321b",
+    "collector-state.json": "104531a0cc6bc0b8337cdc6679645bac6d619bebc245af9be68e1239dc2edd8d",
+    "discovery-state.json": "2b978108d27119095202a73657bf43f67ccd4e6fd6be9e738ab8089564e6bb42",
+    "evidence.json": "bfae1bf13d8edc15f767eaf0b48c813fb02b49b7be5217e91ca803b657e63e17",
+    "filters.json": "9353505992673167a914b2f64fc2d027616795c7da8ccf8ad92590565fafc26d",
+    "growth-history.json": "e03fd71fe2fb36d5dfaff4d8138fcdae38f8422c764ce4664a969f06fac8cf45",
+    "health.json": "2e379cf280281be33b52af3965c718efa1cafe776eeb704341b688310a795c53",
+    "i18n.json": "b98eb4ce78a6ef479d8e7c72a54d215f2ac26d7267a1c6876d1f34746f719f1d",
+    "manifest.json": "672af26a25025a8106711e20ea572ceafbd9038ea622c8245f043697d5155b85",
+    "paused.json": "03bd7869851ab5e8b0f50b80def637f30d1f655b9f8dc24fb749e8c1037f15ba",
+    "picks.json": "0383dd7b2d6e751042f66c9f9cea4230ebc1eb65d304e8b0f4aaa77b407d8d3c",
+    "programs.json": "779ad8b78687a48ab113ed1d79e9136737bdf135af3febd3a5a5603fe13ef2ad",
+    "recheck-state.json": "de242f92e02195081e5cb4fdc7bd4387d9d6f6561f89124c8dcc9a882ce4d0e8",
+    "records.json": "4ad35520bdd6c0813ac12a304e1d134ac1af424c4b545ae63f7ca532375d4a07",
+    "reward-history.json": "31ff1593f16beca59315049bc5570699868129aeb236549948ae56188a089b72",
+    "scam-flags.json": "8e8488544084aca5dcba77ae016b466e2fd1445ddfc29679bdb2da0a4252c9d4",
+    "scam-list.json": "0fc4e73960b92636363f359dbbc64b57e6e3ea7e7eccae097402646d0e6bb49d",
+    "scores.json": "08a6c0ad6e9c58754b3bf4a3fe43d67d952fe821e6b58adfae307c1dc007f89d",
+    "screen-report.json": "95e1e2c7bdb4cf92a1f2f89b15ec7373a45a999d608bed97cd255184455c141c",
+    "source.json": "003a7093464019521f4d98354c003a5bdb136fcc8969e5c464580d393a5162cc",
+    "stats.json": "67c07b68f2cc27f107da14629bc1a3e37fa714d219c5e0a990b2f64a0210f805",
+    "sync.json": "a46a9c2e4eb763f3288ffcc5185b912c8c9ce0c406f82b0972ce08ed1099a4e0",
+    "website.json": "b6477e18dc88c9c80003b6b0207988aaf77ad7e19b5f27159e2a4201340bc27b"
+  }
+}

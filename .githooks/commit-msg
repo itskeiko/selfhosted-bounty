@@ -1,0 +1,18 @@
+#!/bin/sh
+# Lock: commit messages must be written in English.
+subject=$(head -n 1 "$1")
+case "$subject" in
+  Merge*|Revert*|"Initial commit"*) exit 0 ;;
+esac
+if printf '%s' "$subject" | grep -qiE '\b(perbarui|tambahkan|ubah|hapus|perbaiki|gunakan|dengan|untuk|dari|yang|dalam|baru|sudah|belum|karena|tidak|semua|tersebut|menjadi|secara|setelah|sebelum|adalah|merupakan|menggunakan|menambahkan|menghapus|mengubah|memperbaiki|membuat|memperbarui|pembaruan|perubahan|penambahan|penghapusan|perbaikan|penggunaan|pengaturan|tampilan|halaman|berkas|daftar|judul|gambar|tautan|tombol|keterangan|catatan|panduan|contoh|pengguna|keamanan|kinerja|layanan)\b'; then
+  echo "Commit messages must be written in English: $subject" >&2
+  exit 1
+fi
+if printf '%s' "$subject" | grep -qE '^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|data|revert)(\([^)]+\))?!?: .+'; then
+  exit 0
+fi
+if printf '%s' "$subject" | grep -qE '^(Add|Update|Fix|Remove|Refactor|Document|Improve|Introduce|Replace|Rename|Move|Create|Delete|Change|Enable|Disable|Support|Prevent|Allow|Require|Enforce|Validate|Check|Tidy|Simplify|Optimize|Restore|Release|Publish|Generate|Sync|Import|Export|Configure|Set|Use|Show|Hide|Handle|Avoid|Ensure|Lock|Translate|Rewrite|Expand|Reduce|Adjust|Correct|Clarify|Standardize|Automate|Bump|Upgrade|Include|Exclude|Mark|List|Sort|Filter|Search|Render|Display|Link|Open|Close|Start|Stop|Run|Build|Deploy|Test|Cover|Guard|Block|Reject|Accept|Verify|Confirm|Prepare|Finalize|Complete)\b'; then
+  exit 0
+fi
+echo "Commit messages must be written in English. Use a Conventional Commit prefix (feat:, fix:, docs:, ci:, chore:, data:) or start with an English imperative verb (Add, Update, Fix, Remove, ...): $subject" >&2
+exit 1
