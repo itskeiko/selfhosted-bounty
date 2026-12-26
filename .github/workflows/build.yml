@@ -1,0 +1,25 @@
+name: Build
+"on":
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: selfhosted-data-write
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build derived data
+        run: |
+          set -e
+          git config user.name 'its-keiko'
+          git config user.email 'its-keiko@users.noreply.github.com'
+          python3 .github/scripts/scam_filter.py --apply
+          python3 .github/scripts/machine.py audit
+          python3 .github/scripts/backend.py generate
+          git add -A -- ':!.github/workflows'
+          if git diff --cached --quiet; then echo 'no changes to commit'; exit 0; fi
+          git commit -m 'chore: rebuild the derived data'
+          git push

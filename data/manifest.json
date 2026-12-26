@@ -1,0 +1,11 @@
+{
+  "generated_at_utc": "2026-12-26T16:51:55Z",
+  "programs_sha256": "8a43aea054d668f69c3893e4699fe3ad34fe9e8d12da018043af56fc68e04ba9",
+  "active": 181,
+  "full_safe_harbor": 80,
+  "paused": 152,
+  "paused_file": "data/paused.json",
+  "visible_active": 177,
+  "hidden_flagged": 4,
+  "total": 333
+}

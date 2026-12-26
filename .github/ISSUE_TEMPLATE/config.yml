@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Found a vulnerability?
+    url: https://github.com/itskeiko/selfhosted-bounty/blob/main/SUPPORT.md
+    about: Please report it directly to the company through its official page, not here.

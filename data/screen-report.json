@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-26",
+  "checked": 201,
+  "kept_active": 181,
+  "moved_paused": 20,
+  "reasons": {
+    "platform_program": 20
+  },
+  "moved": [
+    {
+      "company": "Multichain",
+      "reason": "platform_program"
+    },
+    {
+      "company": "ALSCO",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Hootsuite",
+      "reason": "platform_program"
+    },
+    {
+      "company": "UXCam",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Meta Pool",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Zoviz",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Kosli",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Deeper Network",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Tori Finance",
+      "reason": "platform_program"
+    },
+    {
+      "company": "7N7D Protocol",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Passwd",
+      "reason": "platform_program"
+    },
+    {
+      "company": "X-VPN",
+      "reason": "platform_program"
+    },
+    {
+      "company": "PotatoVPN",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Seibert Group",
+      "reason": "platform_program"
+    },
+    {
+      "company": "BNB Chain",
+      "reason": "platform_program"
+    },
+    {
+      "company": "SendSafely",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Synology",
+      "reason": "platform_program"
+    },
+    {
+      "company": "SnapDeploy",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Porkbun",
+      "reason": "platform_program"
+    },
+    {
+      "company": "Betterteam",
+      "reason": "platform_program"
+    }
+  ]
+}

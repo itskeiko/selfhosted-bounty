@@ -1,0 +1,31 @@
+name: Correction
+description: A listed program is wrong or out of date
+title: "[correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: record-url
+    attributes:
+      label: Record URL
+      description: The url field of the record in data/programs.json
+    validations:
+      required: true
+  - type: input
+    id: official-page
+    attributes:
+      label: Official page showing the change
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: Status, scope, contact, or another field. Please do not include vulnerability details.
+    validations:
+      required: true

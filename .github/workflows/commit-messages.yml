@@ -1,0 +1,35 @@
+name: English commit messages
+"on":
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  check:
+    name: Require English commit messages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Validate commit subjects
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.event.after }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess, sys
+          if os.environ['EVENT']=='pull_request': rng=f"{os.environ['BASE']}..{os.environ['HEAD_SHA']}"
+          elif os.environ.get('BEFORE') and set(os.environ['BEFORE'])!={'0'}: rng=f"{os.environ['BEFORE']}..{os.environ['AFTER']}"
+          else: rng='HEAD'
+          try: subjects=subprocess.check_output(['git','log','--format=%s',rng],text=True).splitlines()
+          except subprocess.CalledProcessError: subjects=subprocess.check_output(['git','log','-1','--format=%s'],text=True).splitlines()
+          allowed=re.compile(r'^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|data|revert)(\([^)]+\))?: .+')
+          bad=[s for s in subjects if not s.isascii() or not allowed.match(s)]
+          if bad:
+              print('Commit messages must be English Conventional Commits:',bad); sys.exit(1)
+          print(f'OK: {len(subjects)} English commit message(s).')
+          PY

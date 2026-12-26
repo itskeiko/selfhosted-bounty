@@ -1,0 +1,3636 @@
+{
+  "Multichain": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Idena": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "clamxav.com": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "City-Data.com": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "childcare.co.uk": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "TryHackMe": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Mollie": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "LogMeOnce": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "HTC": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "PureVPN": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "patchstack.com": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "ozlotteries.com": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "oviva.com": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "CareEvolution": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Automox": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "AmpCode.com": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "ALSCO": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "accengage.com": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Halodoc": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "error": "HTTPError"
+    }
+  },
+  "Global": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Yammer": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Spreaker": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Spokeo": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Samsung Mobile": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Hootsuite": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Coinpayments": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "UXCam": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Aghanim": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Billie": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Nozbe": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Loopscale": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Meta Pool": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Gifty": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Engineparse": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "eSimka": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Oen Tech": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Racinage": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Zepp Health": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "7TX": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Virginia Tech": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Distributed Systems": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "CYBORA": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Z-TEXT": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Gofrugal": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "FennecHosting": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "PayDo": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Divar": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "CreateSolana": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Gaokey": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "SuperMoney": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Flux": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Miter": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "LFG Labs": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Dialhard": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Ethos": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "ZTE": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "ArkanSoar": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Hero": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Pacifica": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "OrbChain": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "0DIN": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "1099Policy": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "7N7D Protocol": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "AIMPACT": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "AIO Panel": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "AMILLIPAY": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Abhieo": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Ably": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Abusix": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Across Protocol": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "AdsPower": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Advin Servers": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "AfterQuery": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "AirVPN": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Alaan": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "AlgoNexus": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Amartha": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "American Space & Intelligence Corporation (ASIC)": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "ArionPay": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Aspora": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Asterix": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "AuditBase": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Aurasell": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "BNB Chain": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Bankera": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Bentley": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Betterteam": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Beyond Memory": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Birdview": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "BisectHosting": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "BitClout Wallet": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Bitfinex": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "BlancVPN": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Bloomsbury Health": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "BlueMail": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Borderless": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Braavos": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Byte Federal": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "CAKE.com": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Care GP": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Chesscast": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "ClickTime": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Coda Payments": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "CodeRabbit": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "CryptoShield": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "CryptoSwapPro": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Cryptorio": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "CubePath": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "DRIVUNO": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Danny Wallet": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "error": "HTTPError"
+    }
+  },
+  "DeFi Intel": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Deeper Network": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Delta Exchange": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "DepiPay": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Deskpro": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Digiteal": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "DoiT": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Energy EXCH": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "error": "HTTPError"
+    }
+  },
+  "Entratus": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Ethereum Foundation": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Eulen": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Euronodes": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Exponent": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Find The Breach": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "error": "HTTPError"
+    }
+  },
+  "Fintual": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Foundation": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Foxy": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Fusiora": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Fyxer": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Gemini": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Gladia": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Glia": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Goodgrade": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Govee": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "GroveX": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Gustello": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "HTX": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Haulvana": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Helixbeat": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Honest": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Humming Arms": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "IM Host": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Intersect": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Ivy Cyber": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Keboola": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Kosli": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Kraken": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Kredivo": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Lexzur": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Livesport": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Lolli": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Loox": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Lumin": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "LunoVPN": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "MNX": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Meta": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Metaplex": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "MicroChat": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Midas": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "MoneyKit": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Mozilla": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "NBX": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "NN Group": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Neo": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Neon": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Nervos": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Netlify": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Nomba": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Nothing": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Nube Cloud": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Obol": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Onidel": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Owl Browser": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "PANOPTIQ": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "PXLSec": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Pachca": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "PanLuma": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Parabol": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Passwd": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "PayFar": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "PayVera": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Pi42": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "error": "HTTPError"
+    }
+  },
+  "PingCAP": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Pintu": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Pionex.US": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Pokee": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Porkbun": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "PotatoVPN": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "PrivaMesh": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Puzzle": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Rabbit": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Range": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Ryne": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "SKEL.GG": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "SaabFi": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Safe Foundation": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Seibert Group": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "SendSafely": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Sentinel Den": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Setpoint Medical": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Site.pro": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "SnapDeploy": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Socket": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Socrative": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Spark": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Spectro Cloud": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "SpectroCoin": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "not-defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Spendesk": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Sperax": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Stormrake": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Strise": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Synology": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "TED Protocol": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "TapsIM": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "ThreatDefence": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Ticko": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "TidyShot": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "error": "HTTPError"
+    }
+  },
+  "Tiquo": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "Tori Finance": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Totalcoin": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": true
+    }
+  },
+  "TradeCo": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Trezor": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "UPVED": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "UUPAY": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "VPN.com": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Venice": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Voatz": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Vulcan Technologies": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "W Services": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Waitwhile": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Wallbox": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "WazirX": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Whatfix": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Wormhole": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "X-VPN": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Xsolla": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Xtrm": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "error": "HTTPError"
+    }
+  },
+  "ZCode": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "Zid": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Zoho": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Zonely Rent": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "Zürcher Kantonalbank": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": true,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "atmail": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "dAutomata": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "reward": false,
+      "scope": "unknown",
+      "safe_harbour": "unknown",
+      "contact": false,
+      "kyc": false
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": false,
+      "kyc": false
+    }
+  },
+  "dCorps": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  },
+  "usmewe": {
+    "checked_at": "2026-12-26",
+    "security_txt": {
+      "error": "HTTPError"
+    },
+    "program_page": {
+      "reward": true,
+      "scope": "defined",
+      "safe_harbour": "full",
+      "contact": true,
+      "kyc": false
+    }
+  }
+}

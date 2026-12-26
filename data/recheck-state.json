@@ -1,0 +1,242 @@
+{
+  "Multichain": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Idena": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "clamxav.com": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "City-Data.com": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "childcare.co.uk": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "TryHackMe": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Mollie": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "LogMeOnce": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "HTC": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "PureVPN": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "patchstack.com": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "ozlotteries.com": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "oviva.com": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "CareEvolution": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Automox": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "AmpCode.com": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "ALSCO": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "accengage.com": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Halodoc": {
+    "error": "HTTPError",
+    "checked_at": "2026-12-26"
+  },
+  "Global": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Yammer": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Spreaker": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Spokeo": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Samsung Mobile": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Hootsuite": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Coinpayments": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "UXCam": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Aghanim": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Billie": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Nozbe": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Loopscale": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Meta Pool": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Gifty": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Engineparse": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "eSimka": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Oen Tech": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Racinage": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Zepp Health": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "7TX": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Virginia Tech": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Distributed Systems": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "CYBORA": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Z-TEXT": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Gofrugal": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "FennecHosting": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "PayDo": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Divar": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Dashverse": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "CreateSolana": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Gaokey": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "SuperMoney": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Flux": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Miter": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "LFG Labs": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Dialhard": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Ethos": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "ZTE": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "ArkanSoar": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Hero": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  },
+  "Pacifica": {
+    "status": 200,
+    "checked_at": "2026-12-26"
+  }
+}

@@ -1,0 +1,24 @@
+name: Missing program
+description: A paid self-hosted program is not on the list yet
+title: "[missing] "
+labels: ["missing program"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: official-page
+    attributes:
+      label: Official program page
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Why does it belong here?
+      description: Show that it is paid and run by the company itself, not listed on a bounty platform.
+    validations:
+      required: true

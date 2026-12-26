@@ -1,0 +1,2293 @@
+{
+  "_source_notice": "© 2026 selfhosted-bounty contributors (selfhosted-bounty/selfhosted-bounty). Source: https://github.com/<owner>/selfhosted-bounty. Personal, non-commercial use with attribution only; no selling, no mass scraping, and no competing repository/website/service built from this data, under the selfhosted-bounty contributors Data License. See LICENSE and docs/usage-rules.md.",
+  "_license": "selfhosted-bounty contributors Data License",
+  "evidence": [
+    {
+      "checked_at": "2026-12-22",
+      "company": "0DIN",
+      "field": "identity_verification",
+      "quote": "process. As a matter of both policy and law, we must know who we are paying. Researchers must submit a valid government issued photo identification (ex: passport, drivers license) to be eligible for payment. Researchers are responsible for their own tax obl",
+      "url": "https://0din.ai/policy",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "0DIN",
+      "field": "status",
+      "quote": "s Jailbreak taxonomy JEF scoring Social Impact Score NIRS 0DIN SusFactor docs (opens in a new tab) 0DIN Intel docs (opens in a new tab) Researchers Researchers Bounty AI bug bounty Get paid for finding AI flaws Leaderboard Top researchers in the program Program Program scope Program terms Trust Book",
+      "url": "https://0din.ai/policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "1099Policy",
+      "field": "status",
+      "quote": "the reported vulnerability. Transparent Communication : We will keep you informed about the status of your report and our remediation efforts. Recognition and Rewards : If your submission is valid and leads to a code or configuration change, you may be eligible for a monetary reward based on the sev",
+      "url": "https://www.1099policy.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "7N7D Protocol",
+      "field": "status",
+      "quote": "ction How Testnet Works White Paper How It Works Overview AI Trading Multi-Venue Trading Markets & Asset Classes Transparency AI Chat MCP Server API Pagination $7N7D Token Token Overview Token Economics Staking Governance Trading Vault Vault Overview Share Price Capital Flow Deposit & Withdraw Cross",
+      "url": "https://docs.7n7d.com/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "7TX",
+      "field": "status",
+      "quote": "e may ask you to sign a certificate of deletion and confidentiality agreement regarding the exact information you accessed. This agreement will not affect your bounty reward. We may ask you for the usernames and IP addresses used during your testing to assess the impact of the vulnerability Reward P",
+      "url": "https://7tx.ae/en/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "AIMPACT",
+      "field": "status",
+      "quote": "request forgery (SSRF) Business logic vulnerabilities Out of scope: denial of service attacks, social engineering, physical security, and third-party services. Rewards We offer monetary rewards based on the severity and impact of the vulnerability: Critical (remote code execution, data breach): Up t",
+      "url": "https://www.aimpact.com/en/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "AIO Panel",
+      "field": "status",
+      "quote": "Security · AIO Panel {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://aiopanel.net/#organization\",\"name\":\"AIO Panel\",\"url\":\"https://aiopanel.net\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://aiopanel.net/logo-512.png\",\"width\":512,\"height\":512},\"description\":\"Makers o",
+      "url": "https://aiopanel.net/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "ALSCO",
+      "field": "status",
+      "quote": "ifying products or acquisitions in the ALSCO family: SECURE GATEWAY®️ WEB SECURE GATEWAY™ CLoud SECURE GATEWAY™ E-Mail SECURE GATEWAY™ DataBase SECURE GATEWAY™ Bug Bounty Program Processes We recognize and reward security researchers who help us keep people safe by reporting vulnerabilities in our p",
+      "url": "https://alscotoday.com/go/bug",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "AMILLIPAY",
+      "field": "status",
+      "quote": "icing Get API key ☰ Trade Marketplace Agent Store Exchange Compete Duels Leasing Insurance Templates Docs Pricing Get API key Security Responsible Disclosure & Bug Bounty Program AMILLIPAY takes security seriously. We welcome security researchers who responsibly disclose vulnerabilities. If you find",
+      "url": "https://www.amillipay.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Ably",
+      "field": "status",
+      "quote": "ght to delete any Ably resources associated with user accounts that are identified as being created by researchers for testing purposes. Assessing Severity and Rewards For valid reports that are in scope, Ably will determine appropriate rewards. Ably uses the CVSS score as a starting point in assess",
+      "url": "https://ably.com/disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Abusix",
+      "field": "status",
+      "quote": "e hard for us to act on. What to expect Acknowledgement right after you report, by email. A response from a person within 5 business days. The outcome, and any reward, once the fix is live. If we need to fix something, we tell you the result after the fix is deployed, not before. A short status upda",
+      "url": "https://abusix.com/security/disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Across Protocol",
+      "field": "status",
+      "quote": "r definition of good faith in the context of finding and reporting vulnerabilities, as well as what you can expect from us in return. Across offers substantial rewards for discoveries that can prevent the loss of assets, the freezing of assets, or harm to users. To be eligible for a bounty, a bug mu",
+      "url": "https://docs.across.to/introduction/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "AdsPower",
+      "field": "status",
+      "quote": "ivity that harms systems, users, or business. If accidental actions occur, immediately: Delete local data Restore services Report to reviewers 6. Vulnerability Reward Standards Vulnerability Unit Price List: USD, excluding tax. (Subject to dynamic adjustment based on circumstances) Severity Critical",
+      "url": "https://www.adspower.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Advin Servers",
+      "field": "status",
+      "quote": "exploit Issues that require a compromised device or physical access to the victim's device Other Bugs Bugs that are not security issues are also eligible for a reward. For example: Billing errors, such as being charged the wrong amount or a renewal being calculated incorrectly A way to get a service",
+      "url": "https://advinservers.com/docs/information/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "AfterQuery",
+      "field": "status",
+      "quote": "ument.documentElement.setAttribute('data-page-mode', \"none\"); On this page Back to top Try this first How to report a bug Copy and paste this template Security bug bounty Where to send it AfterQuery Support Report a Bug Copy page Copy page Copy page Copy page Found something broken? Try the quick fi",
+      "url": "https://docs.afterquery.com/report-a-bug",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Aghanim",
+      "field": "status",
+      "quote": "y 3. Scope 4. Out of Scope 5. Examples of in-scope vulnerabilities 6. Rules of engagement 7. Testing guidelines 8. Reporting a vulnerability 9. Safe Harbor 10. Rewards 11. Duplicate Reports 12. Payouts 13. Disclosure Policy 14. Contact 15. Submit a report 16. Revision history Policy version: 2026-08",
+      "url": "https://support.aghanim.com/bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "AirVPN",
+      "field": "status",
+      "quote": "out a working exploit against our services Credentials stolen from users' devices, for example infostealer logs SPF, DKIM and DMARC configuration Rate limiting Reward Amounts Only very high risk and critical vulnerabilities are eligible for a bounty. The severity is assessed by AirVPN, case by case,",
+      "url": "https://airvpn.dev/security_policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Alaan",
+      "field": "status",
+      "quote": "cknowledgement of the report Transparency throughout the process Adequate mitigation of the issue Entry in the Hall of Fame for accepted reports (if preferred) Monetary reward for qualified reports as per the following criteria Report a Vulnerability Severity Rating & Reward Severity Vulnerability (",
+      "url": "https://www.alaan.com/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "AlgoNexus",
+      "field": "status",
+      "quote": "money and broker access 02 Platform controls 03 Support access you can see 04 Assurance roadmap 05 If something goes wrong 06 Responsible disclosure policy 07 Bug bounty Contents 01 Your money and broker access 02 Platform controls 03 Support access you can see 04 Assurance roadmap 05 If something g",
+      "url": "https://www.algonexus.trade/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Amartha",
+      "field": "identity_verification",
+      "quote": "rotection — Art. 4(2) UU PDP): • National ID (NIK/KTP) number & Family Card (KK) number • Biometric data (KTP photo, selfie/liveness verification, fingerprint) • Personal financial data (balance, transaction history, loan amount/status, credit score) • Ba",
+      "url": "https://amartha.com/en/security",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Amartha",
+      "field": "status",
+      "quote": "artha.com/en/business/institutional-investments\"},{\"@type\":\"SiteNavigationElement\",\"position\":7,\"name\":\"Karir\",\"url\":\"https://amartha.com/en/career\"}]} Amartha Bug Bounty Program Amartha’s official Bug Bounty Program invites security researchers to identify and responsibly disclose security vulnerab",
+      "url": "https://amartha.com/en/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "American Space & Intelligence Corporation (ASIC)",
+      "field": "status",
+      "quote": "urrentScript.parentElement.classList.add(\"site-js\"); Intelligence Haytham Research Kanzi Glaisher Company Careers Terms of service Privacy policy Subprocessors Bug bounty Investors Intelligence Haytham Research Kanzi Glaisher Company Careers Terms of service Privacy policy Subprocessors Bug bounty I",
+      "url": "https://spaceintel.us/legal/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "AmpCode.com",
+      "field": "status",
+      "quote": "ase report findings to us. However, due to LLMs’ inherent nature and Amp’s code execution capabilities, these vulnerabilities aren’t typically eligible for bug bounty rewards. Assets not related to Amp, or not owned by Amp. Automated scanner output without a working proof of concept. Missing securit",
+      "url": "https://ampcode.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "ArionPay",
+      "field": "status",
+      "quote": "Bug bounty: report a security problem | ArionPay {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://arionpay.com/#organization\",\"name\":\"ArionPay\",\"alternateName\":[\"Arion Pay\",\"ArionPay.com\"],\"url\":\"https://arionpay.co",
+      "url": "https://arionpay.com/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "ArkanSoar",
+      "field": "status",
+      "quote": "Bug Bounty Program | ArkanSoar ArkanSoar How it works Pricing FAQ About Contact Log in Apply for beta access ArkanSoar Bug Bounty Program Help us find and fix real issues. Verified reports are rewarded in cash, categorised by severity, and paid after the fix is confirmed. Overview The ArkanSoar Bug ",
+      "url": "https://www.arkansoar.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Aspora",
+      "field": "status",
+      "quote": "lities in Aspora's systems. In return, we commit to reviewing every valid report, fixing confirmed issues quickly, recognising the researchers who help us, and rewarding qualifying findings. This document explains what is in scope, how to report, how we assess severity, what we pay, and the terms th",
+      "url": "https://www.aspora.com/report-vulnerability",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Asterix",
+      "field": "status",
+      "quote": "build's Stripe payment sheet sends Stripe its own analytics when used)\"]} {\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://asterix-app.com/bug-bounty#webpage\",\"url\":\"https://asterix-app.com/bug-bounty\",\"name\":\"Asterix* Bug Bounty: Security Research Programme and Rewards\",\"descriptio",
+      "url": "https://asterix-app.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "AuditBase",
+      "field": "status",
+      "quote": "Bug Bounty Get $100 in free credits when you sign up Products Smart Contract Scanner Continuous Monitoring Compliance Reporting Solutions For Banks & Custodians For Asset Managers For Web3 Founders Pricing Resources",
+      "url": "https://www.auditbase.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Aurasell",
+      "field": "status",
+      "quote": "ell’s Security Team strives to: Acknowledge and triage all valid reports within 10 business days Transparently assess and communicate the security impact Issue bounty payments within 20 business days after remediation (excluding extenuating circumstances) Close reports as Not Applicable (N/A) only w",
+      "url": "https://www.aurasell.ai/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Automox",
+      "field": "status",
+      "quote": "you can expect from Automox What Automox requires of you Rules of engagement Reporting guidelines In-scope Systems and Services Non-qualifying vulnerabilities Monetary rewards Safe Harbor Introduction At Automox, we deeply value the importance of security research and the significant contributions i",
+      "url": "https://www.automox.com/platform/security/responsible-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "BNB Chain",
+      "field": "identity_verification",
+      "quote": "Reporters must complete KYC verification before the bounty payment is issued.",
+      "url": "https://www.bnbchain.org/en/blog/bnb-chain-bug-bounty",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "BNB Chain",
+      "field": "status",
+      "quote": "Vulnerability Rating Criteria | BNB Chain Bug Bounty BNB Chain Bug Bounty Home Submit a Bug Scope & Policy VRC Log in Program Rules Vulnerability Rating Criteria Understand the severity levels and rating methodology used to assess reported vulnerabilities. Submit a Bug Vulnerability Rating Criteria ",
+      "url": "https://bugbounty.bnbchain.org/vrc",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Bankera",
+      "field": "status",
+      "quote": "ayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-86HF43VJV7', {\"anonymize_ip\":true,\"send_page_view\":false}); } Bug Bounty Program | Bankera Personal Account Card Pricing Business Account Card Payment gateway Loans Solutions Pricing Fintech White-label",
+      "url": "https://bankera.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Bankr",
+      "field": "status",
+      "quote": "Refer to the Bug Bounty & Vulnerability Policy for the authoritative and complete terms. How to report ​ File a report at the Bankr Help Center (Request Type: Bug Bounty / Vulnerability ) with a clear, step-by-step reproduction, a working proof of concept, and the accounts and wallet addresses you t",
+      "url": "https://docs.bankr.bot/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Bentley",
+      "field": "identity_verification",
+      "quote": "currently subject to international sanctions. Bentley System’s legal department fails to associate researcher’s PayPal email address and the identity; meaning that you cannot get the reward to somebody’s else account. **Note that multiple instances of the sam",
+      "url": "https://www.bentley.com/en/legal/bug-bounty-report/",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Bentley",
+      "field": "payout_table",
+      "quote": "Compensation table publishes ranges per vulnerability type, $100-$1,200.",
+      "url": "https://www.bentley.com/en/legal/bug-bounty-report/",
+      "value": {
+        "broken_access_control": 900,
+        "business_logic": 500,
+        "cors": 400,
+        "cross_site_scripting": 400,
+        "csrf": 500,
+        "dll_hijacking": 100,
+        "hyperlink_injection": 100,
+        "identification_authentication": 900,
+        "idor": 900,
+        "open_redirect": 300,
+        "other": 600,
+        "remote_code_execution": 1200,
+        "secrets_exposure": 1000,
+        "security_misconfiguration": 500,
+        "sensitive_data_exposure": 400,
+        "session_management": 400,
+        "sql_injection": 1000
+      }
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Bentley",
+      "field": "status",
+      "quote": "d as duplicates. (e.g. dev-*-bentley.com, qa- dev-*-bentley.com, prod- dev-*-bentley.com) The reports of the same issue in different deployment regions are not rewarded and closed as duplicates. (e.g. *.us.bentley.com, *.eus-bentley.com, *.in.-*-bentley.com) Multiple instances of the same issue will",
+      "url": "https://www.bentley.com/legal/bug-bounty-report",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Betterteam",
+      "field": "status",
+      "quote": "Betterteam Bug Bounty Program addEventListener('load', function() { var i = document.createElement('img'); i.src = 'https://px.betterteam.com/assets/b-icon.png?v=' + Date.now() + '&u=' + encodeURIComponent(window.location.href) + '&r=' + encodeURIComponent(document.referrer || ''); i.style.display =",
+      "url": "https://www.betterteam.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Beyond Memory",
+      "field": "status",
+      "quote": "retion and reflect the demonstrated impact, the severity (assessed with CVSS v3.1), and the quality of your report. The figures below are the maximum (\"up to\") reward for each severity tier and apply only to original, in-scope findings with a working proof of concept. Severity CVSS v3.1 Reward (up t",
+      "url": "https://beyondmemory.io/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Billie",
+      "field": "status",
+      "quote": "extortion; unauthorised persistence or lateral movement; or activities exceeding what is reasonably necessary to validate a security issue. 8. Recognition and Rewards Billie may, at its discretion, offer monetary rewards, public recognition, or other acknowledgements for valid and impactful security",
+      "url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Birdview",
+      "field": "status",
+      "quote": "examples Templates Publications Events Birdview tutorials Step-by-step guidance for setting up and using Birdview. Log in Book a Demo Get Started Vulnerability Reward Program Program Overview The security of our users and their data is paramount to Birdview. That’s why we encourage ethical vulnerabi",
+      "url": "https://birdviewpsa.com/company/vulnerability-reward-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "BisectHosting",
+      "field": "status",
+      "quote": "ure process. Our security team reviews each valid report to verify the vulnerability, understand its potential impact, and determine whether it qualifies for a bounty. Researchers receive clear communication throughout the process, and eligible reports are rewarded based on our Rewards & Payout Stru",
+      "url": "https://www.bisecthosting.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "BitClout Wallet",
+      "field": "status",
+      "quote": "Bug Bounty · BitClout Wallet {\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"url\":\"https://bitcloutwallet.com/bug-bounty\",\"name\":\"Bug Bounty · BitClout Wallet\",\"description\":\"Up to $250,000 for critical vulnerabilities. Responsible-disclosure program with public scope and clear payout tiers.\",\"i",
+      "url": "https://bitcloutwallet.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Bitfinex",
+      "field": "status",
+      "quote": "Bitfinex | Bug Bounty Program (self.__next_s=self.__next_s||[]).push([\"/vendor/u2f-api.js\",{}]) requestAnimationFrame(function(){$RT=performance.now()}); Trade Earn Learn Our products More English Trade Institutional Exchange OTC API Earn Lending Staking Learn Newsletters and information About us An",
+      "url": "https://www.bitfinex.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "BlancVPN",
+      "field": "status",
+      "quote": "rewarded. Found a vulnerability? Send your report to security@blancvpn.com Copy email Important Program rules Submission requirements, assessment criteria and reward process. Before submitting a vulnerability report, please read the following documents: Vulnerability disclosure policy explains accep",
+      "url": "https://blancvpn.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Bloomsbury Health",
+      "field": "identity_verification",
+      "quote": "d promptly via international bank transfer or Wise to an account held in the researcher’s verified legal name, settled within 30 days of receiving an agreed invoice quoting your assigned Bloomsbury Health case reference",
+      "url": "https://www.bloomsburyhealth.org/vulnerability-disclosure",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-23",
+      "company": "Bloomsbury Health",
+      "field": "payout_table",
+      "quote": "P1 (Critical) & P2 (High) Bounties and Legal Safe Harbour Remain Fully Open: Throughout our holiday engineering sprint, help@bloomsburyhealth.org remains actively monitored, Legal Safe Harbour protection remains in full force, and verified, non-duplicate P1 ($3,500 – $4,500) and P2 ($1,500 – $2,500)",
+      "url": "https://www.bloomsburyhealth.org/vulnerability-disclosure",
+      "value": {
+        "critical": 4500,
+        "high": 2500,
+        "informational": 30,
+        "low": 225,
+        "medium": 750
+      }
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Bloomsbury Health",
+      "field": "status",
+      "quote": "engineering sprint, help@bloomsburyhealth.org remains actively monitored, Legal Safe Harbour protection remains in full force, and verified, non-duplicate P1 ($3,500 – $4,500) and P2 ($1,500 – $2,500) disclosures continue to qualify for full bounty rewards. Temporary Pause on P3 (Medium) & P4 (Low) ",
+      "url": "https://www.bloomsburyhealth.org/vulnerability-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "BlueMail",
+      "field": "status",
+      "quote": "nside the apps through crafted input. Something else severe? If it puts user data or accounts at real risk, we want to hear about it. When in doubt, report it. Rewards Paid by severity. Severity is assessed with you during triage, based on impact and exploitability. Low Minor issues with limited imp",
+      "url": "https://bluemail.me/bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Borderless",
+      "field": "status",
+      "quote": "cument.querySelector(`[carousel-id=\"${f.currentTarget.getAttribute('carousel-id')}\"]`); y(p); let $ = Math.floor(S.scrollWidth * (p / S.children.length)); o(S, $, !0); }); }), l.addEventListener('scroll', (m) => { n(() => { let p = document.querySelector(`[carousel-id=\"${m.target.getAttribute('carou",
+      "url": "https://www.hireborderless.com/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Braavos",
+      "field": "status",
+      "quote": "wap Tokens Deposit crypto Connect to Starknet dApps Support FAQ Discord Support Company Blog Media Kit Download Back to the Blogs Braavos Nation Braavos Wallet Bug Bounty Program The Braavos Bug Bounty Program invites security researchers and ethical hackers to enhance the security of our crypto wal",
+      "url": "https://www.braavos.app/braavos-wallet-bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Byte Federal",
+      "field": "status",
+      "quote": "if (/SamsungBrowser/i.test(navigator.userAgent)) { document.documentElement.classList.add(\"samsung-browser\"); } Security Bug Bounty: Earn Up to $20K | Byte Federal [{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Byte Federal Security Bug Bounty Program\",\"description\":\"Report vulnerabilit",
+      "url": "https://www.bytefederal.com/security-bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "ByteExchange",
+      "field": "identity_verification",
+      "quote": "High fix Within 30 days Medium fix Within 60 days Reward payout Within 30 days of the fix Payouts of 1,500 USDT or more need identity verification. Recognition Researchers who report valid issues can be listed on the Hall of Fame , with their consent. FAQ",
+      "url": "https://bexc.io/help/bug-bounty",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "ByteExchange",
+      "field": "status",
+      "quote": "ByteExchange Bug Bounty: Rewards up to 10,000 USDT | BEXC Help Center { \"@context\": \"https://schema.org\", \"@type\": \"Organization\", \"@id\": \"https://bexc.io/#organization\", \"name\": \"Byte Exchange\", \"alternateName\": \"BEXC\", \"url\": \"https://bexc.io\", \"l",
+      "url": "https://bexc.io/help/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "CAKE.com",
+      "field": "status",
+      "quote": "up via email regarding report status. We review every report thoroughly, and you will receive a response as soon as our team processes it. Payment Options for Bug Bounty Claims US‑Based Researchers We can only pay you via ACH (direct deposit) or by check. Please include the following information in ",
+      "url": "https://security.cake.com",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "CYBORA",
+      "field": "status",
+      "quote": "via react-helmet-async, and the same values are also rendered server-side-equivalent through the /api/seo/:slug/:lang endpoint. --> Report a vulnerability, get rewarded — €10 to €1,000 { \"@context\": \"https://schema.org\", \"@type\": \"Organization\", \"@id\": \"https://cybora.tech/#organization\", \"name\": \"C",
+      "url": "https://cybora.tech/resources/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Care GP",
+      "field": "status",
+      "quote": "Security and Bug Bounty | Care GP (self.__next_s=self.__next_s||[]).push([0,{\"children\":\"!function(f,b,e,v,n,t,s)\\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\\nn.queue=[];t=b.c",
+      "url": "https://www.caregp.com.au/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "CareEvolution",
+      "field": "status",
+      "quote": "vulnerability reports, and how long we ask security researchers to wait before publicly disclosing vulnerabilities. This policy also describes CareEvolution’s bug bounty program: what systems are in scope, what sorts of testing are permissible, and the per-impact monetary award ranges for reported v",
+      "url": "https://careevolution.com/trust/security-research",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Chesscast",
+      "field": "identity_verification",
+      "quote": "nt. You are responsible for applicable taxes. You may submit under a pseudonym. Payment requires sufficient identity and payment information, and must be permitted by applicable law. Reports submi",
+      "url": "https://security.chesscast.tv",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Chesscast",
+      "field": "status",
+      "quote": "Security & bug bounty program | Chesscast Skip to content Chesscast Request an invitation ↗ Security at Chesscast Help keep Chesscast secure. Found a security vulnerability in Chesscast? Request an invitation, then report it to us privately. We pay only for working proof of a real threat. Participat",
+      "url": "https://security.chesscast.tv",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "City-Data.com",
+      "field": "status",
+      "quote": "-Data.com website. If you’re looking for non-security related issue reporting, please visit: www.city-data.com/contacts.html Hall of Fame We have paid out over $22,400 in our bounties and consolation prizes - congratulations to everybody who has participicated! # Researcher Bounties @neutrinoguy $6,",
+      "url": "https://www.city-data.com/bug-bounty.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "TidyShot",
+      "field": "status",
+      "quote": "Security & Legal TidyShot Security Bug Bounty Program EULA TidyShot Cloud Terms of Service Privacy Policy Slack App Privacy Policy Subprocessors DPA Licenses Bug Bounty Program Last update: November 23, 2026 TidyShot team looks forward to working with independent security researchers. As long as ",
+      "url": "https://tidyshot.com/disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "ClickTime",
+      "field": "status",
+      "quote": "* 16); // 5rem menuParent.scrollTo({ top: target, behavior: 'smooth' }); }, 500); }); }); }); Explore all policies Explore all policies Security Vulnerability Reward Program Last revised: 12/5/2025 Table of contents Heading 2 Rewards ClickTime will determine the severity of the reported issue. Criti",
+      "url": "https://s41153.pcdn.co/policy/security-reward-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Coda Payments",
+      "field": "status",
+      "quote": "tore Build your webstore instantly Coda Distribution Scale globally with full control Coda Consumer Platforms Instant global distribution Giftcloud B2B digital rewards platform Solutions Back Industries Mobile & Online Gaming Creator Economy Digital Entertainment EdTech & Online Learning eSIM & Digi",
+      "url": "https://www.coda.co/policy/coda-payments-vulnerability-disclosure-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "CodeRabbit",
+      "field": "status",
+      "quote": "available for less than 30 days Financial Transaction Testing Guidelines Use low-value transactions only. Testing involving financial payments must not exceed $200 USD. High-value transaction testing is not permitted. Testing using larger payment amounts may be considered out of scope and may result",
+      "url": "https://www.coderabbit.ai/vulnerability-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Coinpayments",
+      "field": "status",
+      "quote": "Vulnerability Disclosure & Bug Bounty Program | COINPAYMENTS WebFont.load({ google: { families: [\"Inter:300,400,500,600,700,800\"] }}); !function(o,c){var n=c.documentElement,t=\" w-mod-\";n.className+=t+\"js\",(\"ontouchstart\"in o||o.DocumentTouch&&c instanceo",
+      "url": "https://www.coinpayments.net/vulnerability-disclosure-bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "CreateSolana",
+      "field": "identity_verification",
+      "quote": "s our Responsible Disclosure Policy. 5. Identity Requirements Anonymous reports accepted. No KYC required for bug bounty reports. For payouts above $1,000, we may request a wallet address for payment. 6. Contact Security reports:",
+      "url": "https://www.createsolana.com/legal/safe-harbor",
+      "value": "not-required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "CreateSolana",
+      "field": "status",
+      "quote": "s for drained protocol funds. Whitehats who discover a vulnerability that could lead to user fund loss should report via our Responsible Disclosure Policy . 4. Bounty Terms Bounties are evaluated on a case-by-case basis. Typical ranges: Severity Bounty (USD equivalent in SOL) Critical $1,000 – $10,0",
+      "url": "https://www.createsolana.com/legal/safe-harbor",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "CryptoShield",
+      "field": "status",
+      "quote": "high, 1 medium (remediated), 2 low (remediated). Final score: 9.4/10. Protocol version: v2.4 Date: Q2 2024 Report ID: QSP-TF-2024-031 View full report → Active Bug Bounty Program CryptoShield operates a continuous bug bounty program for responsible disclosure of security vulnerabilities. Rewards are",
+      "url": "https://www.cryptoshield.live/security.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "CryptoSwapPro",
+      "field": "status",
+      "quote": "eviewCount\":\"12847\",\"bestRating\":\"5\"}} 🛡️ SECURITY & TRUST REPORT How We Keep Your Crypto Safe We've been running since 2019. In that time we've processed over $2.4 billion in exchanges and haven't had a single security incident . Here's what actually happens to your money. Short answer: CryptoSwapP",
+      "url": "https://www.cryptoswappro.io/trust",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Cryptorio",
+      "field": "status",
+      "quote": "trading with up to 125x leverage\",\"priceCurrency\":\"USD\"}} Skip to main content Buy crypto Trade Markets Earn Institutions More Log in Sign up Home · Features · Bug Bounty Program Bug Bounty Program we pay for findings. Help us keep Cryptorio safe. We pay competitively for responsibly disclosed secur",
+      "url": "https://www.cryptorio.com/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "CubePath",
+      "field": "status",
+      "quote": "e affected URL or endpoint, steps to reproduce and a proof of concept. Your report reaches our support team directly.\"}},{\"@type\":\"Question\",\"name\":\"Do you pay monetary rewards?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Valid, in-scope reports earn a cash reward based on severity, from $25 fo",
+      "url": "https://cubepath.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "DRIVUNO",
+      "field": "status",
+      "quote": "ucture Metadata Policy Infrastructure & Providers Subprocessors Retention & Deletion GDPR & Compliance Email Authenticity Transparency Vulnerability Disclosure Bug Bounty Open-Source Crypto Release Transparency Incident Response Security Changelog Security Roadmap Uptime & Status Glossary FAQ Coordi",
+      "url": "https://drivuno.com/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Danny Wallet",
+      "field": "status",
+      "quote": "code execution, and authentication or signing flaws. Also welcome: phishing-protection bypasses, address-spoofing, and serious data-leak or privacy issues. 3 . Reward Tiers Critical (key/fund compromise, RCE): up to $10,000. High (signing bypass, serious data exposure): $1,000–$5,000. Medium (meanin",
+      "url": "https://www.dannywallet.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Dashverse",
+      "field": "status",
+      "quote": "Hiring ★ Security Bug Bounty Program Dashverse welcomes security researchers to disclose vulnerabilities responsibly. This page outlines the rules, scope, and rewards for participating in our program. Policy Dashverse is on a mission to re-invent how stories are created and consumed using generative",
+      "url": "https://www.dashverse.ai/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "DeFi Intel",
+      "field": "status",
+      "quote": "disclosure of public-by-design data, header weaknesses without exploitable impact, open redirect on a parameter that does not chain to a higher-severity issue. Bug bounty (pre-launch) The bounty programme is currently pre-launch . We accept and triage reports today, but monetary payouts are not yet ",
+      "url": "https://defi-intel.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Deeper Network",
+      "field": "status",
+      "quote": ")===n)return o.index}return-1},Ir=(t,e,n)=>{let o=!0,r;try{r=Or(t)}catch{o=!1,r=`${t}`}let c={__proto__:null},i=!1,d=(_,b)=>{let w=!b;$.lastIndex=_;for(let D=R($,r);D;D=R($,r)){if(D[2])return $.lastIndex;if(!w&&A(D[3])===\"shadowrootmode\"){w=!0;let te=D[4]??D[5]??D[6];if(te!==void 0&&Mr(te)){let mn=r",
+      "url": "https://deeper.io/pages/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Delta Exchange",
+      "field": "status",
+      "quote": "t of the activation email. NOTE : Once a vulnerability is found please file a submission immediately. Our security team will investigate and assess the impact. Reward range Focus areas qualifying for reward User Data / User information Leaks through our platform Injection attacks (Server/Client side",
+      "url": "https://global.delta.exchange/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-23",
+      "company": "DepiPay",
+      "field": "payout_table",
+      "quote": "| Critical | SQL injection, RCE, remote file inclusion, privilege escalation, unauthorized wallet access | $1,000+",
+      "url": "https://depipay.com/bug-bounty.html",
+      "value": {
+        "critical": 1000,
+        "high": 500,
+        "low": 100,
+        "medium": 250
+      }
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "DepiPay",
+      "field": "status",
+      "quote": "Bug Bounty and Vulnerability Disclosure — DepiPay !function(){var c=document.createElement(\"meta\");c.httpEquiv=\"origin-trial\",c.content=\"A/0V7cshC4Ar0NIAug/NehDe2EajWGRBxcC8KxCGvHXtlPM+1wF/Frtv2MQ2Br1ffc6qtsBO/5chtpFRUQnaKQcAAAByeyJvcmlnaW4iOiJodHRw",
+      "url": "https://depipay.com/bug-bounty.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Deskpro",
+      "field": "status",
+      "quote": "e us an opportunity to correct a vulnerability before publicly disclosing it. Deskpro awards bounties based on severity and impact based on our own discretion. Reward values as of 14:00 BST, September 24, 2026 Critical: Awards up to $1,850. Examples: Remote Code Execution, SQL Injection High: Awards",
+      "url": "https://www.deskpro.com/security/responsible-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Dialhard",
+      "field": "status",
+      "quote": "e vulnerability, its impact, and the quality of the report. Dialhard.com will determine the severity at its discretion. Severity Description Examples Potential Reward Range* Critical Remote Code Execution (RCE), SQL Injection, Full Account Takeover of other users/admins, Payment Bypass, Toll Fraud (",
+      "url": "https://dialhard.com/bug_bounty.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Digiteal",
+      "field": "status",
+      "quote": "window.BUILD_KEY=\"JSM_ATLASPACK_855e776_prod-east\";window.JSD_CUSTOMER_PORTAL_BUILD_VERSION={\"buildKey\":\"JSM_ATLASPACK_855e776_prod-east\",\"commit\":\"\"}; window.performance && window.performance.mark && window.performance.mark(\"jsd.performance.profile.customer.portal.begin.head\"); Jira Service Managem",
+      "url": "https://support.digiteal.eu",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Distributed Systems",
+      "field": "status",
+      "quote": "Paid Bug Bounty — Distributed Systems Object.assign(((self[Symbol.for(\"vinext.navigationRuntime\")]??={bootstrap:{routeManifest:null},functions:{}}).bootstrap.rsc??={rsc:[]}),{params:{},nav:{\"pathname\":\"/bug-bounty\",\"searchParams\":[]}}) Skip to content Distributed Systems Products Research People Wri",
+      "url": "https://www.distributed.systems/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Divar",
+      "field": "status",
+      "quote": "برنامهٔ باگ‌بانتی دیوار قلمرو جدول پاداش شکارچی‌ها قوانین گزارش آسیب‌پذیری برنامهٔ باگ‌بانتی دیوار آسیب‌پذیری‌های دیوار رو گزارش کن و جایزه بگیر :) گزارش آسیب‌پذیری قبل از ثبت آسیب‌پذیری حتما کل محتوای این صفحه را مطالعه کنید آخرین به‌روزرسانی: ۲۳ آذر ۱۴۰۵ گزارش‌های دریافتی ۳۵۰+ مجموع جوایز تا امروز",
+      "url": "https://divar.ir/bugbounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "DoiT",
+      "field": "status",
+      "quote": "controls: Existing security measures that prevent or limit the potential impact. A technically valid vulnerability may be acknowledged without qualifying for a monetary reward where the assessment establishes that it does not pose a meaningful business risk. Newly Disclosed and Zero-Day Vulnerabilit",
+      "url": "https://help.doit.com/docs/vendor-information/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Energy EXCH",
+      "field": "status",
+      "quote": "qualified You may not disclose vulnerabilities publicly or to other 3rd parties before they are fixed You may not disclose communication with our internal team Rewards Rewards for vulnerabilities are determined based on several factors such as impact, risk, and severity. We use the following guideli",
+      "url": "https://www.energyexch.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Engineparse",
+      "field": "status",
+      "quote": "Security & Bug Bounty · Engineparse Engineparse Pricing Docs Market Contact Log in Sign up Security & Bug Bounty Found a security problem? Write to [email protected] . Valid reports earn Engineparse balance, from €10 to €150. Test only with your own accounts, and don’t touch other people’s data or m",
+      "url": "https://eparser.cc/legal/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Entratus",
+      "field": "status",
+      "quote": "2 Assessment Our security team will review your submission and determine severity. 3 Fix & Validation We'll work to remediate the issue and confirm the fix. 4 Reward & Thanks If your report qualifies, we'll issue a bounty and acknowledge your contribution. Reward Guidelines Severity Example Reward R",
+      "url": "https://www.entratus.us/bugbounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Ethereum Foundation",
+      "field": "identity_verification",
+      "quote": "m is OK, but will make you ineligible for ETH rewards. To be eligible for ETH rewards, we require your real name and a proof of your identity to be sent, encrypted using PGP on our secure drop website, to our legal team at the Ethereum Foundation who",
+      "url": "https://ethereum.org/bug-bounty/",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Ethereum Foundation",
+      "field": "status",
+      "quote": "Ethereum Bug Bounty Program | ⁦ethereum.org⁩ !function(){try{var d=document.documentElement,c=d.classList;c.remove('light','dark');var e=localStorage.getItem('theme');if('system'===e||(!e&&true)){var t='(prefers-color-scheme: dark)',m",
+      "url": "https://ethereum.org/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Ethos",
+      "field": "status",
+      "quote": "Bug Bounty | Ethos Whitepaper window.StarlightThemeProvider = (() => { const storedTheme = typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'); const theme = storedTheme || (window.matchMed",
+      "url": "https://whitepaper.ethos.network/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Eulen",
+      "field": "status",
+      "quote": "\"title\":\"Security - Eulen\",\"description\":\"Eulen bug bounty program: how to report a vulnerability in the DePix API, what is in scope, the testing rules and the reward for each severity.\"},\"pt-br\":{\"title\":\"Segurança - Eulen\",\"description\":\"Programa de bug bounty da Eulen: como reportar uma vulnerabi",
+      "url": "https://eulen.app/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Euronodes",
+      "field": "status",
+      "quote": "Security Bounty - Euronodes Quick Docs __md_scope=new URL(\"../..\",location),__md_hash=e=>[...e].reduce(((e,_)=>(e JSON.parse(_.getItem(t.pathname+\".\"+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathna",
+      "url": "https://kb.euronodes.com/bounties/security-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Exponent",
+      "field": "status",
+      "quote": "ct 2024 Offside Labs exponent_core Oct 2024 OtterSec kamino_lend_standard Sep 2024 OtterSec marginfi_standard Sep 2024 OtterSec exponent_core Sep 2024 Exponent Bug Bounty Program Exponent offers a bug bounty program with rewards of up to $300,000 for critical vulnerabilities. Our goal is to encourag",
+      "url": "https://docs.exponent.finance/user-documentation/audits-bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "FennecHosting",
+      "field": "status",
+      "quote": "ting\", \"item\": \"https://fennechosting.com/en/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Bug bounty programme\", \"item\": \"https://fennechosting.com/en/bug-bounty/\"}]} Fennec Hosting Game servers Support Support ticket Answer within 24 hours Live-Chat Daily 12:00 to 24:00 (CET) Email [email prot",
+      "url": "https://fennechosting.com/en/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Find The Breach",
+      "field": "status",
+      "quote": "er for activities conducted in compliance with this policy, we will take steps to make it known that the researcher’s actions were authorized by FindTheBreach. Rewards We offer recognition and rewards based on severity: Critical $1,000 – $5,000 High $500 – $2,500 Medium $200 – $1,000 Low $50 – $250 ",
+      "url": "https://www.findthebreach.com/responsible-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Fintual",
+      "field": "status",
+      "quote": "he scope of this policy: - fintualist.com - store.fintual.cl ## Bounties **We** will determine the impact of your reported bug. Broadly speaking, these are the rewards that we give: | Business Impact | Bounty range [USD] | | ---------------- | ------------------ | | LOW | [100, 249] | | MEDIUM | [25",
+      "url": "https://fintual.com/security-policy.txt",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Flux",
+      "field": "status",
+      "quote": "submissions, none severity issues and spam. Please note that we have the right to remove you from the bug bounty program and disqualify you from receiving any bounty rewards if you are in violation of any national, state, or local law or regulation. Qualifying Bugs The following list is by no means ",
+      "url": "https://runonflux.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Foundation",
+      "field": "status",
+      "quote": "s good-faith research that follows this policy. Activity that is illegal, harms users, or goes beyond what is needed to demonstrate an issue is not authorized. PAYOUT TABLE Web security bug bounty rewards. Bugs related to Passport products and Envoy are handled case-by-case and are separate from the",
+      "url": "https://foundation.xyz/responsible-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Foxy",
+      "field": "identity_verification",
+      "quote": "lowing methods: PayPal, Wise, USDC. Do you need ID, tax forms or an NDA before paying? We require a legal name, country, and payment details. Which channel should I use? Email security@foxy.io , for every kind of finding",
+      "url": "https://www.foxy.io/security-contact",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Foxy",
+      "field": "status",
+      "quote": "endent security researchers to find and fix weaknesses before attackers do. If you believe you've found a security issue in Foxy, we want to hear about it, and we pay for real findings. This page is our vulnerability disclosure policy. Read it in full, along with our Known Issues and Exclusions , be",
+      "url": "https://www.foxy.io/security-contact",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Fusiora",
+      "field": "status",
+      "quote": "rc/utils/bootLoader.js (que también lo reutiliza al navegar). Mismo aspecto que RouteFallback (src/app.jsx). CSS inline: style-src permite 'unsafe-inline'. --> Bug Bounty Program — Rewards up to €1,000 | Fusiora {\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://fusiora.com/#orga",
+      "url": "https://fusiora.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Fyxer",
+      "field": "status",
+      "quote": "ccessible files or directories without sensitive data exposure Missing security headers that do not result in a tangible vulnerability Vulnerability Severity & Rewards We evaluate and reward vulnerabilities based on their severity and impact: Severity Example Impact Reward Range Critical Remote code",
+      "url": "https://www.fyxer.com/vulnerability-disclosure-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Gaokey",
+      "field": "status",
+      "quote": "ttacks Physical device attacks Denial of service (DoS/DDoS) Reports from automated scanners without proof of concept Issues in dependencies outside our control Bug Bounty Program Status: Pre-Mainnet — Bounty program activates at mainnet launch. Upon mainnet launch, Gaokey will operate a formal bug b",
+      "url": "https://key.gao.global/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Gemini",
+      "field": "identity_verification",
+      "quote": "her: * Have an active and verified Gemini account OR * Share a supported wallet address * Provide documentation to verify your identity such as a valid government-issued photo ID Vulnerability Ratings Critical severity issues present a direct an",
+      "url": "https://www.gemini.com/.well-known/security.txt",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Gemini",
+      "field": "status",
+      "quote": "sion (SLA 15 business days) 4. Gemini security sends response with determination, if deemed a vulnerability, notification includes severity level and amount of reward. 5. For security vulnerabilities, Gemini will send the reward (SLA 30 business days) Payouts Payout eligibility and amounts are decid",
+      "url": "https://www.gemini.com/.well-known/security.txt",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Gifty",
+      "field": "status",
+      "quote": "plement changes if necessary. We may ask you to verify this for us. If we cannot meet this timeline in exceptional situations, we will communicate this to you. Bug Bounty We want to encourage the reporting of security issues and therefore pay bug bounties for reported problems that meet the requirem",
+      "url": "https://gifty.nl/en/security/vulnerability-reward-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Gladia",
+      "field": "status",
+      "quote": "utomated scanners that generate high volumes of traffic without prior agreement Publicly disclose a vulnerability before it is resolved and coordinated with us Rewards Severity Reward Critical $2,000 High $1,000 Medium $250 Low $50 Rewards are determined by the Gladia security team based on severity",
+      "url": "https://www.gladia.io/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Glia",
+      "field": "status",
+      "quote": "m. This initiative invites skilled third-party security researchers to assist us in identifying potential vulnerabilities within our software systems. We offer rewards for reports that contribute to the enhancement of our security posture. Participation in this program helps Glia protect our custome",
+      "url": "https://www.glia.com/security-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Global",
+      "field": "status",
+      "quote": "sion is judged on its own merit, applying many factors such as severity, business function of the system, the cost to mitigate, etc. We do not guarantee that a reward will be paid and Global’s assessment of the severity of an issue and the corresponding amount of any reward, if any, will be final. T",
+      "url": "https://global.com/bug-bounty-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Gofrugal",
+      "field": "status",
+      "quote": "UGAL Disclosure Policy Reporting of a security vulnerability You will provide necessary assistance to GOFRUGAL, if required in resolving the security issue The bounty will be paid after the bug has been fixed. In the case of duplicate reports, the person who reports them first would get the bounty E",
+      "url": "https://www.gofrugal.com/bugbounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Goodgrade",
+      "field": "status",
+      "quote": "Bug Bounty Program | Goodgrade !function (w, d, t) { w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=[\"page\",\"track\",\"identify\",\"instances\",\"debug\",\"on\",\"off\",\"once\",\"ready\",\"alias\",\"group\",\"enableCookie\",\"disableCookie\"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Ar",
+      "url": "https://goodgrade.ai/info/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Govee",
+      "field": "status",
+      "quote": "n, and coordinated disclosure without affecting users, devices, data, and other third-party rights. Submitting a report does not automatically entitle you to a reward. Govee will independently decide whether to confirm the issue and whether to grant a reward, based on actual impact, reproducibility,",
+      "url": "https://security.govee.com",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "GroveX",
+      "field": "status",
+      "quote": "olume access List on GroveX Project listing application Community Vote Vote for the next GroveX listing GroveX Proof of Reserves Reserve transparency framework Bug Bounty Responsible security disclosure Learn Trading and product education Article Centre News, listings and platform updates Log in Sig",
+      "url": "https://www.grovex.io/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Gustello",
+      "field": "status",
+      "quote": "Bug bounty — up to $1,500 per vulnerability — Gustello (function(){var d=document.documentElement;d.classList.add('js-ready');setTimeout(function(){if(!d.classList.contains('rs-booted'))d.classList.remove('js-ready')},25",
+      "url": "https://www.gustello.net/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "HTC",
+      "field": "status",
+      "quote": "our products or services might be dropped from the system. For technical and customer support inquiries, please visit HTC Support . HTC does not have a public bug bounty program, nor do we provide monetary rewards for publicly reported findings. HTC will attempt to acknowledge receipt of all submitt",
+      "url": "https://www.htc.com/in/terms/product-security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-23",
+      "company": "HTX",
+      "field": "payout_table",
+      "quote": "Bounties range from $100 to $100,000, with rewards of up to $100,000 for Extreme severity vulnerabilities. Extreme issues directly impact critical assets and may cause severe business disruption, such as unauthorized access to HTX hot or cold wallet assets, funds, or wallet private keys.",
+      "url": "https://www.htx.com/bug-bounty",
+      "value": {
+        "critical": 10000,
+        "high": 5000,
+        "low": 500,
+        "medium": 1500
+      }
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "HTX",
+      "field": "status",
+      "quote": "uffix=path.charAt(path.length-1)===\"/\"?path:path+\"/\";window.location.replace(\"/\"+stored+suffix+window.location.search+window.location.hash)}catch(e){}})(); HTX Bug Bounty Program HTX Bug Bounty Program HTX is committed to being the safest financial service provider in the industry. We invite securit",
+      "url": "https://www.htx.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Halodoc",
+      "field": "status",
+      "quote": "for our team to reproduce the issue (include screenshots/Video PoC when applicable). Please include your understanding of the security impact of the issue. Our bounty payouts are directly tied to security impact, so the more detail you can provide, the better. We cannot payout after the fact if we do not have evidence and a mutual underst",
+      "url": "https://www.halodoc.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Haulvana",
+      "field": "status",
+      "quote": "bcw\"]} Platform Solution Pricing Haul-E Hardware Insights Company Get Started Contact Us Platform Solution Pricing Haul-E Hardware Insights Company Get Started Bug bounty and vulnerability disclosure Haulvana takes security seriously. We welcome responsible disclosure of vulnerabilities that help pr",
+      "url": "https://www.haulvana.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Helixbeat",
+      "field": "status",
+      "quote": "Helixbeat Bug Bounty Program Helixbeat Bug Bounty Program Objective To enhance the security of Helixbeat's digital assets by encouraging and rewarding the responsible disclosure of security vulnerabilities by external security researchers and ethical hackers. Scope This policy applies to all digital",
+      "url": "https://docs.helixbeat.com/bounty.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Hero",
+      "field": "status",
+      "quote": "const e=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;e&&document.body.addEventListener(\"load\",(function(e){const t=e.target;if(void 0===t.list.mainImage)return;if(void 0===t.list.gatsbyImageSsr)return;let a=null,n=t;for(;null===a&&n;)void 0!==n.parentNode.datase",
+      "url": "https://herohealth.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Hivelocity",
+      "field": "status",
+      "quote": "rtitions RAID Options Recovery And Resilience Backups And Rapid Restore Server Management Serial over SSH and IPMI Apps Terraform Import (For existing Devices) Bug Bounty Program Alternative Cloud Alliance Resellers And Solution Partners Reseller Docs Overview Payments Integration Options API Integr",
+      "url": "https://developers.hivelocity.net/docs/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Honest",
+      "field": "identity_verification",
+      "quote": "dang Nomor 36 Tahun 2008 Article 26 Peraturan Menteri Keuangan 112 Tahun 2025 Indonesian: KTP Bank account number Indonesians will receive the reward deducted by 2.5% as mandated and applicable by Peraturan Direktur Jenderal Pajak Nomor PER-16/PJ/2016 Article",
+      "url": "https://www.honest.co.id/en/vulnerability-disclosure-policy",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Honest",
+      "field": "status",
+      "quote": "Skip to main content How to apply Features Honest Card Explore all the features of a smarter credit card Get Started 90% approval Monthly limit increase Fees & Reward 100% refundable fee Cashback & rewards USE Tap to pay QRIS Installments Installments Control Get credit score report Promo Explore al",
+      "url": "https://www.honest.co.id/en/vulnerability-disclosure-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Hootsuite",
+      "field": "status",
+      "quote": "he General Data Protection Regulation (GDPR) . How to Report a Security Incident We take security very seriously at Hootsuite, and have an Information Security Bug Bounty program geared towards the identification and remediation of security issues. Hootsuite offers following rewards as bounty depend",
+      "url": "https://www.hootsuite.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Humming Arms",
+      "field": "status",
+      "quote": "Product bug bounty: Humming Arms | Humming Arms {\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://hummingarms.com/bug-bounty/#webpage\",\"url\":\"https://hummingarms.com/bug-bounty/\",\"name\":\"Product bug bounty: Humming Arms | Humming Arms\",\"description\":\"Humming Arms pays for valid secur",
+      "url": "https://hummingarms.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "IM Host",
+      "field": "status",
+      "quote": "ity_storage: 'granted',\\n security_storage: 'granted',\\n wait_for_update: 500\\n });\\n})();\\n \",\"id\":\"consent-defaults\"}]) EN English USD Contact us Client Area Bug Bounty Program IM Host Bug Bounty and Vulnerability Disclosure Program We pay security researchers who find and responsibly report vulne",
+      "url": "https://im-host.com/en/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Idena",
+      "field": "status",
+      "quote": "more data or explanations that you cannot find on the Idena website or in the Idena blog. 4. Apply for a referral link , share it with your community, and get rewards for successful invitations. 2. Spread the word We invite all the Idena community members to participate in Idena marketing activities",
+      "url": "https://www.idena.io/contribute",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Intersect",
+      "field": "status",
+      "quote": "nty program focused around the Core Node, Intersect maintained or sponsored projects specifically related to the function of the Cardano network. Any potential rewards are subject to approval by the Administrator. The Bug Bounty Program has been a true success, becoming a valuable asset for the Card",
+      "url": "https://committees.docs.intersectmbo.org/intersect-open-source-committee/about/paid-open-source-model-posm/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Ivy Cyber",
+      "field": "status",
+      "quote": "Vulnerability Disclosure Policy & Bug Bounty Program – Ivy Cyber var wc_add_to_cart_params = {\"ajax_url\":\"/wp-admin/admin-ajax.php\",\"wc_ajax_url\":\"/?wc-ajax=%%endpoint%%\",\"i18n_view_cart\":\"View cart\",\"cart_url\":\"https://ivycyber.com/cart/\",\"is_cart\":\"\",\"cart_redirect_after_add\":\"yes\"}; //# sourceURL",
+      "url": "https://ivycyber.com/security-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Keboola",
+      "field": "status",
+      "quote": "ws.\\n\\n## 3. How to Report\\n\\nSubmit all vulnerability reports by email to [security@keboola.com](mailto:security@keboola.com). All reports, communication, and reward processing are handled over email unless otherwise agreed.\\n\\n## 4. In-Scope Targets\\n\\nThe following production domains (and their s",
+      "url": "https://bugbounty.keboola.com",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Kosli",
+      "field": "status",
+      "quote": "com , and we’ll look at every report. Only our paying customers can test our platform, and only against their own orgs. Only our paying customers can receive a bounty payment. We have no public orgs and we don’t provide test accounts , so there’s nothing on app.kosli.com for anyone else to test agai",
+      "url": "https://www.kosli.com/vulnerability-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Kraken",
+      "field": "status",
+      "quote": "on.internalApi = configJson.internalApi || \"https://iapi.kraken.com\"; configJson.internalApi = configJson.internalApi.replace(/(\\.com|\\.zone)\\/api\\/internal/, '$1'); window.CONFIG_JSON = configJson; return configJson; }) .then((configJson) => fetch(configJson.internalApi + '/api/internal/meta', { mo",
+      "url": "https://www.kraken.com/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Kredivo",
+      "field": "status",
+      "quote": "=1\",\"width\":1538,\"height\":524,\"caption\":\"Kredivo\"},\"image\":{\"@id\":\"https:\\/\\/kredivo.id\\/#\\/schema\\/logo\\/image\\/\"}}]} controller to set in the mobile view --> Bug Bounty Program Kredivo Indonesia is a leading Indonesian fintech platform that provides digital credit and payment solutions to consumer",
+      "url": "https://kredivo.id/en/bug-bounty.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "LFG Labs",
+      "field": "status",
+      "quote": "ols Services Security Autoresearch Our Work Research Engagements Contact our team LFG Labs AG · Security research Help us find security failures. We offer paid rewards for original, reproducible vulnerabilities in the LFG-maintained software listed below. Submit a safe reproduction and explain the s",
+      "url": "https://veritylabs.dev/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Lexzur",
+      "field": "status",
+      "quote": "s Jira links Lexzur Bug Bounty Program Page Title Space Updated {0} {0} {3} {5} Created by Edgard Assaf , last updated on Nov 13, 2026 4 minute read The Lexzur bug bounty program is designed to incentivize researchers and other members of the security community to report vulnerabilities in our syste",
+      "url": "https://documentation.lexzur.com/spaces/ISSLA/pages/140902900/Lexzur+Bug+Bounty+Program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Livesport",
+      "field": "status",
+      "quote": "Livesport Bug Bounty Livesport Bug Bounty Home Rewards Rules Hall of Fame Report a Bug Help protect 1e+8 sport fans worldwide Report a Bug Program Rules Find vulnerabilities, earn rewards and become a Hall of Famer Critical Serious weakness, can allow unauthorized access or execution of malicious co",
+      "url": "https://bugbounty.livesport.eu",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "LogMeOnce",
+      "field": "status",
+      "quote": "est(id) || /sig(?:nature|pad|-pad)/.test(cls)) return true; /* 3. with \"signature\" text */ if (canvas.id) { try { var safeId = canvas.id.replace(/([\"\\\\])/g, '\\\\$1'); var lbl = canvas.ownerDocument.querySelector('label[for=\"' + safeId + '\"]'); if (lbl && /signature/i.test(lbl.textContent || '')) retu",
+      "url": "https://logmeonce.com/legal/vulnerability-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Lolli",
+      "field": "status",
+      "quote": "Lolli: Earn Bitcoin and Cash Back Rewards (function(){try{var l=window.location,p=l.pathname;if(!(p===\"/checkout\"||p.indexOf(\"/checkout/\")===0)||!l.hash){return}var m=/^#c=([A-Za-z0-9_~-]{1,256})$/.exec(l.hash);if(m){window.__lolliCheckoutCode=m[1]}window.history.replaceState(window.history.state,\"\"",
+      "url": "https://www.lolli.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Loopscale",
+      "field": "status",
+      "quote": "ly 11, 2025 Loopscale Periphery: Asset Integration Highland Security Link May 19, 2025 Loopscale V1 sec3 Private February 25, 2025 Loopscale V1 OShield Private Bug Bounty Program Loopscale offers a bug bounty program with rewards of up to $250,000. The goal of the program is to encourage security re",
+      "url": "https://docs.loopscale.com/resources/audits",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Loox",
+      "field": "status",
+      "quote": "ning in Content that a store chose to publish, and public identifiers such as store, product and review IDs Promotions the merchant sets up, such as discounts, rewards and referral programs, and how they can be used or shared Plan and paid-feature limits on your own store Short delays before removed",
+      "url": "https://loox.app/legal/loox-bug-bounty-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Lumin",
+      "field": "status",
+      "quote": "m Find security issues in Lumin to earn rewards and secure your spot in our Hall of Fame through our vulnerability disclosure program. Table of contents Policy Rewards Rules for reporting In scope Out of scope What we are looking for What we are not looking for Policy Rewards Rules for reporting In ",
+      "url": "https://www.luminpdf.com/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "LunoVPN",
+      "field": "status",
+      "quote": "transparency 131-control no-logs audit Open source Warrant canary Tor onion site Browse us over Tor Compare & company Compare VPNs vs NordVPN, Proton, Mullvad Bug bounty Anonymous signup No email, ever About LunoVPN Pricing 1 month $3.99 /month Billed monthly 3 months $3.66 /month $10.99 every 3 mon",
+      "url": "https://www.lunovpn.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "MNX",
+      "field": "status",
+      "quote": "Security bug bounty — MNX Docs Docs Overview API reference Overview Introduction How MNX works Markets & margin Trading fees Contract specifications Market specifications Oracle methodology AI Council Resolution Valuation futures ANTHROPIC settlement Corporate actions Security Audits Security bug bo",
+      "url": "https://docs.mnx.fi/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Meta",
+      "field": "payout_table",
+      "quote": "Payout guidelines publish maximums per category, up to $300,000.",
+      "url": "https://bugbounty.meta.com/payout-guidelines/",
+      "value": {
+        "account_takeover": 130000,
+        "ads": 30000,
+        "contact_deanonymization": 10000,
+        "coupons": 20000,
+        "cross_site_leaks": 5000,
+        "deep_link": 130000,
+        "developer_platform": 25000,
+        "hardware": 45000,
+        "impersonation": 65000,
+        "media": 7500,
+        "meta_ai": 130000,
+        "mobile_rce": 300000,
+        "muse": 300000,
+        "page_admin": 5000,
+        "ssrf": 40000,
+        "two_factor": 20000,
+        "whatsapp": 300000
+      }
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Meta",
+      "field": "status",
+      "quote": "false},827],[\"IntlPhonologicalRules\",[],{\"meta\":{\"\\/_B\\/\":\"([.,!?\\\\s]|^)\",\"\\/_E\\/\":\"([.,!?\\\\s]|$)\"},\"patterns\":{\"\\/\\u0001(.*)('|')s\\u0001(?:'|')s(.*)\\/\":\"\\u0001$1$2s\\u0001$3\",\"\\/_\\u0001([^\\u0001]*)\\u0001\\/\":\"javascript\"}},1496],[\"IntlViewerContext\",[],{\"GENDER\":3,\"regionalLocale\":null},772],[\"Number",
+      "url": "https://bugbounty.meta.com",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Meta Pool",
+      "field": "status",
+      "quote": "Process and Proposals Templates Voting Timeline How are mpDAO Grants Approved? Payment Distribution Terms Additional considerations mpDAO Grantees Vote-to-Earn rewards Glossary mpDAO Governance-based delegation Meta Pool Improvement Proposals 💻 FOR DEVELOPERS Meta Pool Contracts Meta Pool Contracts ",
+      "url": "https://docs.metapool.app/contribute-to-meta-pool/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Metaplex",
+      "field": "status",
+      "quote": "until the fix has been publicly made available. Once Metaplex has reproduced the vulnerability, you will become eligible to receive a reward in most cases. All reward amounts are determined by the Severity Guidelines and Project/Program tiers. When duplicates occur, we only award the first report th",
+      "url": "https://www.metaplex.foundation/bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "MicroChat",
+      "field": "status",
+      "quote": "e the work of researchers who help us keep our platform safe. If you've discovered a potential security issue, we want to hear from you. Program Schedule # Our bug bounty program runs on a calendar-based schedule of two 30-day sprints each year: Sprint Dates Fall October 1 – October 30 Spring April ",
+      "url": "https://docs.microchat.co/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Midas",
+      "field": "status",
+      "quote": "recognize that independent security researchers play a vital role in identifying vulnerabilities that may not be discovered through internal testing. The Midas Bug Bounty Program (\"Program\") provides a structured framework for security researchers (\"Researchers\" or \"you\") to report potential securit",
+      "url": "https://midas.exchange/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Miter",
+      "field": "status",
+      "quote": "ve you’ve found a security vulnerability in Miter, please tell us as soon as possible. We’ll investigate every report and work to fix validated issues quickly. Rewards are based on impact. The question we ask for every report is: if someone used this maliciously, how bad would it be for our customer",
+      "url": "https://www.miter.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Mollie",
+      "field": "status",
+      "quote": "icing Contact Hallo Legal Responsible Disclosure Policy At Mollie, we believe that the security of our systems, our network and our products is very important. We pay a lot of attention to this during development and maintenance. However, sometimes vulnerabilities escape detection. We appreciate you",
+      "url": "https://www.mollie.com/legal/responsible-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "MoneyKit",
+      "field": "status",
+      "quote": "GTM-KJWD26TG\\\"}],[\\\"$\\\",\\\"$Le\\\",null,{}],[\\\"$\\\",\\\"$Lf\\\",null,{\\\"id\\\":\\\"sgmnt-init\\\",\\\"strategy\\\":\\\"afterInteractive\\\",\\\"dangerouslySetInnerHTML\\\":{\\\"__html\\\":\\\"$10\\\"}}]]]}]}]],null],null],\\\"couldBeIntercepted\\\":false,\\\"initialHead\\\":[null,\\\"$L11\\\"],\\\"globalErrorComponent\\\":\\\"$12\\\",\\\"missingSlots\\\":\\",
+      "url": "https://moneykit.com/bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Mozilla",
+      "field": "status",
+      "quote": "se-restricted information or an exploit mitigation bypass . We recommend that you read our Frequently Asked Questions before submitting. Security Vulnerability Bounty Mozilla will pay a bounty for client security bugs as detailed below. All security bugs must follow the following general criteria to",
+      "url": "https://www.mozilla.org/en-US/security/client-bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Multichain",
+      "field": "status",
+      "quote": "ight\",\"dark\"],null,true,true) Skip to content Multichain ⌘ Ctrl k Multichain Getting Started Introduction How it works Governance Token Security Security model Bug bounty (Immunefi) Bug bounty (alternative) How to Use Road Map FAQ Careers Listing and Integration Token Listing Chain Integration FAQ D",
+      "url": "https://docs.multichain.org/getting-started/security/bug-bounty-immunefi",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "NBX",
+      "field": "status",
+      "quote": "eforce issues. Session/token management. Text injection. Third-party solutions, such as, but not limited to, Firebase/Google Identity Toolkit, ZenDesk, DataDog Rewards As a contributor to making our platform and customer experience more safe and secure we will give you a reward in Bitcoin, and possi",
+      "url": "https://nbx.com/en/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "NN Group",
+      "field": "status",
+      "quote": "NN Group NN Group - NN Group's Ethical Hacking and Responsible Disclosure Policy {\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://www.nn-group.com/ethical-hacking-responsible-disclosure#webpage\",\"url\":\"https://www.nn-group.com/ethical-hacking-responsible-disclosure\",\"name\":\"NN Group",
+      "url": "https://www.nn-group.com/ethical-hacking-responsible-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Neo",
+      "field": "status",
+      "quote": "publicly disclosed without prior authorization from Neo. First valid report. Only the first eligible report of a previously unknown vulnerability may receive a monetary reward. Related vulnerabilities. Multiple findings arising from the same underlying root cause may be treated as a single vulnerabi",
+      "url": "https://neo.org/bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Neon",
+      "field": "status",
+      "quote": "Answer\",\"text\":\"We judge reports by their demonstrated combined impact. If you chain two lower severity flaws into a real world high or critical compromise, we reward the chain based on the final impact achieved.\"}},{\"@type\":\"Question\",\"name\":\"How are bounties paid out?\",\"acceptedAnswer\":{\"@type\":\"A",
+      "url": "https://nullneon.com/vulnerability-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Nervos",
+      "field": "identity_verification",
+      "quote": "d 0 (low). 2026-11-25 Payouts are now made in USDC on Ethereum or CKB only, and reporters must complete a short KYC verification. 2026-10-08 Updated the bounty details and reward classifications. 2019-10-22 Bug Bounty Program",
+      "url": "https://bounty.nervos.org/en/",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Nervos",
+      "field": "status",
+      "quote": "ties for bugs. We call on all bug hunters to help us audit, identify and report vulnerabilities within our network. Find the bugs and get rewarded. See Rules & Rewards for details. Happy hunting! Submit A Vulnerability or contact bounty@nervos.org Rules The security bug must be original and previous",
+      "url": "https://bounty.nervos.org/en",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Netlify",
+      "field": "status",
+      "quote": "e\":\"Netlify\",\"url\":\"https://www.netlify.com\",\"publisher\":{\"@id\":\"https://www.netlify.com/#organization\"}},{\"@type\":\"WebPage\",\"@id\":\"https://www.netlify.com/bug-bounty/#webpage\",\"url\":\"https://www.netlify.com/bug-bounty/\",\"name\":\"Netlify Bug Bounty | Netlify\",\"description\":\"Report a security vulnerab",
+      "url": "https://www.netlify.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Nomba",
+      "field": "status",
+      "quote": "business money Multi-currency accounts Hold, send, and receive in multiple currencies. POS Terminals Accept card, transfer, and contactless payments anywhere. Payout and transfers Send money to any Nigerian bank in seconds. Online checkout Add a fully hosted checkout to your website or app. Payment ",
+      "url": "https://nomba.com/security-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Nothing",
+      "field": "status",
+      "quote": "rn(decodeURIComponent(document.cookie.replace(new RegExp(\"(?:(?:^|.*;)\\\\s*\"+encodeURIComponent(sKey).replace(/[-.+*]/g,\"\\\\$&\")+\"\\\\s*\\\\=\\\\s*([^;]*).*$)|^.*$\",),\"$1\",),)||null)} var cmp_a = JSON.parse(readCookie('_tracking_consent')); var marketingAllowed = cmp_a['purposes']['m']; var analyticsProcess",
+      "url": "https://nothing.tech/pages/vulnerability-report",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Nozbe",
+      "field": "status",
+      "quote": "and professional information. Keeping this data safe is our highest priority. We welcome all security researchers to take a hard look at our work and we offer rewards for responsible vulnerability reports. What to focus on when searching for vulnerabilities Nozbe: nozbe.app latest iOS , and Android ",
+      "url": "https://nozbe.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Nube Cloud",
+      "field": "status",
+      "quote": "sers are prohibited. Third-Party Services: Testing infrastructure belonging to third-party providers such as Stripe or Cloudflare is prohibited. 3. Ratings and Rewards Rewards will be issued in the form of Nube Account Balance or Cryptocurrency (USDT / USDC) . Severity Typical Examples Reward Range ",
+      "url": "https://support.nube.sh/en-us/docs/legal-documents/36",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Obol",
+      "field": "status",
+      "quote": "considered for rewards; previously reported or known vulnerabilities are ineligible. The severity of the vulnerability, as assessed by our team, determines the reward amount. Submissions must include a reproducible proof of concept: for example a Go test or patch against a tagged Charon release, a F",
+      "url": "https://docs.obol.org/advanced-and-troubleshooting/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Oen Tech",
+      "field": "status",
+      "quote": "ubs Entertainment Creators Religious Organizations Pricing Support About About News Blog ESG ESG Stakeholders Book a Demo Log in Book a Demo Book a Demo Log in Bug Bounty Program Let’s make technology safer, together. 感謝一起守護平台的研究者 每一份負責任的回報，都幫助我們持續改善。認識協助 OEN 提升安全的研究者。 查看資安研究者致謝 → Bug Bounty Program",
+      "url": "https://oen.tw/security?lng=en-US",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-23",
+      "company": "Onidel",
+      "field": "payout_table",
+      "quote": "Critical ($500)",
+      "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
+      "value": {
+        "critical": 500,
+        "high": 300,
+        "informational": 25,
+        "low": 50,
+        "medium": 200
+      }
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Onidel",
+      "field": "status",
+      "quote": "Any attacks aimed at Onidel customers: Security testing is only allowed on resources that you own or got permission to access. Rewards Onidel Cloud calculates bounty rewards based on the demonstrated consequences and business impact of a successful attack. We do not strictly follow CVSS scores, as a",
+      "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "OrbChain",
+      "field": "status",
+      "quote": "1, \"name\": \"Home\", \"item\": \"https://orbchain.io/\" }, { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Security\", \"item\": \"https://orbchain.io/security\" } ] } BTC $68,420 ▲ 0.82% / ETH $3,841 ▼ 0.31% / LTC $94.05 ▲ 1.14% / SOL $221.60 ▲ 3.02% / USDT·TRC20 $1.0000 / USDC·ERC20 $0.9999 / XMR $168.42 ▼ 0.",
+      "url": "https://orbchain.io/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Owl Browser",
+      "field": "status",
+      "quote": "name\": \"Owl Browser\", \"alternateName\": [\"OwlBrowser\", \"Owl Browser Enterprise\"], \"url\": \"https://owlbrowser.net/\", \"inLanguage\": \"en-US\" } Security Program and Bug Bounty | Owl Browser Skip to content Owl Browser Product Flows Docs SDKs Benchmark Compare Pricing Blog Talk to sales Start $0.99 trial ",
+      "url": "https://owlbrowser.net/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "PANOPTIQ",
+      "field": "identity_verification",
+      "quote": "nt. You are responsible for applicable taxes. You may submit under a pseudonym. Payment requires sufficient identity and payment information, and must be permitted by applicable law. Reports submi",
+      "url": "https://security.panoptiq.ai",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PANOPTIQ",
+      "field": "status",
+      "quote": "Security & bug bounty program | PANOPTIQ Skip to content Request an invitation ↗ Security at PANOPTIQ Help keep PANOPTIQ secure. Found a security vulnerability in PANOPTIQ? Request an invitation, then report it to us privately. We pay only for working proof of a real threat. Participation is by invi",
+      "url": "https://security.panoptiq.ai",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PXLSec",
+      "field": "status",
+      "quote": "iolations, data destruction, and service disruption. Only test assets that belong to us — not our clients' systems. This is a disclosure policy, not a paid bug-bounty programme. FAQ Questions we're often asked Will you access our production data? Only if production is in scope and you have authorise",
+      "url": "https://pxlsec.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Pachca",
+      "field": "status",
+      "quote": "mbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Security\",\"item\":\"https://pachca.com/en/security\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Bug bounty\"}]} Security Bug bounty Bug bounty program Help us keep Pachca.com secure. We welcome security researchers and pay rewards for th",
+      "url": "https://pachca.com/en/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Pacifica",
+      "field": "identity_verification",
+      "quote": "ubmitted to the Pacifica team directly via email or Discord. Others are not accepted. You must comply with KYC verification to be eligible for any bug bounty rewards and to be able to receive USDC payouts on Pacifica. You must mainta",
+      "url": "https://docs.pacifica.fi/programs/bug-bounty-program",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Pacifica",
+      "field": "status",
+      "quote": "s, data loss, service degradation, or interruptions. Actions that negatively impact the availability of Pacifica services (e.g., DoS/DDoS) are not allowed. The bug bounty does not pay-out any attacks that directly disrupt services. Testnet Guidelines If you wish to test asset-related features, pleas",
+      "url": "https://docs.pacifica.fi/programs/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "PanLuma",
+      "field": "identity_verification",
+      "quote": "ally pay by bank wire or PayPal, and may be able to accommodate other options on request. Before we pay, we need an invoice from you (not just an email) showing: Your legal name and postal address, including your country. The amount, and the report it is for. Your bank or PayPal details",
+      "url": "https://www.panluma.ai/security/disclosure",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PanLuma",
+      "field": "status",
+      "quote": "researchers. This page explains how to report a vulnerability safely, what is in scope, what is not, and what you can expect from us in return — including what we pay and how we pay it . 1. How to Report Send a report to security@panluma.ai . The mailbox is monitored on business days; for time-sensi",
+      "url": "https://www.panluma.ai/security/disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Parabol",
+      "field": "status",
+      "quote": "your communication needs to be encrypted, please contact us and we’ll coordinate a secure communications channel. If you’re a security researcher and seeking a bounty, in addition to disclosure please see Bug Bounty section below. Note: only US Residents are eligible for payment under Parabol’s Secu",
+      "url": "https://www.parabol.co/security-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Passwd",
+      "field": "status",
+      "quote": "log/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Security\",\"item\":\"https://passwd.team/blog/category/security/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Passwd bug bounty program\",\"item\":\"https://passwd.team/blog/passwd-bug-bounty-program/\"}]} 🎁 LIMITED END-OF-YEAR OFFER: 30% off Passwd with code EO",
+      "url": "https://passwd.team/blog/passwd-bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "PayDo",
+      "field": "identity_verification",
+      "quote": "ons from our support team. Provide a detailed report with proof of concept. If confirmed, complete identity verification to receive payment within 14 business days. Rules No threats, extortion, or ransom demands. Do not disrupt services, use automat",
+      "url": "https://paydo.com/bug-bounty-program/",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PayDo",
+      "field": "status",
+      "quote": "oaded\",i,{once:!0}),window.addEventListener(\"load\",i,{once:!0});const r=window.setInterval(i,100);window.setTimeout(()=>window.clearInterval(r),3e4),i()}()}(); Bug Bounty Program: Rewards up to €2,000 - PayDo {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/pay",
+      "url": "https://paydo.com/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PayFar",
+      "field": "status",
+      "quote": "Bug Bounty Programme try{if(/(?:^|;\\s*)pf_abroad=1(?:;|$)/.test(document.cookie))document.documentElement.setAttribute(\"data-abroad\",\"\")}catch(e){} (function(){try{ var APP=\"https://app.payfar.org\",KEYS=[\"s\",\"ref\",\"c\"],STORE=\"pf_attr\", OK=/^[A-Za-z0-9][A-Z",
+      "url": "https://payfar.org/en/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PayVera",
+      "field": "status",
+      "quote": "Bug Bounty & Responsible Disclosure Policy | PayVera Gateway | PayVera (function() { try { var theme = localStorage.getItem('payvera_theme') || 'dark'; var color = localStorage.getItem('payvera_color_theme') || 'gold'; document.documentElement.setA",
+      "url": "https://www.payvera.net/en/security-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Payop",
+      "field": "status",
+      "quote": "Legal | Cyber Bounty Program - Payop Log In Sign up our expertise Products get Help Explore Products Merchant Services Payment toolkit built for your digital business. From checkout to fraud protection, all in one platform. Pay by Ban",
+      "url": "https://www.payop.com/cyber-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Pi42",
+      "field": "status",
+      "quote": "Join Pi42 Exchange's Bug Bounty Program | Earn Rewards for Finding Vulnerabilities (function () { try { var themeCssVars = {\"dark\":{\"--dt-bg-base\":\"#070A0D\",\"--dt-surface-default\":\"#0F1318\",\"--dt-surface-raised-1\":\"#191D23\",\"--dt-surface-raised-2\":\"#1E242C\",",
+      "url": "https://pi42.com/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PingCAP",
+      "field": "status",
+      "quote": "ssword policies or database hash salting issues. SSL/TLS version too outdated. Vulnerabilities in third-party components that cannot be verified or reproduced. Reward Rules The final amount of the vulnerability reward will be determined based on the following factors: Business Importance : Whether t",
+      "url": "https://www.pingcap.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-23",
+      "company": "Pintu",
+      "field": "identity_verification",
+      "quote": "d to register or submit a report. They are requested only when a reward is paid: your NIK/KTP or passport number for the NDA, plus the payout details below. No selfie or driving licence is needed. Payment Process Before any reward is paid, the reporte",
+      "url": "https://bugbounty.pintu.co.id/policy",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Pintu",
+      "field": "status",
+      "quote": "Vulnerabilities that require considerable response and remediation efforts or could result in reputational damage are also considered to have a greater impact. Reward Policy Only vulnerabilities with a working proof of concept showing how they can be exploited and vulnerabilities with a real securit",
+      "url": "https://bugbounty.pintu.co.id/policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Pionex.US",
+      "field": "status",
+      "quote": "security are our top priorities at Pionex Inc. (\"Webot\"). To identify system vulnerabilities and further improve our services, PIL operates this vulnerability bounty programme for security researchers. ​ We evaluate reported security issues based on their impact on users and assets. Rewards are paid",
+      "url": "https://intercom.help/pionexus/en/articles/18944005-vulnerability-bounty-programme",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Pokee",
+      "field": "status",
+      "quote": "bypass, SQL injection, access to sensitive user data, or full account takeover. Pokee AI reserves the right to determine the final severity classification and reward amount for all reported vulnerabilities. Exceptional findings may receive higher rewards at our discretion. Scope In Scope pokee.ai — ",
+      "url": "https://pokee.ai/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Porkbun",
+      "field": "status",
+      "quote": "r loggedInAccountId = null; var SITE_DOMAIN = \"porkbun.com\"; function closeBeacons() { // closeSupportWidget(); // Beacon('close'); } Toggle navigation porkbun $0.00 (0) ✕ products Domains Transfers Local Marketplace Domain Auctions Expired Closeouts 3rd Party Aftermarket Web Hosting All Web Hosting",
+      "url": "https://porkbun.com/products/bug_bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PotatoVPN",
+      "field": "status",
+      "quote": "y very seriously and is committed to safeguarding our systems and data from any potential threats. To help us maintain the security of our platform, we offer a bug bounty program with rewards for researchers who discover and responsibly report security vulnerabilities to us. Rewards Our bug bounty p",
+      "url": "https://www.potatovpn.com/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PrivaMesh",
+      "field": "status",
+      "quote": "pe\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://privamesh.org\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Bug bounty\",\"item\":\"https://privamesh.org/bug-bounty\"}]} Home Bug bounty Bug bounty Bug bounty Up to $500 for a critical vulnerability. Smal",
+      "url": "https://privamesh.org/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "PureVPN",
+      "field": "status",
+      "quote": "fails to qualify, researcher will be updated and bug submission loop will be closed. If it qualifies, PureVPN team will update the researcher for the approved bounty. Bounty reward will be decided solely by PureVPN. Fixed Vulnerabilities will be required to get validated by the researcher before clo",
+      "url": "https://www.purevpn.com/vulnerability-disclosure-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Puzzle",
+      "field": "status",
+      "quote": "} if (closeBtn) { closeBtn.addEventListener('click', () => { banner.style.display = 'none'; sessionStorage.setItem('bannerClosed', 'true'); }); } }); Get up to $360 when you sign up for Full Service or Catch-Up. → Get up to $360 with Full Service or Catch-Up. Resources Get Support Resources Puzzle L",
+      "url": "https://puzzle.io/legal/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Rabbit",
+      "field": "status",
+      "quote": "t and in fix phase. Reports matching a known issue are treated as duplicates and are not rewarded. 4. Testing rules Identify your traffic. Add the header X-Bug-Bounty: <your-handle> to every request so we can tell your testing apart from an attack. Keep traffic low. Send no more than 5 requests per ",
+      "url": "https://www.rabbitmart.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Racinage",
+      "field": "status",
+      "quote": "Bug Bounty Program - Racinage Documentation {\"@context\":\"https://schema.org\",\"@type\":\"TechArticle\",\"headline\":\"Racinage Bug Bounty Program\",\"description\":\"Official eligibility, authorized testing scope, safe harbor, rewards, payouts, disclosure, and publisher funding guidance.\",\"inLanguage\":\"en-GB\",",
+      "url": "https://docs.racinage.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Range",
+      "field": "status",
+      "quote": "unty#webpage\",\"url\":\"https://docs.range.org/resources/bug-bounty\",\"name\":\"Bug bounty\",\"description\":\"Report security vulnerabilities in Range products and earn rewards for verified findings.\",\"dateModified\":\"2026-08-11T16:08:28.000Z\",\"isPartOf\":{\"@id\":\"https://docs.range.org#website\"},\"breadcrumb\":{",
+      "url": "https://docs.range.org/resources/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Ryne",
+      "field": "status",
+      "quote": "gn in Blog Security at Ryne Bug Bounty Program Found a security flaw in Ryne? We want to hear about it before anyone else does. Report it responsibly and we'll reward you for making the platform safer for every student who relies on it. Report a vulnerability See rewards How it works Three steps fro",
+      "url": "https://ryne.ai/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "SKEL.GG",
+      "field": "status",
+      "quote": "edge your report within 48 hours, provide regular status updates, and never take legal action against researchers who follow our responsible disclosure policy. Reward Tiers Bounty rewards are determined by the severity of the vulnerability and its potential impact on the platform and users. Severity",
+      "url": "https://www.skel.gg/bug-bounty.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "SaabFi",
+      "field": "status",
+      "quote": "o Content Search ⌘ K About Products Small Loans SaabFi Token SaabFi MCP Overview Getting Started Tools Safety Smart Contracts Small Loans SaabFi Token Security Bug Bounty Audits Community Small Loans guide Bug Bounty Bug Bounty SaabFi's responsible-disclosure and bug bounty program for Small Loans, ",
+      "url": "https://docs.saabfi.com/bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Safe Foundation",
+      "field": "status",
+      "quote": "safefoundation.org\",\"publisher\":{\"@id\":\"https://docs.safefoundation.org/#organization\"}},{\"@type\":\"WebPage\",\"@id\":\"https://docs.safefoundation.org/security/bug-bounty#webpage\",\"url\":\"https://docs.safefoundation.org/security/bug-bounty\",\"name\":\"Bug Bounty Program\",\"description\":\"Report smart contract",
+      "url": "https://docs.safefoundation.org/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Samsung Mobile",
+      "field": "status",
+      "quote": "straight to the text Samsung Mobile Security Security Updates Scope Firmware Updates Other Updates Security Reporting Reporting Process Severity Classification Rewards Program How it works ISVP Hall of Fame Security Post Advisory Notice Announcement FAQ Login Search Search Close Search Total Menu Cl",
+      "url": "https://security.samsungmobile.com/securityReporting.smsb",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Seibert Group",
+      "field": "status",
+      "quote": "he security of our systems seriously. If you’ve found a security vulnerability, we’d love to hear from you. We value the work of security researchers and offer rewards for responsibly disclosed vulnerabilities — from a place on our Hall of Fame to monetary bounties for critical findings. How to Repo",
+      "url": "https://en.seibert.group/security/report-vulnerability",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "SendSafely",
+      "field": "status",
+      "quote": "id\": \"https://www.sendsafely.com/#organization\" } } { \"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://explore.sendsafely.com/security/bug-bounty/#webpage\", \"url\": \"https://explore.sendsafely.com/security/bug-bounty/\", \"name\": \"Bug Bounty Program | SendSafely\", \"description\": \"F",
+      "url": "https://explore.sendsafely.com/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Sentinel Den",
+      "field": "status",
+      "quote": "in scope, and what is deliberately out of scope, see the dedicated Threat Model page. It answers most procurement security-questionnaire items in one pass. 07 Bug bounty program Planned A paid bug bounty is on the roadmap; it is not running yet. Until it launches, researchers reporting in good faith",
+      "url": "https://sentinelden.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Setpoint Medical",
+      "field": "status",
+      "quote": "t to change any aspect of this coordinated disclosure process at any time without notice, and to make exceptions to it on a case-by-case basis. Recognition and Rewards SetPoint Medical values the contributions of security researchers. In addition to public acknowledgement, we may offer other forms o",
+      "url": "https://setpointmedical.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Site.pro",
+      "field": "status",
+      "quote": "añol\",\"lnId\":7,\"lnCode\":\"es\",\"url\":\"/bounty/\",\"forceLn\":\"es\"}]},{\"id\":70,\"name\":\"Equatorial Guinea\",\"locales\":[{\"name\":\"Español\",\"lnId\":7,\"lnCode\":\"es\",\"url\":\"/bounty/\",\"forceLn\":\"es\"}]},{\"id\":71,\"name\":\"Eritrea\",\"locales\":[{\"name\":\"العربية\",\"lnId\":1,\"lnCode\":\"ar\",\"url\":\"/bounty/\",\"forceLn\":\"ar\"}]},",
+      "url": "https://site.pro/bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "SnapDeploy",
+      "field": "status",
+      "quote": "of the time they report the issue, wait for a fix, and move on. A bug bounty program changes that dynamic. Instead of only reporting issues, developers receive rewards for identifying and documenting problems that help improve the platform. SnapDeploy runs a developer-focused bug bounty program that",
+      "url": "https://snapdeploy.dev/blog/bug-bounty-rewards-report-issues",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Socket",
+      "field": "status",
+      "quote": "resolve the issue promptly. Thanks in advance! Socket has other policies concerning disclosure of vulnerabilities found by Socket , and malware found by Socket Bounty Schedule This is approximately how much we expect to pay for reports. Understand that this is a guide – it's meant to help set expect",
+      "url": "https://socket.dev/security/disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Socrative",
+      "field": "status",
+      "quote": "icers, directors, employees and agents from and against any claims, liabilities or losses arising from your breach of this Policy or Socrative’s Terms of Use . Compensation Requests Socrative may choose to compensates security researchers based on the following factors: The severity of the issue ide",
+      "url": "https://help.socrative.com/en/articles/4932454-reporting-security-vulnerabilities",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Spark",
+      "field": "status",
+      "quote": "ation user interface but does not actually expose or modify any data on the server. Reports of bypassing IP-based rate limits by using the pool of IP addresses Rewards We believe in recognizing the work of others. Spark provides rewards to vulnerability reporters at its discretion. You can use the f",
+      "url": "https://sparkmailapp.com/legal/responsible-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Spectro Cloud",
+      "field": "status",
+      "quote": "eric CSRF tokens, Clickjacking on pages with no sensitive user actions Non-Production Environment WAF bypass attempts in non-production or staging environments Bounty Tiers Severity Level Global Payment (USD) Payments in India (INR) P1 (Critical) $500 ₹40,000 P2 (High) $250 ₹20,000 P3 (Medium) $100 ",
+      "url": "https://www.spectrocloud.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "SpectroCoin",
+      "field": "status",
+      "quote": ". Every SpectroCoin user can take part in the program and earn rewards by reporting the bugs they find in our system. Rewards SpectroCoin has not set a maximum reward for the vulnerabilities reported — higher rewards may be allocated depending on the severity of a reported bug. We distribute the bou",
+      "url": "https://spectrocoin.com/bug-bounty.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Spendesk",
+      "field": "status",
+      "quote": "se, is allowed. # General requirement # Always send a working proof of concept for any vulnerability you find. # If possible, include the CVSS score. # Maximum rewards for each type of vulnerability # Critical vulnerability: 2000 euros # High-risk vulnerability: 500 euros # Medium-risk vulnerability",
+      "url": "https://www.spendesk.com/.well-known/security.txt",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-23",
+      "company": "Sperax",
+      "field": "payout_table",
+      "quote": "Very low = Up to 500 US dollars",
+      "url": "https://docs.sperax.io/bug-bounty-program",
+      "value": {
+        "critical": 15000,
+        "high": 5000,
+        "low": 1000,
+        "medium": 2500
+      }
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Sperax",
+      "field": "status",
+      "quote": "to content SperaxOS ⌘ Ctrl k SperaxOS SperaxOS USDs (Sperax USD) Buyback Contract Staking Protocol Sperax Farms Protocol Getting Started on Our DApp Governance Bug Bounty Program FAQ SPA Tokenomics xSPA token Smart Contract Addresses How to Transfer SPA from Ethereum to Arbitrum Quick Links Audit Re",
+      "url": "https://docs.sperax.io/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Spokeo",
+      "field": "status",
+      "quote": "losure Policy Eligibility Requirements Bug Submission Requirements and Guidelines Ownership of Submissions Eligible Domains Policy Out-of-Scope Vulnerabilities Bounty Payments Termination Confidentiality Indemnification Changes to Program Terms Program Terms Please note that your participation in th",
+      "url": "https://www.spokeo.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Spreaker",
+      "field": "status",
+      "quote": "the contents of your submission to any third parties without Spreaker’s prior written approval. You will be responsible for any tax implications related to any bounty payment you receive, as determined by the laws of your jurisdiction. You must be 18 years of age or older. You must not be employed b",
+      "url": "https://help.spreaker.com/en/articles/5123644-bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Stormrake",
+      "field": "status",
+      "quote": "tner About About Our Story Our Team Contact Our Story How Stormrake started and where the desk is going. Client Login Start Investing Start Investing Stormrake bug bounty program Security is at the heart of everything we do. We invite security researchers to responsibly disclose vulnerabilities in t",
+      "url": "https://www.stormrake.com/offering/stormrake-bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Strise",
+      "field": "status",
+      "quote": "ise Knowledge Graph Compliance in Strise Single Sign-On Adverse Media Screening (AMS) AMS topics and signal strengths Orbis Delegated Access in the Connect API Bug bounty programme Help Center Tips and Tricks Features Data API MCP Server Settings Pages English Choose a language © Strise AS Bug bount",
+      "url": "https://docs.strise.ai/technology/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "SuperMoney",
+      "field": "status",
+      "quote": "ngerprinting on public services; reporting missing security headers/possibility of accessing resources using specific headers; UI bugs not related to security; Reward Bug rewards are at the discretion of SuperMoney’s InfoSec team. However, we ensure the minimum reward for eligible bugs ( new, previo",
+      "url": "https://www.supermoney.com/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Synology",
+      "field": "status",
+      "quote": "t: 2000 }); else setTimeout(initXmasSnow, 200); }; if (document.readyState === 'complete') start(); else window.addEventListener('load', start); })(); Security Bug Bounty Program As threats evolve and increase in both frequency and sophistication, Synology is working with security researchers to mai",
+      "url": "https://www.synology.com/en-ca/security/bounty_program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "TED Protocol",
+      "field": "status",
+      "quote": "Mutex locks during execution Access control Role-based Pausability For emergency response All patterns follow OpenZeppelin’s well-established implementations. Bug Bounty Program TED Protocol operates a bug bounty program to incentivize responsible disclosure. Rewards Severity Reward Examples Critica",
+      "url": "https://docs.tedprotocol.io/security/audits",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "TapsIM",
+      "field": "status",
+      "quote": "\"Home\",\"item\":\"https://taps.im\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Security\",\"item\":\"https://taps.im/security\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Bug Bounty\",\"item\":\"https://taps.im/security/bug-bounty\"}]} GDPR Compliant 📄 Download Whitepaper 24/7 Enterprise Support Log In Taps.IM E2E ",
+      "url": "https://taps.im/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "ThreatDefence",
+      "field": "status",
+      "quote": "accounts you used for testing Send one issue per report, in English. Reports without clear reproduction steps or a demonstrated impact will be closed without a reward. Generic or automated reports, including AI-generated reports that have not been validated, will be closed. Send the full details in ",
+      "url": "https://threatdefence.com/vulnerability-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Ticko",
+      "field": "identity_verification",
+      "quote": "ated communications confidential until Ticko authorizes disclosure. Payout verification : Complete any applicable KYC/KYB checks, sanctions screening, and payout procedures, and be able to receive the reward in USDT through a method and n",
+      "url": "https://docs.ticko.xyz/resources/ticko-bug-bounty",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Ticko",
+      "field": "status",
+      "quote": "age/b70a1391d94a862ca7f5c8a56b85f75dc3fec608\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ticko Documentation\"}} On this page Copy On this page Resources Ticko Bug Bounty Report a security vulnerability in Ticko to [email protected] . Rewards are based on severity, with up to 200,000 USDT for a Crit",
+      "url": "https://docs.ticko.xyz/resources/ticko-bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Tiquo",
+      "field": "status",
+      "quote": "esponse to you may follow later. 04 Our team investigates, reproduces, and classifies the severity of the issue. 05 We notify you of our classification and the reward amount. 06 Payment is issued within 30 days of classification. All severity classifications and reward amounts are determined by Tiqu",
+      "url": "https://www.tiquo.co/en/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-22",
+      "company": "Tori Finance",
+      "field": "identity_verification",
+      "quote": "are duplicates. Severity is set by us based on demonstrated impact on deployed contracts. Rewards are paid in USDC after an identity and sanctions check. The identity check requires a valid passport; a national identity card is not accepted. Reporting a vulnerab",
+      "url": "https://docs.tori.finance/security/audits",
+      "value": "required"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Tori Finance",
+      "field": "status",
+      "quote": "ight - parent.scrollTop) + 'px' ); } } catch (e) {} })(); document.documentElement.setAttribute('data-page-mode', \"none\"); On this page Back to top Who audited Bug bounty Reporting a vulnerability After the audit Limitations Verify it yourself Next steps Security Audits Tori’s smart contracts were a",
+      "url": "https://docs.tori.finance/security/audits",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Totalcoin",
+      "field": "status",
+      "quote": "e;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P8X7P9F'); Capital up to $200K Profit up to 90% Entry from $29 Free challenge Challenges $200K Trading P2P Buy Sell Wallet AI assistant More About Articles FAQ Partn",
+      "url": "https://totalcoin.io/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "TradeCo",
+      "field": "status",
+      "quote": "TradeCo - Crypto Spot Exchange try { if (localStorage.getItem('trade_theme') === 'light') { document.documentElement.classList.remove('dark'); document.documentElement.classList.add('light'); } } catch (e) {} {\"component\":\"BugBounty\",\"props\":{\"errors\":{},\"auth\":{\"user\":null,\"wallets\":[]},\"flash\":{\"s",
+      "url": "https://tradeco.space/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Trezor",
+      "field": "status",
+      "quote": "figuration Payment & order tampering Any other issues that are not listed above and at the same time not excluded in the full terms. More details in full terms Reward structure Vulnerability class Reward Low $0 – $2 000 Medium $250 – $5 000 High $500 – $10 000 Critical $1 000 – $100 000* Reward depe",
+      "url": "https://trezor.io/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "TryHackMe",
+      "field": "status",
+      "quote": "ram | TryHackMe Customer Hub Skip to main content TryHackMe Customer Hub Search for articles... All Collections THM for Users TryHackMe for Users Community The Bug Bounty Program The Bug Bounty Program Responsibly discovering & disclosing security flaws. Written by Blackout Updated over 2 weeks ago ",
+      "url": "https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "UPVED",
+      "field": "status",
+      "quote": "Bug Bounty Program | UPVED | UPVED UPVED Environmental Impact Foundation Fund impact Bug Bounty Program Rules of engagement and paid rewards for reporting security vulnerabilities to UPVED Program Overview UPVED protects the personal information of the donors, volunteers, and community members who s",
+      "url": "https://www.upved.org/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "UUPAY",
+      "field": "status",
+      "quote": "f ('requestIdleCallback' in window) { requestIdleCallback(loadClarity, { timeout: 3000 }); } else { window.addEventListener('load', loadClarity); } })(); })(); Bug Bounty Program (Coordinated Vulnerability Disclosure Policy & White Hat Rewards) | UUPAY {\"@context\":\"https://schema.org\",\"@graph\":[{\"@t",
+      "url": "https://uupay.com/announcements/security-update-20260722",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "UXCam",
+      "field": "status",
+      "quote": "ine for the initial prioritization and rating of findings. However, the priority of a vulnerability may be adjusted based on its likelihood or impact. We offer rewards for vulnerabilities that require a code or configuration change to address. Rewards are determined based on the severity of the vuln",
+      "url": "https://uxcam.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "VPN.com",
+      "field": "status",
+      "quote": "ef') || ''; var next = href; if (!/[?&]uc=/.test(next)) next += (next.indexOf('?') >= 0 ? '&' : '?') + 'uc=' + n0; else next = next.replace(/([?&])uc=[^&#]*/, '$1uc=' + n0); if (advId && !/[?&]advisor=/.test(next)) next += (next.indexOf('?') >= 0 ? '&' : '?') + 'advisor=' + encodeURIComponent(advId)",
+      "url": "https://www.vpn.com/company/trust",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Venice",
+      "field": "status",
+      "quote": "\", description: \"Summarize Venice subscription plans: monthly and yearly price in \" + \"USD, included monthly credits (\" + c.pricing.creditsPerUsd + \" credits = 1 USD), credit banking, features and checkout links.\", inputSchema: { type: \"object\", properties: { plan: { type: \"string\", enum: c.pricing.",
+      "url": "https://venice.ai/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Virginia Tech",
+      "field": "status",
+      "quote": "improve the university’s cybersecurity stance through formalized community involvement. Subject to the terms below, the VT IT Security Office will be offering rewards for the responsible discovery and disclosure of security vulnerabilities. Participants must agree to abide by the rules of the progra",
+      "url": "https://bugbounty.iso.vt.edu",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Voatz",
+      "field": "status",
+      "quote": "g Research Partners & Affiliates Media Support Us Resources FAQ Check the Facts Accessibility Whitepapers Blog Get A Price Quote Support Us Pricing Contact TOP Bug Bounty Program Voatz was the first elections company to operate a bug bounty program since 2018 and has so far paid out nearly $66,000 t",
+      "url": "https://voatz.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Vulcan Technologies",
+      "field": "status",
+      "quote": "ystems and, by invitation, on the non-production tier of VulcanGov. This policy describes what is in scope, how to report, what you can expect from us, and the rewards we pay for qualifying reports. Scope In scope: Vulcan's publicly accessible websites and the public (pre-authentication) surfaces of",
+      "url": "https://trust.vulcangov.app/security.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "W Services",
+      "field": "status",
+      "quote": "e published on their own page. That list is separate from the Hall of Fame. Features, non-vulnerabilities, and known issues Changelog 20 Dec 2026. Version 1.4. Payouts: researchers from any country can take part. Cash rewards are paid by PayPal, and for High and Critical findings also by bank transf",
+      "url": "https://www.wservices.ch/en/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Waitwhile",
+      "field": "status",
+      "quote": "to security and protecting our customers’ data. As part of this, we encourage security researchers to put our security to the test - and we offer a variety of rewards for doing so. We look forward to continuing to work with the community as we add new features and services. This page is intended for",
+      "url": "https://waitwhile.com/security/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Wallbox",
+      "field": "status",
+      "quote": "h conditions attached — leveraging a finding for payment demands or threats is extortion, not security research, and we will treat it as such. Reports we don't reward Some categories of report come in often enough, with little enough real-world risk, that we don't consider them for a bounty. This is",
+      "url": "https://wallbox.com/.well-known/security-policy.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "WazirX",
+      "field": "status",
+      "quote": "attacks . Email or phone number enumeration (user enumeration). Activities that may cause service disruption , including Denial-of-Service (DoS) attacks. What Rewards Are Offered for Reporting Vulnerabilities? WazirX offers rewards for eligible vulnerability reports, based on their severity and impa",
+      "url": "https://support.wazirx.com/hc/en-us/articles/360002288734-Do-you-have-a-Bug-Bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Whatfix",
+      "field": "status",
+      "quote": "bility on a target that is not in scope, but it demonstrably belongs to Whatfix, you can report it to this program. However, be aware that it is ineligible for monetary rewards. Target Info: Whatfix Dashboard (whatfix.com/bugbounty_ent1/) & (whatfix.com/bugbounty_ent2/) – Researchers have been provi",
+      "url": "https://whatfix.com/trust/vulnerability-disclosure-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Wormhole",
+      "field": "status",
+      "quote": "deposit also costs about 0.003 SOL of account rent, which is not returned. Deposit from a dedicated wallet that holds only the deposit and a little SOL. Solana payout wallet * You deposit from this wallet, and any refund or bounty payout goes to it. $W mint Loading… Escrow program Loading… Deposit s",
+      "url": "https://bounty.wormhole.com",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "X-VPN",
+      "field": "status",
+      "quote": "ifiable information and data relating to an identified or identifiable natural person. 6.The decision on whether your report qualifies and how much you will be rewarded is at our discretion. While we will be fair and generous, by submitting a bug report, you agree to and accept that our verdict is f",
+      "url": "https://xvpn.io/bug-bounty-program",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Xsolla",
+      "field": "status",
+      "quote": "Rewards (function(){var k=window.Kapa;if(!k){var i=function(){i.c(arguments);};i.q=[];i.c=function(args){i.q.push(args);};window.Kapa=i;}})(); Home Xsolla Bounty Program Go to Xsolla Wallet account English Back to Bounty Program Rules Rules of Engagement Rewards In Scope Out of Scope Payments Respon",
+      "url": "https://help.xsolla.com/rules/rewards",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Xtrm",
+      "field": "status",
+      "quote": "(()=>{\"use strict\";const previewOrigin=\"https://xtrm-bug-bounty.replit.app\";const portalOrigin=\"https://bugbounty.xtrm.com\";const location=window.location;if(location.origin!==previewOrigin||location.pathname.startsWith(\"/api/storage/previews/\"))return;window.stop();location.replace(portalOrigin+loc",
+      "url": "https://bugbounty.xtrm.com",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Yammer",
+      "field": "status",
+      "quote": "outlined in the Microsoft Bounty Terms and Conditions , Microsoft Bounty Legal Safe Harbor , Rules of Engagement , Coordinated Vulnerability Disclosure (CVD) , Bounty Program Guidelines , and the Microsoft Bounty Program page . PROGRAM DESCRIPTION The Microsoft 365 Bounty Program invites researchers",
+      "url": "https://www.microsoft.com/en-us/msrc/bounty-online-services?rtc=1",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Z-TEXT",
+      "field": "status",
+      "quote": "type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://z-text.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Bug Bounty\",\"item\":\"https://z-text.com/bug-bounty\"}]} Z-TEXT Features Channels Compare Docs Blog Packages Download en Active · paid in ZEC B",
+      "url": "https://z-text.com/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "ZCode",
+      "field": "status",
+      "quote": "ical and High vulnerabilities are handled first. Fix timelines depend on risk, scope of impact and difficulty. Once a vulnerability is confirmed and rated, the reward is normally paid within 10 business days. High-quality reports, effective PoCs, help with reproduction and retesting, and new attack ",
+      "url": "https://code.z.ai/en/zsrc/rules",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "ZTE",
+      "field": "status",
+      "quote": "1, ZXONE 7000 Digital Energy Datacenter: iDCIM Telecommunication Energy: iEnergy --> 1. Vulnerability Bount ies and Rating Standards 1.1 Vulnerability Bounties Rewards are determined according to the impact (severity, influence, score,etc.) of the vulnerability on the product and the clarity of the ",
+      "url": "https://www.zte.com.cn/global/about/trust-center/ztepsirt/bug-bounty/products.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Zepp Health",
+      "field": "status",
+      "quote": "lnerability and begins assessment within one business day. Resolution & Communication Within three working days, SRC handles the vulnerability and assesses its reward value. Fix & Update The business department fixes the vulnerability and arranges updates. Timeline depends on severity. Reviewer's Ro",
+      "url": "https://src.zepp.com/bounty/index.html",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Zid",
+      "field": "status",
+      "quote": ")[0], j=d.createElement(s);j.async=true;j.src='/metrics/'; f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer'); Zid Security Vulnerability Reward Program Log in Register Help us keep Zid secure We invite security researchers and ethical hackers to help identify vulnerabilities i",
+      "url": "https://bounty.zid.sa",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Zoho",
+      "field": "status",
+      "quote": "nsure you understand the program rules before you report a vulnerability. By participating in this program, you agree to be bound by these rules. Zoho provides monetary rewards to vulnerability reporters at its discretion and the reward may vary based upon metrics including (but not limited to) vuln",
+      "url": "https://bugbounty.zohocorp.com/bb/info",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Zonely Rent",
+      "field": "status",
+      "quote": "tructure Security Compliance & Certifications Access Control Payment Security Monitoring & Threat Detection Backup & Recovery Security Audits Incident Response Bug Bounty Program Security Roadmap Contact Security Team 🛡️ Security Overview At Zonely Rent, security isn't an afterthought—it's the found",
+      "url": "https://www.zonely.rent/en/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Zoviz",
+      "field": "status",
+      "quote": "e(s)[0], j=d.createElement(s);j.async=true;j.src='/gw0p/'; f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer'); Vulnerability Disclosure & Bug Bounty Policy document.addEventListener('submit', function(e) { if (e.target.getAttribute('data-options-direct') === \"true\") { return; }",
+      "url": "https://zoviz.com/vulnerability-disclosure",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "Zürcher Kantonalbank",
+      "field": "status",
+      "quote": "-exploitable vulnerabilities, or vulnerability reports indicating that the services do not fully align with «best practice», e.g., missing security headers. 9. Bounty payout The decision whether to award a bounty as well as the amount of the bounty is at the Bank's sole discretion. This will be comm",
+      "url": "https://www.zkb.ch/reporting-security-vulnerabilities",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "accengage.com",
+      "field": "status",
+      "quote": "rship.com support-eu.airship.com support.airship.com team.airship.com accengage.net device-api.airship.com combine.airship.com Vulnerability Disclosure Program Reward We deeply appreciate the contributions of security researchers like you. Currently, we only offer non-monetary rewards for each confi",
+      "url": "https://www.airship.com/legal/full-disclosure-security-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "atmail",
+      "field": "status",
+      "quote": "its users by proactively identifying security vulnerabilities through our bug bounty program. The program covers all Atmail brands and technologies and offers rewards for a wide array of vulnerabilities. These terms exist to protect both sides. Researchers who act in good faith get legal safe harbor",
+      "url": "https://www.atmail.com/bug-bounty-terms",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "childcare.co.uk",
+      "field": "status",
+      "quote": "a cash or voucher reward, if you are the first to report the issue and we make a code or configuration change based on the issue. As a general guide, we offer rewards for findings rated P1 - P3 on the Bugcrowd Vulnerability Rating Taxonomy , but this will be at our discretion based on the findings. ",
+      "url": "https://www.childcare.co.uk/responsible-disclosure-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "clamxav.com",
+      "field": "status",
+      "quote": "ate about cyber security, we value highly those who take the time and effort to report vulnerabilities to us in a responsible manner. We do not currently offer monetary rewards for vulnerability disclosure (i.e. in the form of a \"bug-bounty\" programme), but we will publicly credit the reporter in ou",
+      "url": "https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "dAutomata",
+      "field": "status",
+      "quote": "arty services connected by customers (e.g. AWS, Slack, Stripe, Datadog APIs). Attacks requiring physical access to an unlocked, logged-in customer computer. 4. Rewards and Credit We don’t pay rewards at the moment. With your permission, we’ll credit you once the problem is fixed. 5. What to Expect W",
+      "url": "https://www.dautomata.com/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "dCorps",
+      "field": "status",
+      "quote": "hat rely on social engineering, physical attacks, or insider access are generally out of scope unless they reveal a systemic weakness in published controls. 3. Rewards and severity Rewards are calibrated based on: severity and impact of the vulnerability; ease of exploitation; quality and clarity of",
+      "url": "https://docs.dcorps.com/security/BUG-BOUNTY",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "eSimka",
+      "field": "status",
+      "quote": "ersonal account Our eSIMs eSIM shop Countries Regions Global About eSIM technology What is eSIM Supported devices eSimka company About us Reviews Blog Contacts Bug Bounty Help Help center How to install Refund policy For partners Companies eSIM API Terminals Referral program Cashback eSIM as a gift ",
+      "url": "https://esimka.io/bug-bounty",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "oviva.com",
+      "field": "status",
+      "quote": "will Notify you when the vulnerability has been fixed, so that further testing can be done to confirm the remediation. Please note that Oviva does not offer a bug bounty program. This means that Oviva does not pay rewards for disclosed security vulnerabilities. However, on a case by case basis, in c",
+      "url": "https://oviva.com/global/en/security",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "ozlotteries.com",
+      "field": "status",
+      "quote": "e Traditional Custodians of the land on which we operate, live and gather as employees, and recognise their continuing connection to land, water and community. We pay respect to Elders past and present. Jumbo Interactive Group also acknowledges the traditional territories of the Blackfoot Confederac",
+      "url": "https://www.jumbointeractive.com/security-reporting",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "patchstack.com",
+      "field": "status",
+      "quote": "rior to resolution Failure to comply with these conditions may result in loss of Safe Harbor protections. Rewards Patchstack may, at its sole discretion, offer rewards for valid vulnerability reports. Reward decisions are based on: Severity (e.g., CVSS score) Report quality and clarity Demonstrated ",
+      "url": "https://patchstack.com/vulnerability-disclosure-policy",
+      "value": "active"
+    },
+    {
+      "checked_at": "2026-12-25",
+      "company": "usmewe",
+      "field": "status",
+      "quote": "\"@id\":\"https://docs.usmewe.com/security/bug-bounty#webpage\",\"url\":\"https://docs.usmewe.com/security/bug-bounty\",\"name\":\"Bug Bounty Program\",\"description\":\"Earn rewards for finding security vulnerabilities\",\"isPartOf\":{\"@id\":\"https://docs.usmewe.com#website\"},\"breadcrumb\":{\"@id\":\"https://docs.usmewe.",
+      "url": "https://docs.usmewe.com/security/bug-bounty",
+      "value": "active"
+    }
+  ]
+}

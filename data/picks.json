@@ -1,0 +1,521 @@
+{
+  "generated_at": "2026-12-26",
+  "daily_pick": {
+    "company": "Zürcher Kantonalbank",
+    "url": "https://www.zkb.ch/reporting-security-vulnerabilities",
+    "score": 45,
+    "parts": {
+      "reward": 20,
+      "safe_harbour": 0,
+      "contact": 15,
+      "active": 10,
+      "table_depth": 0
+    }
+  },
+  "program_of_the_week": {
+    "company": "Nube Cloud",
+    "url": "https://support.nube.sh/en-us/docs/legal-documents/36",
+    "score": 98,
+    "parts": {
+      "reward": 40,
+      "safe_harbour": 25,
+      "contact": 15,
+      "active": 10,
+      "table_depth": 8
+    }
+  },
+  "hall_of_fame": [
+    {
+      "company": "Aspora",
+      "url": "https://www.aspora.com/report-vulnerability",
+      "score": 100,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 10
+      }
+    },
+    {
+      "company": "Onidel",
+      "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
+      "score": 100,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 10
+      }
+    },
+    {
+      "company": "Aghanim",
+      "url": "https://support.aghanim.com/bounty-program",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Billie",
+      "url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "CYBORA",
+      "url": "https://cybora.tech/resources/bug-bounty-program",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Miter",
+      "url": "https://www.miter.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Dialhard",
+      "url": "https://dialhard.com/bug_bounty.html",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Ethos",
+      "url": "https://whitepaper.ethos.network/security/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Nomba",
+      "url": "https://nomba.com/security-disclosure",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Eulen",
+      "url": "https://eulen.app/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    }
+  ],
+  "top_programs": [
+    {
+      "company": "Aspora",
+      "url": "https://www.aspora.com/report-vulnerability",
+      "score": 100,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 10
+      }
+    },
+    {
+      "company": "Onidel",
+      "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
+      "score": 100,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 10
+      }
+    },
+    {
+      "company": "Aghanim",
+      "url": "https://support.aghanim.com/bounty-program",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Billie",
+      "url": "https://billie.io/coordinated-vulnerability-disclosure-policy",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "CYBORA",
+      "url": "https://cybora.tech/resources/bug-bounty-program",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Miter",
+      "url": "https://www.miter.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Dialhard",
+      "url": "https://dialhard.com/bug_bounty.html",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Ethos",
+      "url": "https://whitepaper.ethos.network/security/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Nomba",
+      "url": "https://nomba.com/security-disclosure",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Eulen",
+      "url": "https://eulen.app/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Tiquo",
+      "url": "https://www.tiquo.co/en/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Care GP",
+      "url": "https://www.caregp.com.au/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "DeFi Intel",
+      "url": "https://defi-intel.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "1099Policy",
+      "url": "https://www.1099policy.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Humming Arms",
+      "url": "https://hummingarms.com/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Goodgrade",
+      "url": "https://goodgrade.ai/info/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "usmewe",
+      "url": "https://docs.usmewe.com/security/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Puzzle",
+      "url": "https://puzzle.io/legal/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Range",
+      "url": "https://docs.range.org/resources/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Foundation",
+      "url": "https://foundation.xyz/responsible-disclosure",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "atmail",
+      "url": "https://www.atmail.com/bug-bounty-terms",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Loox",
+      "url": "https://loox.app/legal/loox-bug-bounty-policy",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Entratus",
+      "url": "https://www.entratus.us/bugbounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "Sentinel Den",
+      "url": "https://sentinelden.com/security",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    },
+    {
+      "company": "American Space & Intelligence Corporation (ASIC)",
+      "url": "https://spaceintel.us/legal/bug-bounty",
+      "score": 98,
+      "parts": {
+        "reward": 40,
+        "safe_harbour": 25,
+        "contact": 15,
+        "active": 10,
+        "table_depth": 8
+      }
+    }
+  ],
+  "fresh_finds": [
+    {
+      "company": "Etherscan",
+      "url": "https://etherscan.io/bugbounty",
+      "first_seen_at": "2026-12-25"
+    },
+    {
+      "company": "TryHackMe",
+      "url": "https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program",
+      "first_seen_at": "2026-12-24"
+    },
+    {
+      "company": "childcare.co.uk",
+      "url": "https://www.childcare.co.uk/responsible-disclosure-policy",
+      "first_seen_at": "2026-12-24"
+    },
+    {
+      "company": "Idena",
+      "url": "https://www.idena.io/contribute",
+      "first_seen_at": "2026-12-24"
+    },
+    {
+      "company": "Mollie",
+      "url": "https://www.mollie.com/legal/responsible-disclosure",
+      "first_seen_at": "2026-12-24"
+    },
+    {
+      "company": "LogMeOnce",
+      "url": "https://logmeonce.com/legal/vulnerability-disclosure",
+      "first_seen_at": "2026-12-24"
+    },
+    {
+      "company": "HTC",
+      "url": "https://www.htc.com/in/terms/product-security",
+      "first_seen_at": "2026-12-24"
+    },
+    {
+      "company": "PureVPN",
+      "url": "https://www.purevpn.com/vulnerability-disclosure-policy",
+      "first_seen_at": "2026-12-24"
+    },
+    {
+      "company": "CareEvolution",
+      "url": "https://careevolution.com/trust/security-research",
+      "first_seen_at": "2026-12-24"
+    },
+    {
+      "company": "Automox",
+      "url": "https://www.automox.com/platform/security/responsible-disclosure",
+      "first_seen_at": "2026-12-24"
+    }
+  ],
+  "categories": {
+    "bounty": 177
+  },
+  "safe_harbour_categories": {
+    "unknown": 97,
+    "full": 80
+  },
+  "quality_dashboard": {
+    "generated_at": "2026-12-26",
+    "active_entries": 181,
+    "visible_active": 177,
+    "hidden_flagged": 4,
+    "paused": 152,
+    "full_safe_harbour": 80,
+    "safe_harbour_unknown": 101,
+    "with_reward_table": 135,
+    "average_score": 76.79
+  }
+}
